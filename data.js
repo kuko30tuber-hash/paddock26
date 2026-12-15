@@ -59,7 +59,7 @@ window.LEAGUE = {
     { round: 7, iso: "tr", name: "Türkiye", flag: "🇹🇷",    circuit: "Istanbul Park",                pole: "norris",     winner: "norris" },
     { round: 8, iso: "mx", name: "Mexico", flag: "🇲🇽",     circuit: "Autódromo Hermanos Rodríguez", pole: "hamilton",   winner: "russell" },
     { round: 9, iso: "de", name: "Germany", flag: "🇩🇪",    circuit: "Hockenheimring",               pole: "norris",     winner: "norris" },
-    { round: 10, iso: "ae", name: "Abu Dhabi", flag: "🇦🇪", circuit: "Yas Marina Circuit",           pole: null,         winner: null, note: "Season finale" }
+    { round: 10, iso: "ae", name: "Abu Dhabi", flag: "🇦🇪", circuit: "Yas Marina Circuit",           pole: "norris",         winner: null, note: "Season finale" }
   ],
 
   // 2027 calendar (sprint: true = sprint weekend)
@@ -94,6 +94,11 @@ window.LEAGUE = {
         ["ocon",0],["alonso",0],["hulkenberg",0],["perez",0]
       ],
       fastestLap: { driver: "antonelli", time: "1:18.222" }
+    },
+    10: {
+      qualifying: ["norris","russell","piastri","leclerc","hamilton","sainz","verstappen","albon","lawson","antonelli","alonso","bottas","perez","bearman","ocon","hadjar","gasly","bortoleto","crawford","colapinto","marti","hulkenberg"],
+      qualiTimes: ["1:23.737","+0.131","+0.538","+0.623","+0.635","+0.647","+0.703","+0.796","+1.098","+1.158","+1.295","+1.523","+1.545","+1.616","+1.640","+1.796","+1.825","+1.891","+1.994","+2.480","+2.597","+3.015"],
+      race: []
     },
     9: {
       qualifying: ["norris","leclerc","hamilton","piastri","russell","albon","verstappen","gasly","hulkenberg","lawson","bearman","sainz","antonelli","marti","bortoleto","perez","alonso","bottas","ocon","colapinto","hadjar","crawford"],

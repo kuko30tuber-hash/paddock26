@@ -131,18 +131,19 @@
     },
 
     results(param) {
-      const done = L.calendar.filter(r => r.winner);
+      const done = L.calendar.filter(r => r.winner || L.results[r.round]);
       const sel = Number(param) || lastRound;
       const r = L.calendar.find(x => x.round === sel);
       const res = L.results[sel];
       let body;
       if (res) {
-        body = `<div class="tabs"><button class="on" data-t="race">Race</button><button data-t="quali">Qualifying</button></div>
-        <div id="tabrace"><div class="card"><table><thead><tr><th>Pos</th><th>Driver</th><th class="r">Pts</th></tr></thead><tbody>
+        const hasRace = res.race.length > 0;
+        body = `<div class="tabs">${hasRace ? '<button class="on" data-t="race">Race</button><button data-t="quali">Qualifying</button>' : '<button class="on" data-t="quali">Qualifying</button>'}</div>
+        <div id="tabrace"${hasRace ? "" : " hidden"}><div class="card"><table><thead><tr><th>Pos</th><th>Driver</th><th class="r">Pts</th></tr></thead><tbody>
           ${res.race.map(([k, p], i) => `<tr><td class="pos">${i + 1}</td><td>${drvCell(k)}</td><td class="pts">${p}</td></tr>`).join("")}
         </tbody></table></div>${res.fastestLap ? `<p style="color:var(--muted);margin-top:10px">Fastest lap: <b style="color:#c77dff">${esc(full(res.fastestLap.driver))}</b> — ${esc(res.fastestLap.time)}</p>` : ""}</div>
-        <div id="tabquali" hidden><div class="card"><table><thead><tr><th>Pos</th><th>Driver</th></tr></thead><tbody>
-          ${res.qualifying.map((k, i) => `<tr><td class="pos">${i + 1}</td><td>${drvCell(k)}</td></tr>`).join("")}
+        <div id="tabquali"${hasRace ? " hidden" : ""}><div class="card"><table><thead><tr><th>Pos</th><th>Driver</th>${res.qualiTimes ? '<th class="r">Time / Gap</th>' : ""}</tr></thead><tbody>
+          ${res.qualifying.map((k, i) => `<tr><td class="pos">${i + 1}</td><td>${drvCell(k)}</td>${res.qualiTimes ? `<td class="pts">${esc(res.qualiTimes[i])}</td>` : ""}</tr>`).join("")}
         </tbody></table></div></div>`;
       } else {
         body = `<div class="grid2"><div class="stat"><span>Winner</span><b>${esc(full(r.winner))}</b><small>${esc(T(D(r.winner).team).name)}</small></div>
@@ -169,7 +170,8 @@
         const done = !!r.winner, isNext = next && next.round === r.round;
         const res = L.results[r.round];
         let strip;
-        if (res) strip = res.race.slice(0, 3).map((x, i) => slot(x[0], ord[i], `${x[1]} PTS`)).join("");
+        if (res && !res.race.length) strip = slot(r.pole, "POLE", T(D(r.pole).team).name) + `<div class="rc-slot rc-tbd">Race on Sunday</div>`;
+        else if (res) strip = res.race.slice(0, 3).map((x, i) => slot(x[0], ord[i], `${x[1]} PTS`)).join("");
         else if (done) strip = slot(r.winner, "WIN", T(D(r.winner).team).name) + slot(r.pole, "POLE", T(D(r.pole).team).name);
         else strip = `<div class="rc-slot rc-tbd">${isNext ? "Lights out soon · season finale" : "Coming up"}</div>`;
         return `<article class="rc ${done ? "rc-done" : ""} ${isNext ? "rc-next" : ""}" ${res ? `data-go="#results/${r.round}"` : ""}>
