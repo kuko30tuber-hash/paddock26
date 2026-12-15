@@ -127,6 +127,7 @@ window.LEAGUE = {
   ],
 
   news: [
+    { tag: "Testing",   title: "Leclerc fastest in Abu Dhabi post-season testing", img: "img/testing-abu.webp", body: "Charles Leclerc tops the timesheet with a 1:27.176, two tenths clear of Lando Norris.", round: 10 },
     { tag: "Race",      title: "Norris ends his title season with victory in Abu Dhabi", img: "img/winner-abu.webp", extra: ["img/results-abu.webp"], body: "A lights-to-flag win and the fastest lap at Yas Marina. Verstappen climbs from sixth to second and Russell secures runner-up in the championship.", round: 10 },
     { tag: "Qualifying", title: "Norris on pole for the finale, Russell alongside", img: "img/pole-abu.webp", body: "Lando Norris takes his fifth pole of the season by 0.131s from George Russell, with Oscar Piastri third.", round: 10 },
     { tag: "Race",      title: "Race week: the season finale in Abu Dhabi", img: "img/poster-abu.webp", body: "Norris is already champion, but second place in both championships is still up for grabs at Yas Marina.", round: 10 },
@@ -155,6 +156,7 @@ window.LEAGUE = {
   ],
 
   gallery: [
+    { title: "Post-season testing — Abu Dhabi", img: "img/testing-abu.webp", round: 10 },
     { title: "Final driver standings 2026", img: "img/standings-drivers-abu.webp", round: 10 },
     { title: "Final team standings 2026", img: "img/standings-teams-abu.webp", round: 10 },
     { title: "Race winner — Norris, Abu Dhabi", img: "img/winner-abu.webp", round: 10 },

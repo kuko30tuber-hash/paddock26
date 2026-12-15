@@ -1,5 +1,10 @@
 // Long-form text for each news story, keyed by the story title in data.js
 window.STORIES = {
+  "Leclerc fastest in Abu Dhabi post-season testing": [
+    "Charles Leclerc ended a difficult finale on a better note. He topped post-season testing at Yas Marina with a 1:27.176 on the ultrasoft tyre, 0.205s quicker than world champion Lando Norris, who used the supersoft.",
+    "Red Bull Racing were strong too. Max Verstappen and Liam Lawson were third and fourth, less than a tenth apart. Isack Hadjar put Racing Bulls fifth, ahead of Oscar Piastri.",
+    "Mercedes had a quieter day. George Russell was seventh and Kimi Antonelli 14th, while Lewis Hamilton was eighth on the softest compound. Testing times rarely tell the full story, though: teams run different tyres, fuel loads and programmes as they prepare for 2027."
+  ],
   "Norris ends his title season with victory in Abu Dhabi": [
     "Lando Norris finished his championship season the way he won it. He led from pole to the flag at Yas Marina, set the fastest lap of the race with a 1:27.476, and crossed the line 2.5 seconds clear. It is his sixth win of 2026.",
     "Max Verstappen was the driver of the day. He started sixth and finished second, his best result in weeks. George Russell lost a place to him but finished third. That was enough to secure second in the championship by 27 points.",
