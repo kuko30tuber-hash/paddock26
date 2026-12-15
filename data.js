@@ -127,6 +127,7 @@ window.LEAGUE = {
   ],
 
   news: [
+    { tag: "Contract",  title: "Carlos Sainz returns to Ferrari for 2027", img: "img/sainz-ferrari.webp", body: "Sainz replaces the retiring Lewis Hamilton alongside Charles Leclerc.", round: 10 },
     { tag: "Contract",  title: "Isack Hadjar to drive for Red Bull in 2027", img: "img/hadjar-rbr.webp", body: "Hadjar returns to the senior team to partner Max Verstappen.", round: 10 },
     { tag: "Contract",  title: "Kimi Antonelli stays at Mercedes for 2027", img: "img/antonelli-stays.webp", body: "Mercedes keep an unchanged line-up for next season alongside George Russell.", round: 10 },
     { tag: "Retirement",title: "Lewis Hamilton to retire from Formula 1", img: "img/hamilton-retire.webp", extra: ["img/hamilton-goat.webp"], body: "The seven-time World Champion calls time on his career, leaving a Ferrari seat open for 2027.", round: 10 },
@@ -188,7 +189,7 @@ window.LEAGUE = {
   // 2027 line-up (driver keys, or "TBC"). photo27 = 2027-suit photo where we have one.
   grid2027: [
     { team: "mclaren",     drivers: ["norris", "TBC"] },
-    { team: "ferrari",     drivers: ["leclerc", "TBC"] },
+    { team: "ferrari",     drivers: ["leclerc", "sainz"] },
     { team: "redbull",     drivers: ["verstappen", "hadjar"] },
     { team: "mercedes",    drivers: ["russell", "antonelli"] },
     { team: "astonmartin", drivers: ["crawford", "TBC"] },

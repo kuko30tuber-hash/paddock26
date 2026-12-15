@@ -1,5 +1,10 @@
 // Long-form text for each news story, keyed by the story title in data.js
 window.STORIES = {
+  "Carlos Sainz returns to Ferrari for 2027": [
+    "Carlos Sainz is going back to Ferrari. He will replace the retiring Lewis Hamilton and partner Charles Leclerc in 2027, a pairing that raced together at Maranello before.",
+    "Sainz had a strong 2026 with Williams. He finished seventh in the championship on 56 points, the team's top scorer, and took seventh place in the Abu Dhabi finale.",
+    "His move opens a seat at Williams alongside Alexander Albon. Ferrari now have both 2027 seats filled, joining Mercedes and Red Bull Racing."
+  ],
   "Isack Hadjar to drive for Red Bull in 2027": [
     "Isack Hadjar is going back to Red Bull Racing. He will partner Max Verstappen in 2027, after spending the second half of 2026 at Racing Bulls following his seat swap with Liam Lawson.",
     "Hadjar finished the year 11th in the championship on 13 points, and showed good pace in Abu Dhabi post-season testing, where he was fifth fastest.",
