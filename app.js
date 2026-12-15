@@ -37,6 +37,21 @@
       ${rows.map(([k, p], i) => `<tr><td class="pos">${i + 1}</td><td><div class="drv"><span class="bar" style="background:${T(k).color}"></span><span class="last">${esc(T(k).name)}</span>${L.champions.constructor === k ? ' <span class="crown">♛</span>' : ""}</div></td><td class="pts">${p}</td></tr>`).join("")}
     </tbody></table></div>`;
   }
+  const tdot = k => `<span class="st-dot" style="--tc:${T(k).color}"></span>`;
+  function stDrivers() {
+    return `<div class="st-card"><table class="st"><thead><tr><th>Pos.</th><th>Driver</th><th class="hide-sm">Nationality</th><th class="hide-sm">Team</th><th class="r">Pts.</th></tr></thead><tbody>
+      ${L.driverStandings.map(([k, p], i) => { const d = D(k); return `<tr><td>${i + 1}</td>
+        <td><span class="st-who"><span class="st-av" style="--tc:${T(d.team).color};background-image:url('img/drivers/heads/${k}.webp')"></span>${esc(d.first)} ${esc(d.last)}${L.champions.driver === k ? ' <span class="st-crown">♛</span>' : ""}</span></td>
+        <td class="hide-sm">${esc(d.nat)}</td>
+        <td class="hide-sm"><span class="st-who">${tdot(d.team)}${esc(T(d.team).name)}</span></td>
+        <td class="r">${p}</td></tr>`; }).join("")}
+    </tbody></table></div>`;
+  }
+  function stTeams() {
+    return `<div class="st-card"><table class="st"><thead><tr><th>Pos.</th><th>Team</th><th class="r">Pts.</th></tr></thead><tbody>
+      ${L.teamStandings.map(([k, p], i) => `<tr><td>${i + 1}</td><td><span class="st-who">${tdot(k)}${esc(T(k).name)}${L.champions.constructor === k ? ' <span class="st-crown">♛</span>' : ""}</span></td><td class="r">${p}</td></tr>`).join("")}
+    </tbody></table></div>`;
+  }
   const newsList = n => `<div class="news">${L.news.slice(0, n || 999).map(x => `
     <a class="news-item" href="#story/${L.news.indexOf(x)}">${x.img ? `<span class="news-img" style="background-image:url('${x.img}')"></span>` : ""}<span class="tag ${x.tag === "2027" ? "t2027" : x.tag}">${esc(x.tag)}</span>
     <div><h3>${esc(x.title)}</h3>${x.body ? `<p>${esc(x.body)}</p>` : ""}</div>
@@ -92,9 +107,9 @@
     },
 
     standings() {
-      return `<div class="page-head"><h1>Standings</h1><p>After ${esc(L.updatedAfter)}</p></div>
-      <div class="tabs"><button class="on" data-t="d">Drivers</button><button data-t="t">Teams</button></div>
-      <div id="tabd">${driverTable()}</div><div id="tabt" hidden>${teamTable()}</div>`;
+      return `<div class="tabs st-tabs"><button class="on" data-t="d">Drivers</button><button data-t="t">Teams</button></div>
+      <div id="tabd"><h1 class="st-h">${L.season} Drivers' Standings</h1><p class="st-sub">After ${esc(L.updatedAfter)}</p>${stDrivers()}</div>
+      <div id="tabt" hidden><h1 class="st-h">${L.season} Teams' Standings</h1><p class="st-sub">After ${esc(L.updatedAfter)}</p>${stTeams()}</div>`;
     },
 
     results(param) {

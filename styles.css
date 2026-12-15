@@ -340,3 +340,19 @@ td.pos,td.pts,.drv .last,.rc-name,.dcard .lastn,.tcard .head,.round h3,.rc h3,.s
 .rc-cx{opacity:.75}
 .rc-cx .rc-pill{background:#3a1114;color:#ff6b6b}
 .rc-cx .rc-title{text-decoration:line-through;text-decoration-thickness:2px;text-decoration-color:rgba(255,107,107,.7)}
+
+/* standings tables */
+.st-h{font-family:Michroma,sans-serif;font-weight:400;font-size:clamp(22px,3vw,34px);text-transform:uppercase;margin:24px 0 4px}
+.st-sub{color:var(--muted);margin:0 0 22px;font-size:14px}
+.st-card{background:#000;border-radius:8px;padding:30px clamp(14px,4vw,64px) 34px}
+table.st{width:100%;border-collapse:collapse;font-family:"Titillium Web",sans-serif}
+.st th{font-weight:600;font-size:12px;text-transform:uppercase;color:#9a9caa;text-align:left;padding:0 4px 12px;border-bottom:2px solid #3a3b45}
+.st td{vertical-align:middle;padding:14px 4px;border-bottom:1px solid #22232b;font-weight:700;font-size:15px;color:#fff}
+.st tr:last-child td{border-bottom:0}
+.st .r{text-align:right}
+.st tbody tr:hover td{background:#0d0d12}
+.st-who{display:inline-flex;align-items:center;gap:9px;vertical-align:middle}
+.st-av{width:22px;height:22px;border-radius:50%;flex:none;background:var(--tc) center/cover no-repeat}
+.st-dot{width:20px;height:20px;border-radius:50%;flex:none;background:var(--tc);box-shadow:inset 0 0 0 2px rgba(255,255,255,.15)}
+.st-crown{color:var(--gold)}
+.st-tabs{margin-top:8px}
