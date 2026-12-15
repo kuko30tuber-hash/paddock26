@@ -95,16 +95,17 @@ window.LEAGUE = {
   ],
 
   news: [
+    { tag: "Champion",  title: "Lando Norris is the 2026 World Champion", img: "img/champion.webp", body: "Pole, victory and fastest lap in Germany seal his second consecutive title.", round: 9 },
+    { tag: "Race",      title: "Norris wins from pole at Hockenheim as McLaren take a 1-2", img: "img/norris-win-ger.webp", round: 9 },
     { tag: "Champion",  title: "McLaren are Constructors' Champions", body: "A 1-2 at Hockenheim puts McLaren out of reach with a round to spare.", round: 9 },
-    { tag: "Champion",  title: "Lando Norris is the 2026 World Champion", body: "Pole, victory and fastest lap in Germany seal his second consecutive title.", round: 9 },
-    { tag: "Contract",  title: "Valtteri Bottas stays at Cadillac for 2027 and beyond", round: 9 },
-    { tag: "Contract",  title: "George Russell stays at Mercedes for 2027 and beyond", round: 9 },
-    { tag: "Contract",  title: "Charles Leclerc stays at Ferrari for 2027 and beyond", round: 9 },
-    { tag: "Contract",  title: "Max Verstappen stays at Red Bull for 2027 and beyond", round: 9 },
-    { tag: "Driver",    title: "Pepe Martí to drive for Racing Bulls in the last two races", body: "Replaces Arvid Lindblad.", round: 9 },
-    { tag: "Driver",    title: "Arvid Lindblad to miss the last two races of the season", round: 9 },
-    { tag: "Calendar",  title: "German Grand Prix replaces the Qatar Grand Prix", round: 8 },
-    { tag: "Calendar",  title: "Qatar Grand Prix will not take place in 2026", round: 8 },
+    { tag: "Contract",  title: "Valtteri Bottas stays at Cadillac for 2027 and beyond", img: "img/bottas-stays.webp", round: 9 },
+    { tag: "Contract",  title: "George Russell stays at Mercedes for 2027 and beyond", img: "img/russell-stays.webp", round: 9 },
+    { tag: "Contract",  title: "Charles Leclerc stays at Ferrari for 2027 and beyond", img: "img/leclerc-stays.webp", round: 9 },
+    { tag: "Contract",  title: "Max Verstappen stays at Red Bull for 2027 and beyond", img: "img/verstappen-stays.webp", round: 9 },
+    { tag: "Driver",    title: "Pepe Martí to drive for Racing Bulls in the last two races", img: "img/marti-rb.webp", body: "Replaces Arvid Lindblad.", round: 9 },
+    { tag: "Driver",    title: "Arvid Lindblad to miss the last two races of the season", img: "img/lindblad-out.webp", round: 9 },
+    { tag: "Calendar",  title: "German Grand Prix replaces the Qatar Grand Prix", img: "img/german-gp.webp", round: 8 },
+    { tag: "Calendar",  title: "Qatar Grand Prix will not take place in 2026", img: "img/qatar-off.webp", round: 8 },
     { tag: "2027",      title: "Racing Bulls to become Lamborghini F1 in 2027", round: 7 },
     { tag: "Contract",  title: "Jak Crawford confirmed at Aston Martin for 2027", round: 7 },
     { tag: "Driver",    title: "Jak Crawford replaces Lance Stroll for the rest of the season", round: 7 },
@@ -115,6 +116,19 @@ window.LEAGUE = {
     { tag: "Driver",    title: "Pepe Martí stands in for Max Verstappen at Monza and Las Vegas", round: 4 },
     { tag: "Retirement",title: "Alonso, Hülkenberg and Pérez to retire at the end of 2026", round: 3 },
     { tag: "Driver",    title: "Pierre Gasly to leave Alpine at the end of the season", round: 3 }
+  ],
+
+  gallery: [
+    { title: "Title scenario — Germany", img: "img/winif-ger.webp", round: 9 },
+    { title: "Pole — Norris, Germany", img: "img/pole-norris-ger.webp", round: 9 },
+    { title: "Race week — Germany", img: "img/poster-ger.webp", round: 9 },
+    { title: "Winner — Russell, Mexico", img: "img/win-russell.webp", round: 8 },
+    { title: "Race result — Mexico", img: "img/results-mex.webp", round: 8 },
+    { title: "Starting grid — Mexico", img: "img/grid-mex.webp", round: 8 },
+    { title: "Qualifying — Mexico", img: "img/quali-mex.webp", round: 8 },
+    { title: "Pole — Hamilton, Mexico", img: "img/pole-ham.webp", round: 8 },
+    { title: "Title scenario — Mexico", img: "img/winif-mex.webp", round: 8 },
+    { title: "Race week — Mexico", img: "img/poster-mex.webp", round: 8 }
   ],
 
   grid2027: [

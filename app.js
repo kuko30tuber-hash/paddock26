@@ -38,9 +38,27 @@
     </tbody></table></div>`;
   }
   const newsList = n => `<div class="news">${L.news.slice(0, n || 999).map(x => `
-    <div class="news-item"><span class="tag ${x.tag === "2027" ? "t2027" : x.tag}">${esc(x.tag)}</span>
+    <div class="news-item">${x.img ? `<span class="news-img" style="background-image:url('${x.img}')"></span>` : ""}<span class="tag ${x.tag === "2027" ? "t2027" : x.tag}">${esc(x.tag)}</span>
     <div><h3>${esc(x.title)}</h3>${x.body ? `<p>${esc(x.body)}</p>` : ""}</div>
     <span class="when">After R${x.round}</span></div>`).join("")}</div>`;
+
+
+  const NI = L.news.filter(n => n.img);
+  const NT = L.news.filter(n => !n.img || NI.indexOf(n) > 4);
+  function newsHub() {
+    const [lead, ...rest] = NI; const grid = rest.slice(0, 4);
+    const list = L.news.filter(n => n !== lead && !grid.includes(n)).slice(0, 5);
+    return `<div class="section-title"><h2>Latest news</h2><a href="#news">View all →</a></div>
+    <div class="nh">
+      <a class="nh-lead" href="#news" style="background-image:url('${lead.img}')"><div class="nh-lead-txt"><span class="nh-tag">${esc(lead.tag)}</span><h3>${esc(lead.title)}</h3></div></a>
+      <div class="nh-grid">${grid.map(n => `<a class="nh-card" href="#news"><div class="nh-img" style="background-image:url('${n.img}')"></div><h4>${esc(n.title)}</h4></a>`).join("")}</div>
+      <div class="nh-list">${list.map(n => `<a class="nh-row" href="#news"><h4>${esc(n.title)}</h4>${n.img ? `<span class="nh-thumb" style="background-image:url('${n.img}')"></span>` : `<span class="nh-thumb nh-thumb-tag">${esc(n.tag)}</span>`}</a>`).join("")}</div>
+    </div>`;
+  }
+  function galleryRow() {
+    return `<div class="section-title" style="margin-top:40px"><h2>Graphics</h2><div class="gal-ctrl"><button data-gal="-1" aria-label="Scroll left">‹</button><button data-gal="1" aria-label="Scroll right">›</button></div></div>
+    <div class="gal">${L.gallery.map(g => `<a class="gal-item" href="${g.img}" target="_blank" rel="noopener"><div class="gal-img" style="background-image:url('${g.img}')"><span class="gal-r">R${g.round}</span></div><h4>${esc(g.title)}</h4></a>`).join("")}</div>`;
+  }
 
   const pages = {
     home() {
@@ -52,13 +70,13 @@
         <p>${esc(full(ch))} wraps up back-to-back titles with a round to spare, and ${esc(T(L.champions.constructor).name)} take the Constructors' crown.</p>
         <div class="chips"><span class="chip">${wins[ch] || 0} wins</span><span class="chip">${poles[ch] || 0} poles</span><span class="chip">${ptsOf(ch)} pts</span><span class="chip">Next: Round ${lastRound + 1}</span></div>
       </section>
-      <div class="section-title"><h2>Standings</h2><a href="#standings">Full standings →</a></div>
+      ${newsHub()}
+      <div class="section-title" style="margin-top:40px"><h2>Standings</h2><a href="#standings">Full standings →</a></div>
       <div class="grid2">
         <div class="panel"><div class="panel-head"><span>Drivers</span><a href="#standings">View all →</a></div>${driverTable(10)}</div>
         <div class="panel"><div class="panel-head"><span>Teams</span><a href="#standings">View all →</a></div>${teamTable(11)}</div>
       </div>
-      <div class="section-title" style="margin-top:28px"><h2>Latest news</h2><a href="#news">All news →</a></div>
-      ${newsList(5)}`;
+      ${galleryRow()}`;
     },
 
     standings() {
@@ -149,6 +167,7 @@
       const group = b.parentElement;
       group.querySelectorAll("button").forEach(x => { x.classList.toggle("on", x === b); const p = document.getElementById("tab" + x.dataset.t); if (p) p.hidden = x !== b; });
     }));
+    $app.querySelectorAll("[data-gal]").forEach(b => b.addEventListener("click", () => { const g = $app.querySelector(".gal"); g.scrollBy({ left: Number(b.dataset.gal) * g.clientWidth * .8, behavior: "smooth" }); }));
     window.scrollTo(0, 0);
   }
   document.querySelector(".menu-btn").addEventListener("click", () => document.querySelector(".nav").classList.toggle("open"));
