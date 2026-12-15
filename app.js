@@ -168,8 +168,11 @@
           <div class="rc-strip"><div class="rc-slot rc-tbd">Race cancelled</div></div>
         </article>`;
       const doneCount = L.calendar.filter(r => r.winner).length;
-      return `<div class="page-head"><h1>${L.season} Schedule</h1><p>${doneCount} of ${L.calendar.length} rounds completed</p>
-        <div class="rc-progress"><span style="width:${doneCount / L.calendar.length * 100}%"></span></div></div>
+      return `<section class="cal-banner"><div class="cal-inner">
+          <span class="cal-year">${L.season} <svg viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></span>
+          <h1>${L.season} Formula One World Championship Race Calendar</h1>
+          <div class="cal-prog"><span>${doneCount} of ${L.calendar.length} rounds completed</span><div class="rc-progress"><span style="width:${doneCount / L.calendar.length * 100}%"></span></div></div>
+        </div></section>
       <div class="rc-grid">${L.calendar.map(r => (L.cancelled || []).filter(c => c.before === r.round).map(cx).join("") + card(r)).join("")}</div>`;
     },
 
