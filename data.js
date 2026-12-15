@@ -58,9 +58,12 @@ window.LEAGUE = {
     { round: 6, iso: "es", name: "Spain", flag: "🇪🇸",      circuit: "Madring, Madrid",              pole: "verstappen", winner: "norris" },
     { round: 7, iso: "tr", name: "Türkiye", flag: "🇹🇷",    circuit: "Istanbul Park",                pole: "norris",     winner: "norris" },
     { round: 8, iso: "mx", name: "Mexico", flag: "🇲🇽",     circuit: "Autódromo Hermanos Rodríguez", pole: "hamilton",   winner: "russell" },
-    { round: 9, iso: "de", name: "Germany", flag: "🇩🇪",    circuit: "Hockenheimring",               pole: "norris",     winner: "norris", note: "Replaced the cancelled Qatar GP" },
+    { round: 9, iso: "de", name: "Germany", flag: "🇩🇪",    circuit: "Hockenheimring",               pole: "norris",     winner: "norris" },
     { round: 10, iso: "ae", name: "Abu Dhabi", flag: "🇦🇪", circuit: "Yas Marina Circuit",           pole: null,         winner: null, note: "Season finale" }
   ],
+
+  // Cancelled events (shown on the schedule only, placed before the given round)
+  cancelled: [ { before: 9, name: "Qatar", iso: "qa", circuit: "Lusail International Circuit" } ],
 
   // Full classifications we have on file (others show winner + pole only)
   results: {

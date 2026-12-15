@@ -146,10 +146,16 @@
           <div class="rc-strip">${strip}</div>
         </article>`;
       };
+      const cx = c => `<article class="rc rc-cx">
+          <div class="rc-top"><span class="rc-round">Cancelled</span><span class="rc-pill">&#10005; Cancelled</span></div>
+          <h3 class="rc-title"><img class="rc-flag" src="https://flagcdn.com/w80/${c.iso}.png" alt="">${esc(c.name)}</h3>
+          <div class="rc-circ">${esc(c.circuit)}</div>
+          <div class="rc-strip"><div class="rc-slot rc-tbd">Race cancelled</div></div>
+        </article>`;
       const doneCount = L.calendar.filter(r => r.winner).length;
       return `<div class="page-head"><h1>${L.season} Schedule</h1><p>${doneCount} of ${L.calendar.length} rounds completed</p>
         <div class="rc-progress"><span style="width:${doneCount / L.calendar.length * 100}%"></span></div></div>
-      <div class="rc-grid">${L.calendar.map(card).join("")}</div>`;
+      <div class="rc-grid">${L.calendar.map(r => (L.cancelled || []).filter(c => c.before === r.round).map(cx).join("") + card(r)).join("")}</div>`;
     },
 
     story(param) {

@@ -336,3 +336,7 @@ td.pos,td.pts,.drv .last,.rc-name,.dcard .lastn,.tcard .head,.round h3,.rc h3,.s
   .champ-img{position:relative;right:auto;height:300px;align-self:center;margin-top:8px}
   .champ-num{right:-10px;top:auto;bottom:-20px;transform:none;font-size:240px}
 }
+
+.rc-cx{opacity:.75}
+.rc-cx .rc-pill{background:#3a1114;color:#ff6b6b}
+.rc-cx .rc-title{text-decoration:line-through;text-decoration-thickness:2px;text-decoration-color:rgba(255,107,107,.7)}
