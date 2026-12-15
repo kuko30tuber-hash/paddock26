@@ -52,6 +52,25 @@
       ${L.teamStandings.slice(0, limit || 99).map(([k, p], i) => `<tr><td>${i + 1}</td><td><span class="st-who">${tdot(k)}${esc(T(k).name)}${L.champions.constructor === k ? ' <span class="st-crown">♛</span>' : ""}</span></td><td class="r">${p}</td></tr>`).join("")}
     </tbody></table></div>`;
   }
+  function yearMenu(cur) {
+    return `<details class="cal-ydd"><summary class="cal-year">${cur} <svg viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></summary>
+      <div class="cal-ymenu"><a href="#calendar"${cur == 2026 ? ' class="on"' : ""}>2026</a><a href="#calendar/2027"${cur == 2027 ? ' class="on"' : ""}>2027</a></div></details>`;
+  }
+  function calendar27() {
+    const C = L.calendar2027;
+    const card = r => `<article class="rc rc27">
+        <div class="rc-top"><span class="rc-round">Round ${r.round}</span><span class="rc-pill">${esc(r.date)}</span></div>
+        <h3 class="rc-title"><img class="rc-flag" src="https://flagcdn.com/w80/${r.iso}.png" alt="">${esc(r.name)}</h3>
+        <div class="rc-circ">${esc(r.circuit)}${r.tag ? ` · <span class="rc-note">${esc(r.tag)}</span>` : ""}</div>
+        <div class="rc-strip"><div class="rc-slot rc-tbd">${r.sprint ? '<span class="rc-sprint">Sprint weekend</span>' : "Grand Prix weekend"}</div></div>
+      </article>`;
+    return `<section class="cal-banner"><div class="cal-inner">${yearMenu(2027)}
+        <h1>${L.season + 1} Formula One World Championship Race Calendar</h1>
+        <div class="cal-prog"><span>${C.length} rounds · ${C.filter(r => r.sprint).length} sprints · ${C[0].date} – ${C[C.length - 1].date}</span></div>
+      </div></section>
+      <div class="rc-grid">${C.map(card).join("")}</div>
+      <img class="lu-img" style="margin-top:30px;max-width:720px;margin-left:auto;margin-right:auto" src="img/calendar-2027.png" alt="2027 calendar graphic" loading="lazy">`;
+  }
   const newsList = n => `<div class="news">${L.news.slice(0, n || 999).map(x => `
     <a class="news-item" href="#story/${L.news.indexOf(x)}">${x.img ? `<span class="news-img" style="background-image:url('${x.img}')"></span>` : ""}<span class="tag ${x.tag === "2027" ? "t2027" : x.tag}">${esc(x.tag)}</span>
     <div><h3>${esc(x.title)}</h3>${x.body ? `<p>${esc(x.body)}</p>` : ""}</div>
@@ -136,7 +155,8 @@
       ${body}`;
     },
 
-    calendar() {
+    calendar(param) {
+      if (param === "2027") return calendar27();
       const next = L.calendar.find(r => !r.winner);
       const code = k => D(k).last.normalize("NFD").replace(/[\u0300-\u036f]/g, "").slice(0, 3).toUpperCase();
       const ord = ["1ST", "2ND", "3RD"];
@@ -169,7 +189,7 @@
         </article>`;
       const doneCount = L.calendar.filter(r => r.winner).length;
       return `<section class="cal-banner"><div class="cal-inner">
-          <span class="cal-year">${L.season} <svg viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></span>
+          ${yearMenu(L.season)}
           <h1>${L.season} Formula One World Championship Race Calendar</h1>
           <div class="cal-prog"><span>${doneCount} of ${L.calendar.length} rounds completed</span><div class="rc-progress"><span style="width:${doneCount / L.calendar.length * 100}%"></span></div></div>
         </div></section>

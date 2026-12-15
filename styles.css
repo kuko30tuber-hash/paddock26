@@ -372,3 +372,12 @@ table.st{width:100%;border-collapse:collapse;font-family:"Titillium Web",sans-se
 .cal-banner h1{font-family:Michroma,sans-serif;font-weight:400;font-size:clamp(24px,3.2vw,40px);line-height:1.1;text-transform:uppercase;margin:44px 0 0;max-width:1000px}
 .cal-prog{display:flex;align-items:center;gap:14px;margin-top:22px;color:var(--muted);font-size:14px}
 .cal-prog .rc-progress{margin:0;flex:0 1 320px}
+
+.cal-ydd{display:inline-block;position:relative}
+.cal-ydd summary{list-style:none;cursor:pointer}
+.cal-ydd summary::-webkit-details-marker{display:none}
+.cal-ymenu{position:absolute;top:calc(100% + 6px);left:0;background:#15161c;border:1px solid #2a2b35;border-radius:10px;padding:6px;min-width:110px;z-index:5}
+.cal-ymenu a{display:block;padding:7px 12px;border-radius:6px;font-family:"Titillium Web";font-weight:700;color:#fff}
+.cal-ymenu a:hover,.cal-ymenu a.on{background:#262734}
+.rc27{min-height:190px}
+.rc-sprint{color:#fff;background:#e10600;padding:3px 10px;border-radius:4px;font-family:"Titillium Web";font-weight:800;text-transform:uppercase;font-size:12px;letter-spacing:.05em}

@@ -62,6 +62,26 @@ window.LEAGUE = {
     { round: 10, iso: "ae", name: "Abu Dhabi", flag: "🇦🇪", circuit: "Yas Marina Circuit",           pole: null,         winner: null, note: "Season finale" }
   ],
 
+  // 2027 calendar (sprint: true = sprint weekend)
+  calendar2027: [
+    { round: 1,  iso: "bh", name: "Bahrain",       circuit: "Sakhir",                       date: "12–14 Mar" },
+    { round: 2,  iso: "sa", name: "Saudi Arabia",  circuit: "Jeddah Corniche Circuit",      date: "19–21 Mar" },
+    { round: 3,  iso: "my", name: "Malaysia",      circuit: "Sepang International Circuit", date: "2–4 Apr", tag: "Returns" },
+    { round: 4,  iso: "vn", name: "Vietnam",       circuit: "Hanoi Street Circuit",         date: "9–11 Apr", tag: "New" },
+    { round: 5,  iso: "cn", name: "China",         circuit: "Shanghai International Circuit", date: "23–25 Apr", sprint: true },
+    { round: 6,  iso: "mc", name: "Monaco",        circuit: "Circuit de Monaco",            date: "21–23 May" },
+    { round: 7,  iso: "es", name: "Spain",         circuit: "Madring, Madrid",              date: "4–6 Jun" },
+    { round: 8,  iso: "pt", name: "Portugal",      circuit: "Portimão",                     date: "11–13 Jun", sprint: true, tag: "Returns" },
+    { round: 9,  iso: "ca", name: "Canada",        circuit: "Circuit Gilles Villeneuve",    date: "25–27 Jun" },
+    { round: 10, iso: "at", name: "Austria",       circuit: "Red Bull Ring",                date: "2–4 Jul", sprint: true },
+    { round: 11, iso: "gb", name: "Great Britain", circuit: "Silverstone",                  date: "9–11 Jul" },
+    { round: 12, iso: "de", name: "Germany",       circuit: "Nürburgring",                  date: "23–25 Jul" },
+    { round: 13, iso: "fr", name: "France",        circuit: "Circuit Paul Ricard",          date: "27–29 Aug", tag: "Returns" },
+    { round: 14, iso: "it", name: "Italy",         circuit: "Monza",                        date: "3–5 Sep" },
+    { round: 15, iso: "tr", name: "Türkiye",       circuit: "Istanbul Park",                date: "17–19 Sep", sprint: true },
+    { round: 16, iso: "ae", name: "Abu Dhabi",     circuit: "Yas Marina Circuit",           date: "15–17 Oct" }
+  ],
+
   // Cancelled events (shown on the schedule only, placed before the given round)
   cancelled: [ { before: 9, name: "Qatar", iso: "qa", circuit: "Lusail International Circuit" } ],
 
