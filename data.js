@@ -132,17 +132,19 @@ window.LEAGUE = {
     { title: "Race week — Mexico", img: "img/poster-mex.webp", round: 8 }
   ],
 
+  // 2027 line-up (driver keys, or "TBC"). photo27 = 2027-suit photo where we have one.
   grid2027: [
-    { team: "mclaren",     drivers: ["Lando Norris", "TBC"] },
-    { team: "ferrari",     drivers: ["Charles Leclerc", "TBC"] },
-    { team: "mercedes",    drivers: ["George Russell", "TBC"] },
-    { team: "redbull",     drivers: ["Max Verstappen", "TBC"] },
-    { team: "williams",    drivers: ["TBC", "TBC"] },
+    { team: "mclaren",     drivers: ["norris", "TBC"] },
+    { team: "ferrari",     drivers: ["leclerc", "TBC"] },
+    { team: "redbull",     drivers: ["verstappen", "TBC"] },
+    { team: "mercedes",    drivers: ["TBC", "russell"] },
+    { team: "astonmartin", drivers: ["crawford", "TBC"] },
     { team: "renault",     drivers: ["TBC", "TBC"] },
-    { team: "haas",        drivers: ["TBC", "TBC"] },
-    { team: "audi",        drivers: ["TBC", "TBC"] },
-    { team: "astonmartin", drivers: ["Jak Crawford", "TBC"] },
-    { team: "lamborghini", drivers: ["Isack Hadjar", "Arvid Lindblad"] },
-    { team: "cadillac",    drivers: ["Valtteri Bottas", "TBC"] }
-  ]
+    { team: "haas",        drivers: ["bearman", "TBC"] },
+    { team: "lamborghini", drivers: ["hadjar", "lindblad"] },
+    { team: "williams",    drivers: ["albon", "TBC"] },
+    { team: "audi",        drivers: ["TBC", "bortoleto"] },
+    { team: "cadillac",    drivers: ["bottas", "TBC"] }
+  ],
+  photo27: { hadjar: "img/drivers/bust/hadjar27.webp", lindblad: "img/drivers/bust/lindblad27.webp" }
 };
