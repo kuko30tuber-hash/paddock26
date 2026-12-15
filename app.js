@@ -181,30 +181,8 @@
     },
 
     grid2027() {
-      const sil = `<svg class="lu-sil" viewBox="0 0 100 120" aria-hidden="true"><circle cx="50" cy="34" r="22"/><path d="M8 120c0-30 18-50 42-50s42 20 42 50z"/></svg>`;
-      const slot = k => {
-        if (k === "TBC") return `<div class="lu-d lu-tbc"><div class="lu-ph">${sil}</div><span class="lu-n">TBC</span></div>`;
-        const d = D(k), src = (L.photo27 || {})[k] || `img/drivers/bust/${k}.webp`;
-        return `<div class="lu-d"><div class="lu-ph"><img src="${src}" alt="${esc(d.first + " " + d.last)}" loading="lazy" onerror="this.replaceWith(document.createRange().createContextualFragment('${sil.replace(/"/g, "&quot;")}'))"></div><span class="lu-n">${esc(d.last)}</span></div>`;
-      };
-      const team = g => { const t = T(g.team); return `
-        <div class="lu-team" style="--tc:${t.color};--ti:${t.ink}">
-          <span class="lu-tn">${esc(t.name)}</span>
-          <div class="lu-row">${g.drivers.map(slot).join("")}</div>
-        </div>`; };
-      const by = k => L.grid2027.find(g => g.team === k);
-      const left = ["mclaren", "redbull", "astonmartin", "haas", "williams"].map(by);
-      const right = ["ferrari", "mercedes", "renault", "lamborghini", "audi"].map(by);
-      const confirmed = L.grid2027.reduce((n, g) => n + g.drivers.filter(x => x !== "TBC").length, 0);
-      return `<div class="page-head"><h1>2027 Grid</h1><p>${confirmed} of 22 seats confirmed · Alpine becomes Renault, Racing Bulls becomes Lamborghini</p></div>
-      <section class="lu">
-        <div class="lu-col">${left.map(team).join("")}</div>
-        <div class="lu-mid"><div class="lu-title"><b>${L.season + 1}</b><span>Driver<br>line-up</span></div></div>
-        <div class="lu-col">${right.map(team).join("")}</div>
-        <div class="lu-bottom">${team(by("cadillac"))}</div>
-        <div class="lu-tag lu-tag-tl"><b>${L.season + 1}</b>Driver<br>line-up</div>
-        <div class="lu-tag lu-tag-br"><b>${L.season + 1}</b>Driver<br>line-up</div>
-      </section>`;
+      return `<div class="page-head"><h1>2027 Grid</h1><p>Driver line-up for next season · Alpine becomes Renault, Racing Bulls becomes Lamborghini</p></div>
+      <img class="lu-img" src="img/lineup-2027.webp" alt="2027 driver line-up">`;
     }
   };
 
