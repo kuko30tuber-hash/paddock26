@@ -1,5 +1,13 @@
 // Long-form text for each news story, keyed by the story title in data.js
 window.STORIES = {
+  "2027 calendar revealed: 16 rounds, Hanoi debut and four returning venues": [
+    "The 2027 calendar is out, and it looks very different from this year's. The season is shorter, with 16 rounds, and it starts under the lights in Bahrain on 12–14 March. It finishes at Yas Marina on 15–17 October.",
+    "Bahrain and Jeddah open the year back to back in the Middle East. The paddock then heads to Asia: Sepang returns to the calendar, Hanoi hosts its first race, and Shanghai holds the first Sprint of the season.",
+    "The European summer runs from Monaco in May through to Monza in September. Madring keeps its place after a strong debut, and Portimão comes back with a Sprint weekend. Canada fits in between, before Spielberg, Silverstone and a German Grand Prix that moves to the Nürburgring. Paul Ricard returns after the summer break, and France gets its race back.",
+    "Australia, Japan and Belgium are the big names missing, and so are Mexico and Las Vegas. Qatar, cancelled in 2026, is not on the calendar either.",
+    "There are four Sprint weekends: China, Portugal, Austria and Türkiye. Istanbul's Sprint comes in the second-to-last round, so it could play a big part in the title fight.",
+    "With only 16 races, a bad start will be hard to recover from. Lando Norris will start the year as the two-time defending champion."
+  ],
   "Lando Norris is the 2026 World Champion": [
     "Lando Norris is a two-time World Champion. He settled the 2026 title at the Hockenheimring with a round to spare, taking pole position, winning by more than ten seconds and setting the fastest lap.",
     "It was not a straightforward run to the crown. Charles Leclerc won back-to-back races at Monza and Las Vegas in the middle of the season, and George Russell's victory in Mexico cut the gap to just 14 points with two rounds left. Each time, Norris had an answer.",

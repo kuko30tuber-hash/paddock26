@@ -68,8 +68,7 @@
         <h1>${L.season + 1} Formula One World Championship Race Calendar</h1>
         <div class="cal-prog"><span>${C.length} rounds · ${C.filter(r => r.sprint).length} sprints · ${C[0].date} – ${C[C.length - 1].date}</span></div>
       </div></section>
-      <div class="rc-grid">${C.map(card).join("")}</div>
-      <img class="lu-img" style="margin-top:30px;max-width:720px;margin-left:auto;margin-right:auto" src="img/calendar-2027.png" alt="2027 calendar graphic" loading="lazy">`;
+      <div class="rc-grid">${C.map(card).join("")}</div>`;
   }
   const newsList = n => `<div class="news">${L.news.slice(0, n || 999).map(x => `
     <a class="news-item" href="#story/${L.news.indexOf(x)}">${x.img ? `<span class="news-img" style="background-image:url('${x.img}')"></span>` : ""}<span class="tag ${x.tag === "2027" ? "t2027" : x.tag}">${esc(x.tag)}</span>
