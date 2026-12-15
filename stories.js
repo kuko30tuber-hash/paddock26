@@ -1,5 +1,11 @@
 // Long-form text for each news story, keyed by the story title in data.js
 window.STORIES = {
+  "Lewis Hamilton to retire from Formula 1": [
+    "Lewis Hamilton has announced his retirement from Formula 1, ending the career of one of the most successful drivers the sport has ever seen. The seven-time World Champion leaves after the 2026 season with Ferrari.",
+    "His final season had some highlights. He took pole position in Mexico, scored regular points finishes and finished fifth in the championship with 118 points. He signed off with fifth place in the Abu Dhabi finale.",
+    "Hamilton joins Fernando Alonso, Nico Hülkenberg and Sergio Pérez in leaving the grid at the end of the year, so 2027 will have four fewer familiar faces.",
+    "His departure also opens one of the most wanted seats on the grid. Ferrari need a team-mate for Charles Leclerc in 2027, and the hunt for that driver starts now."
+  ],
   "FIA and FOM bring back the old tyre allocation for 2027": [
     "Formula 1's tyre rules will look familiar next year. The FIA and FOM have confirmed that the old tyre allocation returns for 2027. Each compound has its own name and colour again, instead of the generic soft, medium and hard labels.",
     "That means names like superhard, hard, medium, soft, supersoft, ultrasoft and hypersoft are back, each with its own sidewall colour. Some of them were already used in post-season testing at Yas Marina.",

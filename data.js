@@ -127,6 +127,7 @@ window.LEAGUE = {
   ],
 
   news: [
+    { tag: "Retirement",title: "Lewis Hamilton to retire from Formula 1", img: "img/hamilton-retire.webp", body: "The seven-time World Champion calls time on his career, leaving a Ferrari seat open for 2027.", round: 10 },
     { tag: "2027",      title: "FIA and FOM bring back the old tyre allocation for 2027", img: "img/tyres-2027.webp", body: "The colour-coded range from superhard to hypersoft returns next season.", round: 10 },
     { tag: "Testing",   title: "Leclerc fastest in Abu Dhabi post-season testing", img: "img/testing-abu.webp", body: "Charles Leclerc tops the timesheet with a 1:27.176, two tenths clear of Lando Norris.", round: 10 },
     { tag: "Race",      title: "Norris ends his title season with victory in Abu Dhabi", img: "img/winner-abu.webp", extra: ["img/results-abu.webp"], body: "A lights-to-flag win and the fastest lap at Yas Marina. Verstappen climbs from sixth to second and Russell secures runner-up in the championship.", round: 10 },
@@ -157,6 +158,7 @@ window.LEAGUE = {
   ],
 
   gallery: [
+    { title: "Breaking — Hamilton to retire", img: "img/hamilton-retire.webp", round: 10 },
     { title: "Breaking — old tyre allocation returns in 2027", img: "img/tyres-2027.webp", round: 10 },
     { title: "Post-season testing — Abu Dhabi", img: "img/testing-abu.webp", round: 10 },
     { title: "Final driver standings 2026", img: "img/standings-drivers-abu.webp", round: 10 },
