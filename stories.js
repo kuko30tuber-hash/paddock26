@@ -1,5 +1,10 @@
 // Long-form text for each news story, keyed by the story title in data.js
 window.STORIES = {
+  "Arvid Lindblad to drive for Lamborghini in 2027": [
+    "Arvid Lindblad stays with the Faenza team as it becomes Lamborghini F1. He is the first driver confirmed for the new-look outfit in 2027.",
+    "His rookie season was tough. He did not score a point and missed the final two rounds, when Pepe Martí took his seat. The team are keeping faith in him anyway, giving him a second year to build on that experience.",
+    "The second Lamborghini seat is still open. With Isack Hadjar promoted to Red Bull Racing, Liam Lawson, Pepe Martí and others are in the running. Fourteen of the 22 seats for 2027 are now filled."
+  ],
   "Leonardo Fornaroli joins Williams for 2027": [
     "Williams have filled the seat left by Carlos Sainz. Leonardo Fornaroli, the Italian who won the Formula 2 title with Invicta Racing after taking the Formula 3 crown the year before, will make his Formula 1 debut in 2027.",
     "Fornaroli will partner Alexander Albon, who finished ninth in the 2026 championship with 26 points. Williams ended the year fifth in the Constructors' Championship on 82 points.",
@@ -114,7 +119,7 @@ window.STORIES = {
   ],
   "Racing Bulls to become Lamborghini F1 in 2027": [
     "Racing Bulls will race as Lamborghini F1 from 2027, with a new lime-green identity.",
-    "Isack Hadjar and Arvid Lindblad are confirmed as the team's first line-up under the new name."
+    "The team's first line-up under the new name will be confirmed later."
   ],
   "Jak Crawford confirmed at Aston Martin for 2027": [
     "Jak Crawford will stay at Aston Martin for 2027, following his mid-season promotion in place of Lance Stroll.",
