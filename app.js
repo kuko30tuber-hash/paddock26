@@ -207,7 +207,7 @@
         <span class="nh-tag">${esc(n.tag)}</span>
         <h1 class="story-title">${esc(n.title)}</h1>
         <div class="story-meta">${L.season} season · After Round ${n.round}</div>
-        ${n.img ? `<img class="story-img" src="${n.img}" alt="">` : ""}
+        ${n.img ? `<img class="story-img" src="${n.img}" alt="">` : ""}${(n.extra || []).map(x => `<img class="story-img" src="${x}" alt="" loading="lazy">`).join("")}
         <div class="story-body">${paras.filter(Boolean).map(p => `<p>${esc(p)}</p>`).join("")}</div>
       </article>
       <div class="section-title" style="margin-top:40px"><h2>More stories</h2><a href="#news">View all →</a></div>
