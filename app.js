@@ -182,7 +182,7 @@
 
     grid2027() {
       return `<div class="page-head"><h1>2027 Grid</h1><p>Driver line-up for next season · Alpine becomes Renault, Racing Bulls becomes Lamborghini</p></div>
-      <img class="lu-img" src="img/lineup-2027.webp" alt="2027 driver line-up">`;
+      <img class="lu-img" src="img/lineup-2027-v4.webp" alt="2027 driver line-up">`;
     }
   };
 
