@@ -1,0 +1,89 @@
+// Long-form text for each news story, keyed by the story title in data.js
+window.STORIES = {
+  "Lando Norris is the 2026 World Champion": [
+    "Lando Norris is a two-time World Champion. He settled the 2026 title at the Hockenheimring with a round to spare, taking pole position, winning by more than ten seconds and setting the fastest lap.",
+    "It was not a straightforward run to the crown. Charles Leclerc won back-to-back races at Monza and Las Vegas in the middle of the season, and George Russell's victory in Mexico cut the gap to just 14 points with two rounds left. Each time, Norris had an answer.",
+    "He finishes the decisive weekend on 171 points, 29 clear of Russell, with five wins and four poles to his name. With his McLaren seat already confirmed for 2027, he heads into the new era as the man to beat."
+  ],
+  "Norris wins from pole at Hockenheim as McLaren take a 1-2": [
+    "Lando Norris converted pole into victory at the German Grand Prix, beating teammate Oscar Piastri by 10.679 seconds to seal a McLaren 1-2 and the World Championship.",
+    "Charles Leclerc was the driver of the day, climbing from P11 on the grid to complete the podium. Lewis Hamilton was fourth, while title rival George Russell could only manage fifth, which was not enough to keep the championship alive.",
+    "Norris also set the fastest lap of the race, a 1:15.099. Further back, Nico Hülkenberg finished P11 in his final home race, Pepe Martí was P15 on his Racing Bulls return and Jak Crawford came home P21."
+  ],
+  "McLaren are Constructors' Champions": [
+    "McLaren have won the 2026 Constructors' Championship. Their 1-2 at Hockenheim took them to 289 points, 60 clear of Ferrari, more than any team can score in the final round.",
+    "Both drivers played their part across the season. Norris took five wins on his way to the Drivers' title, while Oscar Piastri added a pole in Australia and a run of strong finishes, including second place in Germany.",
+    "Behind them, the fight for second is still open: Ferrari lead Mercedes by 39 points going into the finale."
+  ],
+  "Valtteri Bottas stays at Cadillac for 2027 and beyond": [
+    "Valtteri Bottas will remain with Cadillac for 2027 and beyond. The team are keeping experience on their side after a difficult first season in which they have yet to score a point.",
+    "With Sergio Pérez retiring at the end of the year, Bottas becomes the senior driver as Cadillac head into the new era. His teammate for 2027 has not yet been announced."
+  ],
+  "George Russell stays at Mercedes for 2027 and beyond": [
+    "George Russell has committed his future to Mercedes, staying with the team for 2027 and beyond.",
+    "Russell pushed Lando Norris for the title until the penultimate round, winning in Bahrain and Mexico along the way. He heads to the finale second in the standings on 142 points, fighting Leclerc and Piastri to keep runner-up spot.",
+    "With a new era starting in 2027, Mercedes have chosen stability, and Russell will start next season as one of the drivers to beat."
+  ],
+  "Charles Leclerc stays at Ferrari for 2027 and beyond": [
+    "Charles Leclerc will stay with Ferrari for 2027 and beyond, a show of faith from both sides at an important moment for the team.",
+    "His 2026 has had real highs: back-to-back wins from pole at Monza and Las Vegas, and a charge from P11 to the podium in Germany. A P9 in Mexico proved costly in the title fight, but Ferrari believe he is the driver to bring a championship back to Maranello."
+  ],
+  "Max Verstappen stays at Red Bull for 2027 and beyond": [
+    "Max Verstappen will remain at Red Bull Racing for 2027 and beyond, keeping the four-time World Champion with the team ahead of the new era.",
+    "It has been an interrupted season. Verstappen missed Monza and Las Vegas, with Pepe Martí stepping in, but he took pole in Spain and finished second in Mexico. He sits sixth in the standings on 78 points."
+  ],
+  "Pepe Martí to drive for Racing Bulls in the last two races": [
+    "Pepe Martí returns to the grid, driving for Racing Bulls in the final two rounds of the season in place of Arvid Lindblad.",
+    "It is Martí's second spell in Formula 1 this year. He stood in for Max Verstappen at Red Bull Racing at Monza and Las Vegas, qualifying P8 on his debut. On his Racing Bulls return in Germany he qualified P14 and finished P15.",
+    "Racing Bulls are fighting near the bottom of the Constructors' standings, so every point he can find will matter."
+  ],
+  "Arvid Lindblad to miss the last two races of the season": [
+    "Arvid Lindblad will miss the final two races of the 2026 season. Pepe Martí takes his seat at Racing Bulls for the remaining rounds.",
+    "It is a frustrating end to a learning year for the rookie, who has yet to score a point. His future is secure, though: he is confirmed alongside Isack Hadjar as the team becomes Lamborghini F1 in 2027."
+  ],
+  "German Grand Prix replaces the Qatar Grand Prix": [
+    "The German Grand Prix returns to the calendar at the Hockenheimring, taking the slot left by the cancelled Qatar Grand Prix.",
+    "Keeping the calendar the same length means no points disappear from the title fight. It also gave Nico Hülkenberg one last home race before his retirement."
+  ],
+  "Qatar Grand Prix will not take place in 2026": [
+    "The Qatar Grand Prix will not take place in 2026. The night race at Lusail has been removed from this season's calendar.",
+    "A replacement event was confirmed shortly afterwards: the German Grand Prix at the Hockenheimring."
+  ],
+  "Racing Bulls to become Lamborghini F1 in 2027": [
+    "Racing Bulls will race as Lamborghini F1 from 2027, with a new lime-green identity.",
+    "Isack Hadjar and Arvid Lindblad are confirmed as the team's first line-up under the new name."
+  ],
+  "Jak Crawford confirmed at Aston Martin for 2027": [
+    "Jak Crawford will stay at Aston Martin for 2027, following his mid-season promotion in place of Lance Stroll.",
+    "The American makes his full-season debut next year as the team prepares for the new era after Fernando Alonso's retirement."
+  ],
+  "Jak Crawford replaces Lance Stroll for the rest of the season": [
+    "Jak Crawford steps up to race for Aston Martin for the rest of 2026, replacing the released Lance Stroll.",
+    "He made his debut in Mexico, qualifying P21, and raced again in Germany as he gets up to speed alongside Fernando Alonso."
+  ],
+  "Lance Stroll released by Aston Martin with immediate effect": [
+    "Aston Martin have released Lance Stroll with immediate effect. Jak Crawford takes over the car for the remainder of the season."
+  ],
+  "Alpine to become Renault F1 Team in 2027": [
+    "Alpine will return to the Renault name in 2027, racing as Renault F1 Team in a yellow livery.",
+    "The team's 2027 driver line-up has not yet been confirmed, with Pierre Gasly leaving at the end of this season."
+  ],
+  "Lando Norris stays at McLaren for 2027": [
+    "Lando Norris has confirmed he will stay at McLaren for 2027. He went on to win the 2026 title, so the champion stays with the champion team for the new era."
+  ],
+  "Liam Lawson and Isack Hadjar swap seats": [
+    "Liam Lawson and Isack Hadjar have swapped seats. Lawson moves up to Red Bull Racing, while Hadjar returns to Racing Bulls.",
+    "Hadjar's future looks bright regardless: he is confirmed with the team as it becomes Lamborghini F1 in 2027."
+  ],
+  "Pepe Martí stands in for Max Verstappen at Monza and Las Vegas": [
+    "Pepe Martí was called up to replace Max Verstappen at Red Bull Racing for the Italian and Las Vegas Grands Prix.",
+    "The Spaniard impressed on his debut weekend at Monza, qualifying P8. Verstappen returned to the car in Spain."
+  ],
+  "Alonso, Hülkenberg and Pérez to retire at the end of 2026": [
+    "Three of the grid's most experienced drivers will retire at the end of the 2026 season: Fernando Alonso, Nico Hülkenberg and Sergio Pérez.",
+    "The final races brought emotional moments for each of them, including Pérez's last home race in Mexico and Hülkenberg's last home race in Germany."
+  ],
+  "Pierre Gasly to leave Alpine at the end of the season": [
+    "Pierre Gasly will leave Alpine at the end of 2026, as the team prepares to become Renault F1 Team. His next move has not yet been announced."
+  ]
+};

@@ -38,11 +38,12 @@
     </tbody></table></div>`;
   }
   const newsList = n => `<div class="news">${L.news.slice(0, n || 999).map(x => `
-    <div class="news-item">${x.img ? `<span class="news-img" style="background-image:url('${x.img}')"></span>` : ""}<span class="tag ${x.tag === "2027" ? "t2027" : x.tag}">${esc(x.tag)}</span>
+    <a class="news-item" href="#story/${L.news.indexOf(x)}">${x.img ? `<span class="news-img" style="background-image:url('${x.img}')"></span>` : ""}<span class="tag ${x.tag === "2027" ? "t2027" : x.tag}">${esc(x.tag)}</span>
     <div><h3>${esc(x.title)}</h3>${x.body ? `<p>${esc(x.body)}</p>` : ""}</div>
-    <span class="when">After R${x.round}</span></div>`).join("")}</div>`;
+    <span class="when">After R${x.round}</span></a>`).join("")}</div>`;
 
 
+  const sid = n => L.news.indexOf(n);
   const NI = L.news.filter(n => n.img);
   const NT = L.news.filter(n => !n.img || NI.indexOf(n) > 4);
   function newsHub() {
@@ -50,9 +51,9 @@
     const list = L.news.filter(n => n !== lead && !grid.includes(n)).slice(0, 5);
     return `<div class="section-title"><h2>Latest news</h2><a href="#news">View all →</a></div>
     <div class="nh">
-      <a class="nh-lead" href="#news" style="background-image:url('${lead.img}')"><div class="nh-lead-txt"><span class="nh-tag">${esc(lead.tag)}</span><h3>${esc(lead.title)}</h3></div></a>
-      <div class="nh-grid">${grid.map(n => `<a class="nh-card" href="#news"><div class="nh-img" style="background-image:url('${n.img}')"></div><h4>${esc(n.title)}</h4></a>`).join("")}</div>
-      <div class="nh-list">${list.map(n => `<a class="nh-row" href="#news"><h4>${esc(n.title)}</h4>${n.img ? `<span class="nh-thumb" style="background-image:url('${n.img}')"></span>` : `<span class="nh-thumb nh-thumb-tag">${esc(n.tag)}</span>`}</a>`).join("")}</div>
+      <a class="nh-lead" href="#story/${sid(lead)}" style="background-image:url('${lead.img}')"><div class="nh-lead-txt"><span class="nh-tag">${esc(lead.tag)}</span><h3>${esc(lead.title)}</h3></div></a>
+      <div class="nh-grid">${grid.map(n => `<a class="nh-card" href="#story/${sid(n)}"><div class="nh-img" style="background-image:url('${n.img}')"></div><h4>${esc(n.title)}</h4></a>`).join("")}</div>
+      <div class="nh-list">${list.map(n => `<a class="nh-row" href="#story/${sid(n)}"><h4>${esc(n.title)}</h4>${n.img ? `<span class="nh-thumb" style="background-image:url('${n.img}')"></span>` : `<span class="nh-thumb nh-thumb-tag">${esc(n.tag)}</span>`}</a>`).join("")}</div>
     </div>`;
   }
   function galleryRow() {
@@ -133,6 +134,23 @@
       <div class="rc-grid">${L.calendar.map(card).join("")}</div>`;
     },
 
+    story(param) {
+      const i = Number(param), n = L.news[i];
+      if (!n) return `<p class="empty">Story not found. <a href="#news">Back to news</a></p>`;
+      const paras = (window.STORIES || {})[n.title] || [n.body || ""];
+      const more = L.news.filter((x, j) => j !== i).slice(0, 4);
+      return `<article class="story">
+        <a class="story-back" href="#news">← All news</a>
+        <span class="nh-tag">${esc(n.tag)}</span>
+        <h1 class="story-title">${esc(n.title)}</h1>
+        <div class="story-meta">${L.season} season · After Round ${n.round}</div>
+        ${n.img ? `<img class="story-img" src="${n.img}" alt="">` : ""}
+        <div class="story-body">${paras.filter(Boolean).map(p => `<p>${esc(p)}</p>`).join("")}</div>
+      </article>
+      <div class="section-title" style="margin-top:40px"><h2>More stories</h2><a href="#news">View all →</a></div>
+      <div class="nh-grid story-more">${more.map(m => `<a class="nh-card" href="#story/${L.news.indexOf(m)}">${m.img ? `<div class="nh-img" style="background-image:url('${m.img}')"></div>` : `<div class="nh-img nh-noimg"><span>${esc(m.tag)}</span></div>`}<h4>${esc(m.title)}</h4></a>`).join("")}</div>`;
+    },
+
     news() {
       return `<div class="page-head"><h1>News</h1><p>Every breaking story from the ${L.season} season</p></div>${newsList()}`;
     },
@@ -160,7 +178,7 @@
     const [route, param] = (location.hash.slice(1) || "home").split("/");
     const page = pages[route] ? route : "home";
     $app.innerHTML = pages[page](param);
-    document.querySelectorAll(".nav a").forEach(a => a.classList.toggle("active", a.getAttribute("href") === "#" + page));
+    document.querySelectorAll(".nav a").forEach(a => a.classList.toggle("active", a.getAttribute("href") === "#" + (page === "story" ? "news" : page)));
     document.querySelector(".nav").classList.remove("open");
     $app.querySelectorAll("[data-go]").forEach(el => el.addEventListener("click", () => location.hash = el.dataset.go));
     $app.querySelectorAll(".tabs button[data-t]").forEach(b => b.addEventListener("click", () => {
