@@ -112,25 +112,32 @@
 
     calendar() {
       const next = L.calendar.find(r => !r.winner);
+      const code = k => D(k).last.normalize("NFD").replace(/[\u0300-\u036f]/g, "").slice(0, 3).toUpperCase();
+      const ord = ["1ST", "2ND", "3RD"];
+      const slot = (k, label, sub) => { const t = T(D(k).team); return `
+        <div class="rc-slot" style="--tc:${t.color}">
+          <span class="rc-pos">${label}</span>
+          <span class="rc-av" style="background-image:url('img/drivers/heads/${k}.webp')"></span>
+          <span class="rc-who"><b>${code(k)}</b><i>${esc(sub)}</i></span>
+        </div>`; };
       const card = r => {
         const done = !!r.winner, isNext = next && next.round === r.round;
         const res = L.results[r.round];
-        const podium = res ? res.race.slice(0, 3).map(x => x[0]) : (done ? [r.winner] : []);
-        const wt = done ? T(D(r.winner).team) : null;
-        return `<article class="rc ${done ? "rc-done" : ""} ${isNext ? "rc-next" : ""}" ${done ? `data-go="#results/${r.round}"` : ""} style="--tc:${wt ? wt.color : "var(--accent)"}">
-          <div class="rc-top"><span class="rc-round">Round ${r.round}</span>${isNext ? '<span class="rc-pill">Up next</span>' : done ? '<span class="rc-pill rc-pill-done">Finished</span>' : ""}</div>
-          <div class="rc-mid"><span class="rc-flag">${r.flag || "🏁"}</span><div><h3>${esc(r.name)}</h3><div class="rc-circ">${esc(r.circuit)}</div></div></div>
-          ${done ? `<div class="rc-pod">${podium.map((k, i) => `<div class="rc-p"><span class="rc-pos">${["1ST","2ND","3RD"][i]}</span><span class="rc-bar" style="background:${T(D(k).team).color}"></span><span class="rc-name">${esc(D(k).last)}</span></div>`).join("")}</div>
-            <div class="rc-foot"><span>Pole · <b>${esc(D(r.pole).last)}</b></span><span class="rc-link">Results →</span></div>`
-          : `<div class="rc-empty">${isNext ? "Season finale · date and venue to be confirmed" : "Coming up"}</div>`}
-          ${r.note ? `<div class="rc-note">${esc(r.note)}</div>` : ""}
+        let strip;
+        if (res) strip = res.race.slice(0, 3).map((x, i) => slot(x[0], ord[i], `${x[1]} PTS`)).join("");
+        else if (done) strip = slot(r.winner, "WIN", T(D(r.winner).team).name) + slot(r.pole, "POLE", T(D(r.pole).team).name);
+        else strip = `<div class="rc-slot rc-tbd">${isNext ? "Lights out soon · season finale" : "Coming up"}</div>`;
+        return `<article class="rc ${done ? "rc-done" : ""} ${isNext ? "rc-next" : ""}" ${res ? `data-go="#results/${r.round}"` : ""}>
+          <div class="rc-top"><span class="rc-round">Round ${r.round}</span>
+            <span class="rc-pill">${isNext ? "Up next" : done ? "&#9873; Finished" : "Upcoming"}</span></div>
+          <h3 class="rc-title">${r.iso ? `<img class="rc-flag" src="https://flagcdn.com/w80/${r.iso}.png" alt="">` : `<span>${r.flag || ""}</span>`}${esc(r.name)}</h3>
+          <div class="rc-circ">${esc(r.circuit)}${r.note ? ` · <span class="rc-note">${esc(r.note)}</span>` : ""}</div>
+          <div class="rc-strip">${strip}</div>
         </article>`;
       };
       const doneCount = L.calendar.filter(r => r.winner).length;
       return `<div class="page-head"><h1>${L.season} Schedule</h1><p>${doneCount} of ${L.calendar.length} rounds completed</p>
         <div class="rc-progress"><span style="width:${doneCount / L.calendar.length * 100}%"></span></div></div>
-      ${next ? `<div class="section-title"><h2>Up next</h2></div><div class="rc-grid rc-feature">${card(next)}</div>` : ""}
-      <div class="section-title" style="margin-top:26px"><h2>All rounds</h2></div>
       <div class="rc-grid">${L.calendar.map(card).join("")}</div>`;
     },
 
