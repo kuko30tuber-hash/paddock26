@@ -155,6 +155,8 @@ window.LEAGUE = {
   ],
 
   gallery: [
+    { title: "Final driver standings 2026", img: "img/standings-drivers-abu.webp", round: 10 },
+    { title: "Final team standings 2026", img: "img/standings-teams-abu.webp", round: 10 },
     { title: "Race winner — Norris, Abu Dhabi", img: "img/winner-abu.webp", round: 10 },
     { title: "Race results — Abu Dhabi", img: "img/results-abu.webp", round: 10 },
     { title: "Pole position — Norris, Abu Dhabi", img: "img/pole-abu.webp", round: 10 },
