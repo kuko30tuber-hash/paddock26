@@ -118,6 +118,7 @@ window.LEAGUE = {
   ],
 
   news: [
+    { tag: "Race",      title: "Race week: the season finale in Abu Dhabi", img: "img/poster-abu.webp", body: "Norris is already champion, but second place in both championships is still up for grabs at Yas Marina.", round: 9 },
     { tag: "2027", title: "2027 calendar revealed: 16 rounds, Hanoi debut and four returning venues", img: "img/calendar-2027.webp", body: "Bahrain opens the season on 12–14 March and Abu Dhabi closes it on 15–17 October, with four Sprint weekends.", round: 9 },
     { tag: "Champion",  title: "Lando Norris is the 2026 World Champion", img: "img/champion.webp", body: "Pole, victory and fastest lap in Germany seal his second consecutive title.", round: 9 },
     { tag: "Race",      title: "Norris wins from pole at Hockenheim as McLaren take a 1-2", img: "img/norris-win-ger.webp", round: 9 },
@@ -143,6 +144,7 @@ window.LEAGUE = {
   ],
 
   gallery: [
+    { title: "Race week — Abu Dhabi", img: "img/poster-abu.webp", round: 9 },
     { title: "2027 Calendar", img: "img/calendar-2027.webp", round: 9 },
     { title: "Constructors' Champions — McLaren", img: "img/mclaren-constructors.webp", round: 9 },
     { title: "Title scenario — Germany", img: "img/winif-ger.webp", round: 9 },

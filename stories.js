@@ -1,5 +1,11 @@
 // Long-form text for each news story, keyed by the story title in data.js
 window.STORIES = {
+  "Race week: the season finale in Abu Dhabi": [
+    "The 2026 season ends this weekend at Yas Marina, the tenth and final round. The title is already settled, since Lando Norris clinched it in Germany, but plenty is still up for grabs under the lights.",
+    "George Russell is second on 142 points, 21 ahead of Charles Leclerc and 24 ahead of Oscar Piastri. All three can still finish as runner-up, so the race for second could go down to the final laps.",
+    "In the Constructors' Championship, Ferrari lead Mercedes by 39 points for second place. A one-two finish is worth 43, so Mercedes need close to a perfect weekend and some bad luck for Ferrari.",
+    "It is also a farewell race. Fernando Alonso, Nico Hülkenberg and Sergio Pérez are all retiring at the end of the season, and Pierre Gasly says goodbye to Alpine before the team becomes Renault in 2027."
+  ],
   "2027 calendar revealed: 16 rounds, Hanoi debut and four returning venues": [
     "The 2027 calendar is out, and it looks very different from this year's. The season is shorter, with 16 rounds, and it starts under the lights in Bahrain on 12–14 March. It finishes at Yas Marina on 15–17 October.",
     "Bahrain and Jeddah open the year back to back in the Middle East. The paddock then heads to Asia: Sepang returns to the calendar, Hanoi hosts its first race, and Shanghai holds the first Sprint of the season.",
