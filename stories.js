@@ -1,5 +1,10 @@
 // Long-form text for each news story, keyed by the story title in data.js
 window.STORIES = {
+  "Kimi Antonelli stays at Mercedes for 2027": [
+    "Mercedes have confirmed that Kimi Antonelli will stay with the team in 2027. With George Russell already signed, Mercedes keep the same line-up for next season.",
+    "Antonelli finished eighth in the 2026 championship with 56 points. He ended the year strongly, climbing from ninth on the grid to sixth in the Abu Dhabi finale.",
+    "Mercedes are one of the few teams with both 2027 seats now filled. Elsewhere, Ferrari still need a replacement for the retiring Lewis Hamilton."
+  ],
   "Lewis Hamilton to retire from Formula 1": [
     "Lewis Hamilton has announced his retirement from Formula 1, ending the career of one of the most successful drivers the sport has ever seen. The seven-time World Champion leaves after the 2026 season with Ferrari.",
     "His final season had some highlights. He took pole position in Mexico, scored regular points finishes and finished fifth in the championship with 118 points. He signed off with fifth place in the Abu Dhabi finale.",
