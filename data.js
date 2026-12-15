@@ -127,6 +127,7 @@ window.LEAGUE = {
   ],
 
   news: [
+    { tag: "Contract",  title: "Leonardo Fornaroli joins Williams for 2027", img: "img/fornaroli-williams.webp", body: "The reigning Formula 2 champion steps up to F1 alongside Alexander Albon.", round: 10 },
     { tag: "Contract",  title: "Carlos Sainz returns to Ferrari for 2027", img: "img/sainz-ferrari.webp", body: "Sainz replaces the retiring Lewis Hamilton alongside Charles Leclerc.", round: 10 },
     { tag: "Contract",  title: "Isack Hadjar to drive for Red Bull in 2027", img: "img/hadjar-rbr.webp", body: "Hadjar returns to the senior team to partner Max Verstappen.", round: 10 },
     { tag: "Contract",  title: "Kimi Antonelli stays at Mercedes for 2027", img: "img/antonelli-stays.webp", body: "Mercedes keep an unchanged line-up for next season alongside George Russell.", round: 10 },
@@ -161,6 +162,7 @@ window.LEAGUE = {
   ],
 
   gallery: [
+    { title: "Breaking — Fornaroli to Williams", img: "img/fornaroli-williams.webp", round: 10 },
     { title: "Greatest of all time — Lewis Hamilton", img: "img/hamilton-goat.webp", round: 10 },
     { title: "Breaking — Hamilton to retire", img: "img/hamilton-retire.webp", round: 10 },
     { title: "Breaking — old tyre allocation returns in 2027", img: "img/tyres-2027.webp", round: 10 },
@@ -196,7 +198,7 @@ window.LEAGUE = {
     { team: "renault",     drivers: ["TBC", "TBC"] },
     { team: "haas",        drivers: ["bearman", "TBC"] },
     { team: "lamborghini", drivers: ["TBC", "TBC"] },
-    { team: "williams",    drivers: ["albon", "TBC"] },
+    { team: "williams",    drivers: ["albon", "fornaroli"] },
     { team: "audi",        drivers: ["TBC", "bortoleto"] },
     { team: "cadillac",    drivers: ["bottas", "TBC"] }
   ],

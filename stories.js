@@ -1,5 +1,10 @@
 // Long-form text for each news story, keyed by the story title in data.js
 window.STORIES = {
+  "Leonardo Fornaroli joins Williams for 2027": [
+    "Williams have filled the seat left by Carlos Sainz. Leonardo Fornaroli, the Italian who won the Formula 2 title with Invicta Racing after taking the Formula 3 crown the year before, will make his Formula 1 debut in 2027.",
+    "Fornaroli will partner Alexander Albon, who finished ninth in the 2026 championship with 26 points. Williams ended the year fifth in the Constructors' Championship on 82 points.",
+    "He is the first rookie confirmed for 2027. Thirteen of the 22 seats are now filled, with Renault and Lamborghini still to announce either of their drivers."
+  ],
   "Carlos Sainz returns to Ferrari for 2027": [
     "Carlos Sainz is going back to Ferrari. He will replace the retiring Lewis Hamilton and partner Charles Leclerc in 2027, a pairing that raced together at Maranello before.",
     "Sainz had a strong 2026 with Williams. He finished seventh in the championship on 56 points, the team's top scorer, and took seventh place in the Abu Dhabi finale.",
