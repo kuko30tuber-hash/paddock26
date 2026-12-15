@@ -39,7 +39,7 @@ window.STORIES = {
   ],
   "Arvid Lindblad to miss the last two races of the season": [
     "Arvid Lindblad will miss the final two races of the 2026 season. Pepe Martí takes his seat at Racing Bulls for the remaining rounds.",
-    "It is a frustrating end to a learning year for the rookie, who has yet to score a point. His future is secure, though: he is confirmed alongside Isack Hadjar as the team becomes Lamborghini F1 in 2027."
+    "It is a frustrating end to a learning year for the rookie, who has yet to score a point. His 2027 seat has not been confirmed yet, with the team set to become Lamborghini F1."
   ],
   "German Grand Prix replaces the Qatar Grand Prix": [
     "The German Grand Prix returns to the calendar at the Hockenheimring, taking the slot left by the cancelled Qatar Grand Prix.",
@@ -73,7 +73,7 @@ window.STORIES = {
   ],
   "Liam Lawson and Isack Hadjar swap seats": [
     "Liam Lawson and Isack Hadjar have swapped seats. Lawson moves up to Red Bull Racing, while Hadjar returns to Racing Bulls.",
-    "Hadjar's future looks bright regardless: he is confirmed with the team as it becomes Lamborghini F1 in 2027."
+    "Hadjar's 2027 seat is still to be confirmed as the team prepares to become Lamborghini F1."
   ],
   "Pepe Martí stands in for Max Verstappen at Monza and Las Vegas": [
     "Pepe Martí was called up to replace Max Verstappen at Red Bull Racing for the Italian and Las Vegas Grands Prix.",

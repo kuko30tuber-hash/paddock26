@@ -141,7 +141,7 @@ window.LEAGUE = {
     { team: "astonmartin", drivers: ["crawford", "TBC"] },
     { team: "renault",     drivers: ["TBC", "TBC"] },
     { team: "haas",        drivers: ["bearman", "TBC"] },
-    { team: "lamborghini", drivers: ["hadjar", "lindblad"] },
+    { team: "lamborghini", drivers: ["TBC", "TBC"] },
     { team: "williams",    drivers: ["albon", "TBC"] },
     { team: "audi",        drivers: ["TBC", "bortoleto"] },
     { team: "cadillac",    drivers: ["bottas", "TBC"] }
