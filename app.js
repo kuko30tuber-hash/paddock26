@@ -156,14 +156,21 @@
     },
 
     drivers() {
+      const ISO = { GBR:"gb", AUS:"au", MON:"mc", ITA:"it", NED:"nl", NZL:"nz", ESP:"es", THA:"th", FRA:"fr", ARG:"ar", GER:"de", BRA:"br", USA:"us", CAN:"ca", MEX:"mx", FIN:"fi" };
       const order = L.driverStandings.map(r => r[0]);
-      return `<div class="page-head"><h1>Drivers</h1><p>${order.length} drivers raced in ${L.season}</p></div>
-      <div class="grid3">${order.map(k => { const d = D(k), t = T(d.team); return `
-        <div class="dcard"><div class="stripe" style="background:${t.color}"></div><span class="natb">${esc(d.nat)}</span>
-          <div class="body"><div class="first">${esc(d.first)}</div><div class="lastn">${esc(d.last)}${L.champions.driver === k ? ' <span class="crown">♛</span>' : ""}</div>
-          <div class="first" style="margin-top:2px">${esc(t.name)}</div>
-          <div class="meta"><div><span>Pos</span><b>P${posOf(k)}</b></div><div><span>Pts</span><b>${ptsOf(k)}</b></div><div><span>Wins</span><b>${wins[k] || 0}</b></div><div><span>Poles</span><b>${poles[k] || 0}</b></div></div>
-          ${d.note ? `<div class="note">${esc(d.note)}</div>` : ""}</div></div>`; }).join("")}</div>`;
+      const helmet = `<svg class="dc-ph" viewBox="0 0 200 220" aria-hidden="true"><path d="M100 18c-46 0-78 34-78 82 0 30 10 52 24 66h108c16-12 30-34 30-60 0-50-36-88-84-88z" fill="currentColor"/><path d="M40 92c20-8 52-12 86-10 18 1 34 6 44 12v26c-22-6-52-9-86-7-18 1-34 4-44 8z" fill="rgba(0,0,0,.35)"/><path d="M30 190c18-14 44-20 70-20s52 6 70 20v30H30z" fill="currentColor"/></svg>`;
+      return `<div class="page-head"><h1>Drivers</h1><p>${order.length} drivers raced in ${L.season} · ordered by championship position</p></div>
+      <div class="dgrid">${order.map(k => { const d = D(k), t = T(d.team), iso = ISO[d.nat]; return `
+        <div class="dc" style="--tc:${t.color}" title="P${posOf(k)} · ${ptsOf(k)} pts · ${wins[k] || 0} wins · ${poles[k] || 0} poles">
+          <div class="dc-txt">
+            <div class="dc-first">${esc(d.first)}</div>
+            <div class="dc-last">${esc(d.last)}${L.champions.driver === k ? " ♛" : ""}</div>
+            <div class="dc-team">${esc(t.name)}</div>
+            <div class="dc-num">${d.num != null ? d.num : ""}</div>
+          </div>
+          ${d.photo ? `<img class="dc-img" src="${esc(d.photo)}" alt="${esc(d.first + " " + d.last)}" loading="lazy">` : helmet}
+          ${iso ? `<img class="dc-flag" src="https://flagcdn.com/w80/${iso}.png" alt="${esc(d.nat)}" loading="lazy">` : ""}
+        </div>`; }).join("")}</div>`;
     },
 
     grid2027() {
