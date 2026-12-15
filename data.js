@@ -2,7 +2,7 @@
 window.LEAGUE = {
   name: "PADDOCK 26",
   season: 2026,
-  updatedAfter: "Round 9 — Germany",
+  updatedAfter: "Round 10 — Abu Dhabi",
 
   teams: {
     mclaren:      { name: "McLaren",          color: "#FF8000", ink: "#111" },
@@ -59,7 +59,7 @@ window.LEAGUE = {
     { round: 7, iso: "tr", name: "Türkiye", flag: "🇹🇷",    circuit: "Istanbul Park",                pole: "norris",     winner: "norris" },
     { round: 8, iso: "mx", name: "Mexico", flag: "🇲🇽",     circuit: "Autódromo Hermanos Rodríguez", pole: "hamilton",   winner: "russell" },
     { round: 9, iso: "de", name: "Germany", flag: "🇩🇪",    circuit: "Hockenheimring",               pole: "norris",     winner: "norris" },
-    { round: 10, iso: "ae", name: "Abu Dhabi", flag: "🇦🇪", circuit: "Yas Marina Circuit",           pole: "norris",         winner: null, note: "Season finale" }
+    { round: 10, iso: "ae", name: "Abu Dhabi", flag: "🇦🇪", circuit: "Yas Marina Circuit",           pole: "norris",         winner: "norris", note: "Season finale" }
   ],
 
   // 2027 calendar (sprint: true = sprint weekend)
@@ -98,7 +98,11 @@ window.LEAGUE = {
     10: {
       qualifying: ["norris","russell","piastri","leclerc","hamilton","sainz","verstappen","albon","lawson","antonelli","alonso","bottas","perez","bearman","ocon","hadjar","gasly","bortoleto","crawford","colapinto","marti","hulkenberg"],
       qualiTimes: ["1:23.737","+0.131","+0.538","+0.623","+0.635","+0.647","+0.703","+0.796","+1.098","+1.158","+1.295","+1.523","+1.545","+1.616","+1.640","+1.796","+1.825","+1.891","+1.994","+2.480","+2.597","+3.015"],
-      race: []
+      race: [
+        ["norris",25],["verstappen",18],["russell",15],["piastri",12],["hamilton",10],["antonelli",8],["sainz",6],["leclerc",4],["gasly",2],["lawson",1],
+        ["ocon",0],["alonso",0],["albon",0],["marti",0],["hadjar",0],["hulkenberg",0],["bearman",0],["bortoleto",0],["colapinto",0],["crawford",0],["perez",0],["bottas",0]
+      ],
+      fastestLap: { driver: "norris", time: "1:27.476" }
     },
     9: {
       qualifying: ["norris","leclerc","hamilton","piastri","russell","albon","verstappen","gasly","hulkenberg","lawson","bearman","sainz","antonelli","marti","bortoleto","perez","alonso","bottas","ocon","colapinto","hadjar","crawford"],
@@ -112,19 +116,20 @@ window.LEAGUE = {
 
   // Standings after the latest round. move: +up / -down / 0 same
   driverStandings: [
-    ["norris",171,0],["russell",142,0],["leclerc",121,0],["piastri",118,0],["hamilton",108,0],["verstappen",78,0],
-    ["sainz",50,1],["antonelli",48,-1],["albon",26,0],["gasly",14,1],["hadjar",13,-1],["lawson",5,3],
-    ["alonso",4,-1],["bearman",4,-1],["hulkenberg",4,-1],["colapinto",2,0],["ocon",1,0],
+    ["norris",196,0],["russell",157,0],["piastri",130,1],["leclerc",125,-1],["hamilton",118,0],["verstappen",96,0],
+    ["sainz",56,0],["antonelli",56,0],["albon",26,0],["gasly",16,0],["hadjar",13,0],["lawson",6,0],
+    ["alonso",4,0],["bearman",4,0],["hulkenberg",4,0],["colapinto",2,0],["ocon",1,0],
     ["bottas",0,0],["lindblad",0,0],["marti",0,0],["bortoleto",0,0],["perez",0,0],["stroll",0,0],["crawford",0,0]
   ],
   teamStandings: [
-    ["mclaren",289],["ferrari",229],["mercedes",190],["redbull",94],["williams",76],["alpine",16],
+    ["mclaren",326],["ferrari",243],["mercedes",213],["redbull",113],["williams",82],["alpine",18],
     ["haas",5],["audi",4],["astonmartin",4],["racingbulls",2],["cadillac",0]
   ],
 
   news: [
-    { tag: "Qualifying", title: "Norris on pole for the finale, Russell alongside", img: "img/pole-abu.webp", body: "Lando Norris takes his fifth pole of the season by 0.131s from George Russell, with Oscar Piastri third.", round: 9 },
-    { tag: "Race",      title: "Race week: the season finale in Abu Dhabi", img: "img/poster-abu.webp", body: "Norris is already champion, but second place in both championships is still up for grabs at Yas Marina.", round: 9 },
+    { tag: "Race",      title: "Norris ends his title season with victory in Abu Dhabi", body: "A lights-to-flag win and the fastest lap at Yas Marina. Verstappen climbs from sixth to second and Russell secures runner-up in the championship.", round: 10 },
+    { tag: "Qualifying", title: "Norris on pole for the finale, Russell alongside", img: "img/pole-abu.webp", body: "Lando Norris takes his fifth pole of the season by 0.131s from George Russell, with Oscar Piastri third.", round: 10 },
+    { tag: "Race",      title: "Race week: the season finale in Abu Dhabi", img: "img/poster-abu.webp", body: "Norris is already champion, but second place in both championships is still up for grabs at Yas Marina.", round: 10 },
     { tag: "2027", title: "2027 calendar revealed: 16 rounds, Hanoi debut and four returning venues", img: "img/calendar-2027.webp", body: "Bahrain opens the season on 12–14 March and Abu Dhabi closes it on 15–17 October, with four Sprint weekends.", round: 9 },
     { tag: "Champion",  title: "Lando Norris is the 2026 World Champion", img: "img/champion.webp", body: "Pole, victory and fastest lap in Germany seal his second consecutive title.", round: 9 },
     { tag: "Race",      title: "Norris wins from pole at Hockenheim as McLaren take a 1-2", img: "img/norris-win-ger.webp", round: 9 },
@@ -150,9 +155,9 @@ window.LEAGUE = {
   ],
 
   gallery: [
-    { title: "Pole position — Norris, Abu Dhabi", img: "img/pole-abu.webp", round: 9 },
-    { title: "Qualifying — Abu Dhabi", img: "img/quali-abu.webp", round: 9 },
-    { title: "Race week — Abu Dhabi", img: "img/poster-abu.webp", round: 9 },
+    { title: "Pole position — Norris, Abu Dhabi", img: "img/pole-abu.webp", round: 10 },
+    { title: "Qualifying — Abu Dhabi", img: "img/quali-abu.webp", round: 10 },
+    { title: "Race week — Abu Dhabi", img: "img/poster-abu.webp", round: 10 },
     { title: "2027 Calendar", img: "img/calendar-2027.webp", round: 9 },
     { title: "Constructors' Champions — McLaren", img: "img/mclaren-constructors.webp", round: 9 },
     { title: "Title scenario — Germany", img: "img/winif-ger.webp", round: 9 },

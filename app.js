@@ -104,14 +104,14 @@
           <div class="champ-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10v2h3v3a5 5 0 0 1-4.6 5A5 5 0 0 1 13 15.9V18h3v3H8v-3h3v-2.1A5 5 0 0 1 8.6 13 5 5 0 0 1 4 8V5h3zm0 4H6v1a3 3 0 0 0 1.4 2.5A7 7 0 0 1 7 8zm10 0v1a7 7 0 0 1-.4 2.5A3 3 0 0 0 18 8V7z"/></svg>${L.season} World Champion</div>
           <h1><span class="f">${esc(D(ch).first)}</span><span class="l">${esc(D(ch).last)}</span></h1>
           <div class="champ-sub">${esc(T(D(ch).team).name)} · Back-to-back champion · Clinched ${esc(L.champions.clinched)}</div>
-          <p>${esc(full(ch))} wraps up back-to-back titles with a round to spare, and ${esc(T(L.champions.constructor).name)} take the Constructors' crown.</p>
+          <p>${esc(full(ch))} is a back-to-back World Champion, ending the season with victory in Abu Dhabi, and ${esc(T(L.champions.constructor).name)} are Constructors' Champions.</p>
           <div class="champ-stats">
             <div><b>${wins[ch] || 0}</b><span>Wins</span></div>
             <div><b>${poles[ch] || 0}</b><span>Poles</span></div>
             <div><b>${ptsOf(ch)}</b><span>Points</span></div>
             <div><b>+${ptsOf(ch) - ptsOf(L.driverStandings[1][0])}</b><span>Lead</span></div>
           </div>
-          <a class="champ-next" href="#calendar">Next: Round ${lastRound + 1}${L.calendar[lastRound] ? " · " + esc(L.calendar[lastRound].name) : ""} →</a>
+          ${L.calendar[lastRound] ? `<a class="champ-next" href="#calendar">Next: Round ${lastRound + 1} · ${esc(L.calendar[lastRound].name)} →</a>` : `<a class="champ-next" href="#calendar/2027">Season complete · See the 2027 calendar →</a>`}
         </div>
         <img class="champ-img" src="img/hero-norris.webp" alt="${esc(full(ch))}">
       </section>

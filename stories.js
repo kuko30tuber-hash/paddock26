@@ -1,5 +1,12 @@
 // Long-form text for each news story, keyed by the story title in data.js
 window.STORIES = {
+  "Norris ends his title season with victory in Abu Dhabi": [
+    "Lando Norris finished his championship season the way he won it. He led from pole to the flag at Yas Marina, set the fastest lap of the race with a 1:27.476, and crossed the line 2.5 seconds clear. It is his sixth win of 2026.",
+    "Max Verstappen was the driver of the day. He started sixth and finished second, his best result in weeks. George Russell lost a place to him but finished third. That was enough to secure second in the championship by 27 points.",
+    "Oscar Piastri finished fourth and moved past Charles Leclerc into third in the standings. Leclerc started 14th and recovered to eighth, but it was not enough to keep the place. Lewis Hamilton was fifth and Kimi Antonelli climbed from ninth to sixth. Carlos Sainz, Pierre Gasly from 17th on the grid, and Liam Lawson completed the points.",
+    "In the Constructors' Championship, Ferrari kept second place on 243 points, 30 ahead of Mercedes. McLaren finish the year as champions on 326.",
+    "It was a quiet farewell for the departing drivers. Fernando Alonso finished 12th and Nico Hülkenberg climbed from last to 16th. Sergio Pérez's final race ended in retirement, and Valtteri Bottas also failed to finish."
+  ],
   "Norris on pole for the finale, Russell alongside": [
     "Lando Norris will start the season finale from pole after a 1:23.737 in one-shot qualifying at Yas Marina. It is his fifth pole of 2026 and his second in a row.",
     "George Russell was 0.131s slower and starts alongside him on the front row. That puts him in a strong position to protect second place in the championship. His closest challengers, Oscar Piastri and Charles Leclerc, start third and fourth.",
