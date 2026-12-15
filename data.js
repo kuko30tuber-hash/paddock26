@@ -97,7 +97,7 @@ window.LEAGUE = {
   news: [
     { tag: "Champion",  title: "Lando Norris is the 2026 World Champion", img: "img/champion.webp", body: "Pole, victory and fastest lap in Germany seal his second consecutive title.", round: 9 },
     { tag: "Race",      title: "Norris wins from pole at Hockenheim as McLaren take a 1-2", img: "img/norris-win-ger.webp", round: 9 },
-    { tag: "Champion",  title: "McLaren are Constructors' Champions", body: "A 1-2 at Hockenheim puts McLaren out of reach with a round to spare.", round: 9 },
+    { tag: "Champion",  title: "McLaren are Constructors' Champions", img: "img/mclaren-constructors.webp", body: "A 1-2 at Hockenheim puts McLaren out of reach with a round to spare.", round: 9 },
     { tag: "Contract",  title: "Valtteri Bottas stays at Cadillac for 2027 and beyond", img: "img/bottas-stays.webp", round: 9 },
     { tag: "Contract",  title: "George Russell stays at Mercedes for 2027 and beyond", img: "img/russell-stays.webp", round: 9 },
     { tag: "Contract",  title: "Charles Leclerc stays at Ferrari for 2027 and beyond", img: "img/leclerc-stays.webp", round: 9 },
@@ -119,6 +119,7 @@ window.LEAGUE = {
   ],
 
   gallery: [
+    { title: "Constructors' Champions — McLaren", img: "img/mclaren-constructors.webp", round: 9 },
     { title: "Title scenario — Germany", img: "img/winif-ger.webp", round: 9 },
     { title: "Pole — Norris, Germany", img: "img/pole-norris-ger.webp", round: 9 },
     { title: "Race week — Germany", img: "img/poster-ger.webp", round: 9 },
