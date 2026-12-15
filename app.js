@@ -2,6 +2,7 @@
   const L = window.LEAGUE;
   const $app = document.getElementById("app");
   document.getElementById("updated").textContent = L.updatedAfter;
+  const u2=document.getElementById("updated2"); if(u2) u2.textContent = L.updatedAfter;
 
   const T = k => L.teams[k] || { name: k, color: "#666", ink: "#fff" };
   const D = k => L.drivers[k];
@@ -51,9 +52,10 @@
         <p>${esc(full(ch))} wraps up back-to-back titles with a round to spare, and ${esc(T(L.champions.constructor).name)} take the Constructors' crown.</p>
         <div class="chips"><span class="chip">${wins[ch] || 0} wins</span><span class="chip">${poles[ch] || 0} poles</span><span class="chip">${ptsOf(ch)} pts</span><span class="chip">Next: Round ${lastRound + 1}</span></div>
       </section>
+      <div class="section-title"><h2>Standings</h2><a href="#standings">Full standings →</a></div>
       <div class="grid2">
-        <div><div class="section-title"><h2>Drivers</h2><a href="#standings">Full standings →</a></div>${driverTable(10)}</div>
-        <div><div class="section-title"><h2>Teams</h2><a href="#standings">Full standings →</a></div>${teamTable(11)}</div>
+        <div class="panel"><div class="panel-head"><span>Drivers</span><a href="#standings">View all →</a></div>${driverTable(10)}</div>
+        <div class="panel"><div class="panel-head"><span>Teams</span><a href="#standings">View all →</a></div>${teamTable(11)}</div>
       </div>
       <div class="section-title" style="margin-top:28px"><h2>Latest news</h2><a href="#news">All news →</a></div>
       ${newsList(5)}`;
