@@ -1,5 +1,11 @@
 // Long-form text for each news story, keyed by the story title in data.js
 window.STORIES = {
+  "Norris on pole for the finale, Russell alongside": [
+    "Lando Norris will start the season finale from pole after a 1:23.737 in one-shot qualifying at Yas Marina. It is his fifth pole of 2026 and his second in a row.",
+    "George Russell was 0.131s slower and starts alongside him on the front row. That puts him in a strong position to protect second place in the championship. His closest challengers, Oscar Piastri and Charles Leclerc, start third and fourth.",
+    "Lewis Hamilton qualified fifth, ahead of Carlos Sainz and Max Verstappen. Alexander Albon, Liam Lawson and Kimi Antonelli complete the top ten. Antonelli's 10th place is a setback for Mercedes in their fight with Ferrari for second in the Constructors'.",
+    "Fernando Alonso and Sergio Pérez, both racing for the last time, start 11th and 13th. Nico Hülkenberg's final weekend started badly: he qualified last, three seconds off pole."
+  ],
   "Race week: the season finale in Abu Dhabi": [
     "The 2026 season ends this weekend at Yas Marina, the tenth and final round. The title is already settled, since Lando Norris clinched it in Germany, but plenty is still up for grabs under the lights.",
     "George Russell is second on 142 points, 21 ahead of Charles Leclerc and 24 ahead of Oscar Piastri. All three can still finish as runner-up, so the race for second could go down to the final laps.",
