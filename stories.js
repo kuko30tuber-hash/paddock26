@@ -1,5 +1,10 @@
 // Long-form text for each news story, keyed by the story title in data.js
 window.STORIES = {
+  "Isack Hadjar to drive for Red Bull in 2027": [
+    "Isack Hadjar is going back to Red Bull Racing. He will partner Max Verstappen in 2027, after spending the second half of 2026 at Racing Bulls following his seat swap with Liam Lawson.",
+    "Hadjar finished the year 11th in the championship on 13 points, and showed good pace in Abu Dhabi post-season testing, where he was fifth fastest.",
+    "The decision leaves Liam Lawson without a confirmed seat for 2027. Racing Bulls, who become Lamborghini F1 next season, still have both their seats open."
+  ],
   "Kimi Antonelli stays at Mercedes for 2027": [
     "Mercedes have confirmed that Kimi Antonelli will stay with the team in 2027. With George Russell already signed, Mercedes keep the same line-up for next season.",
     "Antonelli finished eighth in the 2026 championship with 56 points. He ended the year strongly, climbing from ninth on the grid to sixth in the Abu Dhabi finale.",
