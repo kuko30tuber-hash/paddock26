@@ -126,3 +126,35 @@ th.r{text-align:right}
   td,th{padding:8px}
   .hide-sm{display:none}
 }
+
+/* schedule cards */
+.rc-progress{height:6px;background:var(--panel2);border-radius:999px;margin-top:14px;overflow:hidden;max-width:420px}
+.rc-progress span{display:block;height:100%;background:linear-gradient(90deg,var(--accent),var(--accent2))}
+.rc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.rc-feature{grid-template-columns:1fr}
+.rc{position:relative;display:flex;flex-direction:column;gap:14px;padding:18px 18px 16px;border-radius:14px;background:var(--panel);border:1px solid var(--line);overflow:hidden;transition:transform .15s,border-color .15s}
+.rc::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--tc)}
+.rc-done{cursor:pointer}
+.rc-done:hover{transform:translateY(-3px);border-color:#3a3d4d}
+.rc-next{background:linear-gradient(135deg,#2a1608,#15161e 60%);border-color:#5a2a12}
+.rc-feature .rc{padding:26px 28px}
+.rc-feature .rc h3{font-size:46px}
+.rc-top{display:flex;justify-content:space-between;align-items:center}
+.rc-round{font-family:"Barlow Condensed";font-weight:800;text-transform:uppercase;font-size:15px;color:var(--muted);letter-spacing:.06em}
+.rc-pill{font-family:"Barlow Condensed";font-weight:700;text-transform:uppercase;font-size:12px;padding:3px 10px;border-radius:999px;background:var(--accent);color:#fff}
+.rc-pill-done{background:var(--panel2);color:var(--muted)}
+.rc-mid{display:flex;gap:14px;align-items:center}
+.rc-flag{font-size:40px;line-height:1}
+.rc h3{font-size:clamp(22px,2.4vw,28px);overflow-wrap:anywhere;font-weight:800;font-style:italic;line-height:.95}
+.rc-circ{color:var(--muted);font-size:13px;margin-top:3px}
+.rc-pod{display:flex;flex-direction:column;gap:6px;padding-top:12px;border-top:1px solid var(--line)}
+.rc-p{display:flex;align-items:center;gap:10px}
+.rc-pos{font-family:"Barlow Condensed";font-weight:800;font-size:13px;width:30px;color:var(--muted)}
+.rc-p:first-child .rc-pos{color:var(--gold)}
+.rc-bar{width:3px;height:18px;border-radius:2px}
+.rc-name{font-family:"Barlow Condensed";font-weight:800;text-transform:uppercase;font-size:20px}
+.rc-foot{display:flex;justify-content:space-between;font-size:13px;color:var(--muted)}
+.rc-foot b{color:var(--text)}
+.rc-link{color:var(--text)}
+.rc-empty{color:var(--muted);font-size:14px;padding-top:12px;border-top:1px dashed var(--line)}
+.rc-note{font-size:12px;color:var(--gold)}

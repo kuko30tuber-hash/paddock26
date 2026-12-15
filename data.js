@@ -50,16 +50,16 @@ window.LEAGUE = {
   champions: { driver: "norris", constructor: "mclaren", clinched: "Round 9 — Germany" },
 
   calendar: [
-    { round: 1,  name: "Australia",  circuit: "Albert Park",                  pole: "piastri",    winner: "norris" },
-    { round: 2,  name: "Bahrain",    circuit: "Bahrain International Circuit", pole: "norris",     winner: "russell" },
-    { round: 3,  name: "Austria",    circuit: "Red Bull Ring",                pole: "norris",     winner: "norris" },
-    { round: 4,  name: "Italy",      circuit: "Monza",                        pole: "leclerc",    winner: "leclerc" },
-    { round: 5,  name: "Las Vegas",  circuit: "Las Vegas Strip Circuit",      pole: "leclerc",    winner: "leclerc" },
-    { round: 6,  name: "Spain",      circuit: "Madring, Madrid",              pole: "verstappen", winner: "norris" },
-    { round: 7,  name: "Türkiye",    circuit: "Istanbul Park",                pole: "norris",     winner: "norris" },
-    { round: 8,  name: "Mexico",     circuit: "Autódromo Hermanos Rodríguez", pole: "hamilton",   winner: "russell" },
-    { round: 9,  name: "Germany",    circuit: "Hockenheimring",               pole: "norris",     winner: "norris", note: "Replaced the cancelled Qatar GP" },
-    { round: 10, name: "Final round", circuit: "To be confirmed",             pole: null,         winner: null }
+    { round: 1,  name: "Australia", flag: "🇦🇺",  circuit: "Albert Park",                  pole: "piastri",    winner: "norris" },
+    { round: 2,  name: "Bahrain", flag: "🇧🇭",    circuit: "Bahrain International Circuit", pole: "norris",     winner: "russell" },
+    { round: 3,  name: "Austria", flag: "🇦🇹",    circuit: "Red Bull Ring",                pole: "norris",     winner: "norris" },
+    { round: 4,  name: "Italy", flag: "🇮🇹",      circuit: "Monza",                        pole: "leclerc",    winner: "leclerc" },
+    { round: 5,  name: "Las Vegas", flag: "🇺🇸",  circuit: "Las Vegas Strip Circuit",      pole: "leclerc",    winner: "leclerc" },
+    { round: 6,  name: "Spain", flag: "🇪🇸",      circuit: "Madring, Madrid",              pole: "verstappen", winner: "norris" },
+    { round: 7,  name: "Türkiye", flag: "🇹🇷",    circuit: "Istanbul Park",                pole: "norris",     winner: "norris" },
+    { round: 8,  name: "Mexico", flag: "🇲🇽",     circuit: "Autódromo Hermanos Rodríguez", pole: "hamilton",   winner: "russell" },
+    { round: 9,  name: "Germany", flag: "🇩🇪",    circuit: "Hockenheimring",               pole: "norris",     winner: "norris", note: "Replaced the cancelled Qatar GP" },
+    { round: 10, name: "Final round", flag: "🏁", circuit: "To be confirmed",             pole: null,         winner: null }
   ],
 
   // Full classifications we have on file (others show winner + pole only)
