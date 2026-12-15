@@ -1,0 +1,133 @@
+// All league data lives here. Update this file after each round.
+window.LEAGUE = {
+  name: "PADDOCK 26",
+  season: 2026,
+  updatedAfter: "Round 9 — Germany",
+
+  teams: {
+    mclaren:      { name: "McLaren",          color: "#FF8000", ink: "#111" },
+    ferrari:      { name: "Ferrari",          color: "#E8002D", ink: "#fff" },
+    mercedes:     { name: "Mercedes",         color: "#00D7B6", ink: "#111" },
+    redbull:      { name: "Red Bull Racing",  color: "#1E2A78", ink: "#fff" },
+    williams:     { name: "Williams",         color: "#1868DB", ink: "#fff" },
+    alpine:       { name: "Alpine",           color: "#0093CC", ink: "#fff" },
+    haas:         { name: "Haas",             color: "#D9DADC", ink: "#111" },
+    audi:         { name: "Audi",             color: "#D7001D", ink: "#fff" },
+    astonmartin:  { name: "Aston Martin",     color: "#006F62", ink: "#fff" },
+    racingbulls:  { name: "Racing Bulls",     color: "#3554D1", ink: "#fff" },
+    cadillac:     { name: "Cadillac",         color: "#9EA2A8", ink: "#111" },
+    renault:      { name: "Renault F1 Team",  color: "#FFD100", ink: "#111" },
+    lamborghini:  { name: "Lamborghini F1",   color: "#62D246", ink: "#111" }
+  },
+
+  drivers: {
+    norris:     { first: "Lando",     last: "Norris",     team: "mclaren",     nat: "GBR" },
+    piastri:    { first: "Oscar",     last: "Piastri",    team: "mclaren",     nat: "AUS" },
+    leclerc:    { first: "Charles",   last: "Leclerc",    team: "ferrari",     nat: "MON" },
+    hamilton:   { first: "Lewis",     last: "Hamilton",   team: "ferrari",     nat: "GBR" },
+    russell:    { first: "George",    last: "Russell",    team: "mercedes",    nat: "GBR" },
+    antonelli:  { first: "Kimi",      last: "Antonelli",  team: "mercedes",    nat: "ITA" },
+    verstappen: { first: "Max",       last: "Verstappen", team: "redbull",     nat: "NED" },
+    lawson:     { first: "Liam",      last: "Lawson",     team: "redbull",     nat: "NZL", note: "Swapped seats with Hadjar mid-season" },
+    sainz:      { first: "Carlos",    last: "Sainz",      team: "williams",    nat: "ESP" },
+    albon:      { first: "Alexander", last: "Albon",      team: "williams",    nat: "THA" },
+    gasly:      { first: "Pierre",    last: "Gasly",      team: "alpine",      nat: "FRA", note: "Leaving Alpine at season end" },
+    colapinto:  { first: "Franco",    last: "Colapinto",  team: "alpine",      nat: "ARG" },
+    bearman:    { first: "Oliver",    last: "Bearman",    team: "haas",        nat: "GBR" },
+    ocon:       { first: "Esteban",   last: "Ocon",       team: "haas",        nat: "FRA" },
+    hulkenberg: { first: "Nico",      last: "Hülkenberg", team: "audi",        nat: "GER", note: "Retiring at season end" },
+    bortoleto:  { first: "Gabriel",   last: "Bortoleto",  team: "audi",        nat: "BRA" },
+    alonso:     { first: "Fernando",  last: "Alonso",     team: "astonmartin", nat: "ESP", note: "Retiring at season end" },
+    crawford:   { first: "Jak",       last: "Crawford",   team: "astonmartin", nat: "USA", note: "Replaced Stroll from Round 8" },
+    stroll:     { first: "Lance",     last: "Stroll",     team: "astonmartin", nat: "CAN", note: "Released after Round 7" },
+    hadjar:     { first: "Isack",     last: "Hadjar",     team: "racingbulls", nat: "FRA", note: "Swapped seats with Lawson mid-season" },
+    lindblad:   { first: "Arvid",     last: "Lindblad",   team: "racingbulls", nat: "GBR", note: "Misses the final two rounds" },
+    marti:      { first: "Pepe",      last: "Martí",      team: "racingbulls", nat: "ESP", note: "Stood in for Verstappen (R4–R5), Racing Bulls from R9" },
+    perez:      { first: "Sergio",    last: "Pérez",      team: "cadillac",    nat: "MEX", note: "Retiring at season end" },
+    bottas:     { first: "Valtteri",  last: "Bottas",     team: "cadillac",    nat: "FIN" }
+  },
+
+  champions: { driver: "norris", constructor: "mclaren", clinched: "Round 9 — Germany" },
+
+  calendar: [
+    { round: 1,  name: "Australia",  circuit: "Albert Park",                  pole: "piastri",    winner: "norris" },
+    { round: 2,  name: "Bahrain",    circuit: "Bahrain International Circuit", pole: "norris",     winner: "russell" },
+    { round: 3,  name: "Austria",    circuit: "Red Bull Ring",                pole: "norris",     winner: "norris" },
+    { round: 4,  name: "Italy",      circuit: "Monza",                        pole: "leclerc",    winner: "leclerc" },
+    { round: 5,  name: "Las Vegas",  circuit: "Las Vegas Strip Circuit",      pole: "leclerc",    winner: "leclerc" },
+    { round: 6,  name: "Spain",      circuit: "Madring, Madrid",              pole: "verstappen", winner: "norris" },
+    { round: 7,  name: "Türkiye",    circuit: "Istanbul Park",                pole: "norris",     winner: "norris" },
+    { round: 8,  name: "Mexico",     circuit: "Autódromo Hermanos Rodríguez", pole: "hamilton",   winner: "russell" },
+    { round: 9,  name: "Germany",    circuit: "Hockenheimring",               pole: "norris",     winner: "norris", note: "Replaced the cancelled Qatar GP" },
+    { round: 10, name: "Final round", circuit: "To be confirmed",             pole: null,         winner: null }
+  ],
+
+  // Full classifications we have on file (others show winner + pole only)
+  results: {
+    8: {
+      qualifying: ["hamilton","verstappen","piastri","leclerc","russell","sainz","antonelli","norris","albon","lawson","ocon","hulkenberg","alonso","hadjar","lindblad","perez","bottas","colapinto","bearman","bortoleto","crawford","gasly"],
+      race: [
+        ["russell",25],["verstappen",18],["hamilton",15],["norris",12],["antonelli",10],["piastri",8],["albon",6],["sainz",4],["leclerc",2],["lawson",1],
+        ["ocon",0],["alonso",0],["hulkenberg",0],["perez",0]
+      ],
+      fastestLap: { driver: "antonelli", time: "1:18.222" }
+    },
+    9: {
+      qualifying: ["norris","leclerc","hamilton","piastri","russell","albon","verstappen","gasly","hulkenberg","lawson","bearman","sainz","antonelli","marti","bortoleto","perez","alonso","bottas","ocon","colapinto","hadjar","crawford"],
+      race: [
+        ["norris",25],["piastri",18],["leclerc",15],["hamilton",12],["russell",10],["verstappen",8],["sainz",6],["albon",4],["lawson",2],["gasly",1],
+        ["hulkenberg",0],["colapinto",0],["antonelli",0],["bearman",0],["marti",0],["ocon",0],["perez",0],["alonso",0],["hadjar",0],["bortoleto",0],["crawford",0],["bottas",0]
+      ],
+      fastestLap: { driver: "norris", time: "1:15.099" }
+    }
+  },
+
+  // Standings after the latest round. move: +up / -down / 0 same
+  driverStandings: [
+    ["norris",171,0],["russell",142,0],["leclerc",121,0],["piastri",118,0],["hamilton",108,0],["verstappen",78,0],
+    ["sainz",50,1],["antonelli",48,-1],["albon",26,0],["gasly",14,1],["hadjar",13,-1],["lawson",5,3],
+    ["alonso",4,-1],["bearman",4,-1],["hulkenberg",4,-1],["colapinto",2,0],["ocon",1,0],
+    ["bottas",0,0],["lindblad",0,0],["marti",0,0],["bortoleto",0,0],["perez",0,0],["stroll",0,0],["crawford",0,0]
+  ],
+  teamStandings: [
+    ["mclaren",289],["ferrari",229],["mercedes",190],["redbull",94],["williams",76],["alpine",16],
+    ["haas",5],["audi",4],["astonmartin",4],["racingbulls",2],["cadillac",0]
+  ],
+
+  news: [
+    { tag: "Champion",  title: "McLaren are Constructors' Champions", body: "A 1-2 at Hockenheim puts McLaren out of reach with a round to spare.", round: 9 },
+    { tag: "Champion",  title: "Lando Norris is the 2026 World Champion", body: "Pole, victory and fastest lap in Germany seal his second consecutive title.", round: 9 },
+    { tag: "Contract",  title: "Valtteri Bottas stays at Cadillac for 2027 and beyond", round: 9 },
+    { tag: "Contract",  title: "George Russell stays at Mercedes for 2027 and beyond", round: 9 },
+    { tag: "Contract",  title: "Charles Leclerc stays at Ferrari for 2027 and beyond", round: 9 },
+    { tag: "Contract",  title: "Max Verstappen stays at Red Bull for 2027 and beyond", round: 9 },
+    { tag: "Driver",    title: "Pepe Martí to drive for Racing Bulls in the last two races", body: "Replaces Arvid Lindblad.", round: 9 },
+    { tag: "Driver",    title: "Arvid Lindblad to miss the last two races of the season", round: 9 },
+    { tag: "Calendar",  title: "German Grand Prix replaces the Qatar Grand Prix", round: 8 },
+    { tag: "Calendar",  title: "Qatar Grand Prix will not take place in 2026", round: 8 },
+    { tag: "2027",      title: "Racing Bulls to become Lamborghini F1 in 2027", round: 7 },
+    { tag: "Contract",  title: "Jak Crawford confirmed at Aston Martin for 2027", round: 7 },
+    { tag: "Driver",    title: "Jak Crawford replaces Lance Stroll for the rest of the season", round: 7 },
+    { tag: "Driver",    title: "Lance Stroll released by Aston Martin with immediate effect", round: 7 },
+    { tag: "2027",      title: "Alpine to become Renault F1 Team in 2027", round: 6 },
+    { tag: "Contract",  title: "Lando Norris stays at McLaren for 2027", round: 6 },
+    { tag: "Driver",    title: "Liam Lawson and Isack Hadjar swap seats", round: 6 },
+    { tag: "Driver",    title: "Pepe Martí stands in for Max Verstappen at Monza and Las Vegas", round: 4 },
+    { tag: "Retirement",title: "Alonso, Hülkenberg and Pérez to retire at the end of 2026", round: 3 },
+    { tag: "Driver",    title: "Pierre Gasly to leave Alpine at the end of the season", round: 3 }
+  ],
+
+  grid2027: [
+    { team: "mclaren",     drivers: ["Lando Norris", "TBC"] },
+    { team: "ferrari",     drivers: ["Charles Leclerc", "TBC"] },
+    { team: "mercedes",    drivers: ["George Russell", "TBC"] },
+    { team: "redbull",     drivers: ["Max Verstappen", "TBC"] },
+    { team: "williams",    drivers: ["TBC", "TBC"] },
+    { team: "renault",     drivers: ["TBC", "TBC"] },
+    { team: "haas",        drivers: ["TBC", "TBC"] },
+    { team: "audi",        drivers: ["TBC", "TBC"] },
+    { team: "astonmartin", drivers: ["Jak Crawford", "TBC"] },
+    { team: "lamborghini", drivers: ["Isack Hadjar", "Arvid Lindblad"] },
+    { team: "cadillac",    drivers: ["Valtteri Bottas", "TBC"] }
+  ]
+};
