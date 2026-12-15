@@ -168,7 +168,7 @@
             <div class="dc-team">${esc(t.name)}</div>
             <div class="dc-num">${d.num != null ? d.num : ""}</div>
           </div>
-          ${d.photo ? `<img class="dc-img" src="${esc(d.photo)}" alt="${esc(d.first + " " + d.last)}" loading="lazy">` : helmet}
+          <img class="dc-img" src="${esc(d.photo || "img/drivers/" + k + ".png")}" alt="${esc(d.first + " " + d.last)}" loading="lazy" onerror="this.remove()">${helmet}
           ${iso ? `<img class="dc-flag" src="https://flagcdn.com/w80/${iso}.png" alt="${esc(d.nat)}" loading="lazy">` : ""}
         </div>`; }).join("")}</div>`;
     },

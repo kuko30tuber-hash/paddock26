@@ -1,0 +1,1 @@
+Put driver cut-outs here as PNG, named by driver key: norris.png, russell.png, leclerc.png, piastri.png, hamilton.png, verstappen.png, sainz.png, antonelli.png, albon.png, gasly.png, hadjar.png, lawson.png, alonso.png, bearman.png, hulkenberg.png, colapinto.png, ocon.png, bottas.png, lindblad.png, marti.png, bortoleto.png, perez.png, stroll.png, crawford.png

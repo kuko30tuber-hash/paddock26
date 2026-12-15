@@ -268,6 +268,7 @@ td.pos,td.pts,.drv .last,.rc-name,.dcard .lastn,.tcard .head,.round h3,.rc h3,.s
 .dc-team{font-size:13px;font-weight:600;margin-top:6px;opacity:.95}
 .dc-num{font-family:"Titillium Web",sans-serif;font-weight:900;font-style:italic;font-size:clamp(26px,2.4vw,36px);line-height:1;margin-top:10px;letter-spacing:-1px}
 .dc-img{position:absolute;right:4%;bottom:0;height:92%;width:auto;object-fit:contain;z-index:1}
+.dc-img+.dc-ph{display:none}
 .dc-ph{position:absolute;right:8%;bottom:0;height:80%;width:auto;color:rgba(255,255,255,.16);z-index:1}
 .dc-flag{position:absolute;left:16px;bottom:14px;width:22px;height:22px;border-radius:50%;object-fit:cover;border:2px solid #fff;z-index:2;background:#fff}
 @media (max-width:1100px){.dgrid{grid-template-columns:repeat(2,1fr)}}
