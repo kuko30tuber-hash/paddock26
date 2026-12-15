@@ -1,5 +1,10 @@
 // Long-form text for each news story, keyed by the story title in data.js
 window.STORIES = {
+  "FIA and FOM bring back the old tyre allocation for 2027": [
+    "Formula 1's tyre rules will look familiar next year. The FIA and FOM have confirmed that the old tyre allocation returns for 2027. Each compound has its own name and colour again, instead of the generic soft, medium and hard labels.",
+    "That means names like superhard, hard, medium, soft, supersoft, ultrasoft and hypersoft are back, each with its own sidewall colour. Some of them were already used in post-season testing at Yas Marina.",
+    "With a wider range of compounds to pick from, each race weekend can get a different tyre selection. That makes strategy harder to predict across the 16-round 2027 calendar."
+  ],
   "Leclerc fastest in Abu Dhabi post-season testing": [
     "Charles Leclerc ended a difficult finale on a better note. He topped post-season testing at Yas Marina with a 1:27.176 on the ultrasoft tyre, 0.205s quicker than world champion Lando Norris, who used the supersoft.",
     "Red Bull Racing were strong too. Max Verstappen and Liam Lawson were third and fourth, less than a tenth apart. Isack Hadjar put Racing Bulls fifth, ahead of Oscar Piastri.",
