@@ -202,5 +202,5 @@ window.LEAGUE = {
     { team: "audi",        drivers: ["TBC", "bortoleto"] },
     { team: "cadillac",    drivers: ["bottas", "TBC"] }
   ],
-  photo27: { hadjar: "img/drivers/bust/hadjar27.webp", lindblad: "img/drivers/bust/lindblad27.webp" }
+  photo27: { fornaroli: "img/drivers/bust/fornaroli27.png", hadjar: "img/drivers/bust/hadjar27.webp", lindblad: "img/drivers/bust/lindblad27.webp" }
 };
