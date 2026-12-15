@@ -127,7 +127,7 @@ window.LEAGUE = {
   ],
 
   news: [
-    { tag: "Race",      title: "Norris ends his title season with victory in Abu Dhabi", body: "A lights-to-flag win and the fastest lap at Yas Marina. Verstappen climbs from sixth to second and Russell secures runner-up in the championship.", round: 10 },
+    { tag: "Race",      title: "Norris ends his title season with victory in Abu Dhabi", img: "img/results-abu.webp", body: "A lights-to-flag win and the fastest lap at Yas Marina. Verstappen climbs from sixth to second and Russell secures runner-up in the championship.", round: 10 },
     { tag: "Qualifying", title: "Norris on pole for the finale, Russell alongside", img: "img/pole-abu.webp", body: "Lando Norris takes his fifth pole of the season by 0.131s from George Russell, with Oscar Piastri third.", round: 10 },
     { tag: "Race",      title: "Race week: the season finale in Abu Dhabi", img: "img/poster-abu.webp", body: "Norris is already champion, but second place in both championships is still up for grabs at Yas Marina.", round: 10 },
     { tag: "2027", title: "2027 calendar revealed: 16 rounds, Hanoi debut and four returning venues", img: "img/calendar-2027.webp", body: "Bahrain opens the season on 12–14 March and Abu Dhabi closes it on 15–17 October, with four Sprint weekends.", round: 9 },
@@ -155,6 +155,7 @@ window.LEAGUE = {
   ],
 
   gallery: [
+    { title: "Race results — Abu Dhabi", img: "img/results-abu.webp", round: 10 },
     { title: "Pole position — Norris, Abu Dhabi", img: "img/pole-abu.webp", round: 10 },
     { title: "Qualifying — Abu Dhabi", img: "img/quali-abu.webp", round: 10 },
     { title: "Race week — Abu Dhabi", img: "img/poster-abu.webp", round: 10 },
