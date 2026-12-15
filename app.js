@@ -38,18 +38,18 @@
     </tbody></table></div>`;
   }
   const tdot = k => `<span class="st-dot" style="--tc:${T(k).color}"></span>`;
-  function stDrivers() {
-    return `<div class="st-card"><table class="st"><thead><tr><th>Pos.</th><th>Driver</th><th class="hide-sm">Nationality</th><th class="hide-sm">Team</th><th class="r">Pts.</th></tr></thead><tbody>
-      ${L.driverStandings.map(([k, p], i) => { const d = D(k); return `<tr><td>${i + 1}</td>
+  function stDrivers(limit, compact) {
+    return `<div class="st-card"><table class="st"><thead><tr><th>Pos.</th><th>Driver</th>${compact ? "" : '<th class="hide-sm">Nationality</th>'}<th class="hide-sm">Team</th><th class="r">Pts.</th></tr></thead><tbody>
+      ${L.driverStandings.slice(0, limit || 99).map(([k, p], i) => { const d = D(k); return `<tr><td>${i + 1}</td>
         <td><span class="st-who"><span class="st-av" style="--tc:${T(d.team).color};background-image:url('img/drivers/heads/${k}.webp')"></span>${esc(d.first)} ${esc(d.last)}${L.champions.driver === k ? ' <span class="st-crown">♛</span>' : ""}</span></td>
-        <td class="hide-sm">${esc(d.nat)}</td>
+        ${compact ? "" : `<td class="hide-sm">${esc(d.nat)}</td>`}
         <td class="hide-sm"><span class="st-who">${tdot(d.team)}${esc(T(d.team).name)}</span></td>
         <td class="r">${p}</td></tr>`; }).join("")}
     </tbody></table></div>`;
   }
-  function stTeams() {
+  function stTeams(limit) {
     return `<div class="st-card"><table class="st"><thead><tr><th>Pos.</th><th>Team</th><th class="r">Pts.</th></tr></thead><tbody>
-      ${L.teamStandings.map(([k, p], i) => `<tr><td>${i + 1}</td><td><span class="st-who">${tdot(k)}${esc(T(k).name)}${L.champions.constructor === k ? ' <span class="st-crown">♛</span>' : ""}</span></td><td class="r">${p}</td></tr>`).join("")}
+      ${L.teamStandings.slice(0, limit || 99).map(([k, p], i) => `<tr><td>${i + 1}</td><td><span class="st-who">${tdot(k)}${esc(T(k).name)}${L.champions.constructor === k ? ' <span class="st-crown">♛</span>' : ""}</span></td><td class="r">${p}</td></tr>`).join("")}
     </tbody></table></div>`;
   }
   const newsList = n => `<div class="news">${L.news.slice(0, n || 999).map(x => `
@@ -100,8 +100,8 @@
       ${newsHub()}
       <div class="section-title" style="margin-top:40px"><h2>Standings</h2><a href="#standings">Full standings →</a></div>
       <div class="grid2">
-        <div class="panel"><div class="panel-head"><span>Drivers</span><a href="#standings">View all →</a></div>${driverTable(10)}</div>
-        <div class="panel"><div class="panel-head"><span>Teams</span><a href="#standings">View all →</a></div>${teamTable(11)}</div>
+        <div class="st-home"><div class="st-ph"><span>Drivers</span><a href="#standings">View all →</a></div>${stDrivers(10, true)}</div>
+        <div class="st-home"><div class="st-ph"><span>Teams</span><a href="#standings">View all →</a></div>${stTeams(11)}</div>
       </div>
       ${galleryRow()}`;
     },
