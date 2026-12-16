@@ -1,5 +1,10 @@
 // Long-form text for each news story, keyed by the story title in data.js
 window.STORIES = {
+  "Alex Albon stays at Williams for 2027": [
+    "Alex Albon will stay at Williams Racing for 2027, continuing one of the longest partnerships between a driver and a team on the current grid.",
+    "Albon finished ninth in the 2026 championship with 26 points and helped Williams to fifth in the Constructors' standings on 82 points. With Carlos Sainz returning to Ferrari, he becomes the clear team leader.",
+    "His new teammate is Leonardo Fornaroli, the reigning Formula 2 champion, so Albon's experience will be key as Williams try to build on their best result in years."
+  ],
   "Franco Colapinto stays at Renault for 2027": [
     "Franco Colapinto will stay with the Enstone team for 2027, as Alpine becomes the Renault F1 Team. He partners Gabriele Minì, completing the line-up.",
     "The Argentine scored 2 points in 2026. With Pierre Gasly gone to Aston Martin, Colapinto becomes the more experienced driver in a young pairing and is expected to lead the team's development.",

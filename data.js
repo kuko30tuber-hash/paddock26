@@ -127,6 +127,7 @@ window.LEAGUE = {
   ],
 
   news: [
+    { tag: "Contract",  title: "Alex Albon stays at Williams for 2027", img: "img/albon-williams.webp", body: "Albon stays at Williams and will lead the team alongside rookie Leonardo Fornaroli.", round: 10 },
     { tag: "Contract",  title: "Franco Colapinto stays at Renault for 2027", img: "img/colapinto-renault.webp", body: "Colapinto stays on and partners Gabriele Minì in Renault's new era.", round: 10 },
     { tag: "Contract",  title: "Gabriele Minì joins Renault for 2027", img: "img/mini-renault.webp", body: "The Alpine Academy graduate is the first driver confirmed for the new Renault F1 Team.", round: 10 },
     { tag: "Contract",  title: "Liam Lawson joins Cadillac for 2027", img: "img/lawson-cadillac.webp", body: "Lawson leaves the Red Bull family to partner Valtteri Bottas at Cadillac.", round: 10 },
@@ -170,6 +171,7 @@ window.LEAGUE = {
   ],
 
   gallery: [
+    { title: "Breaking — Albon stays at Williams", img: "img/albon-williams.webp", round: 10 },
     { title: "Breaking — Colapinto stays at Renault", img: "img/colapinto-renault.webp", round: 10 },
     { title: "Breaking — Minì to Renault", img: "img/mini-renault.webp", round: 10 },
     { title: "Breaking — Lawson to Cadillac", img: "img/lawson-cadillac.webp", round: 10 },
