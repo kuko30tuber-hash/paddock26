@@ -3,7 +3,7 @@ window.STORIES = {
   "Esteban Ocon joins Audi for 2027": [
     "Esteban Ocon will race for Audi in 2027. He leaves Haas after two seasons and takes the seat left by the retired Nico Hülkenberg.",
     "Audi scored only 4 points in 2026, and all of them came from Hülkenberg. Ocon brings the experience of a Grand Prix winner with more than 150 starts. That will matter to a manufacturer team still building its first years in Formula 1.",
-    "He partners Gabriel Bortoleto, who stays on for a second season. Audi's 2027 line-up is now complete."
+    "He partners Gabriel Bortoleto, who stays with the team. Audi's 2027 line-up is now complete."
   ],
   "Dino Beganovic joins Haas for 2027": [
     "Haas have confirmed Dino Beganovic for 2027. The Swedish Ferrari Driver Academy member makes his Formula 1 debut with the American team.",
