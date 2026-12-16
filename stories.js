@@ -1,5 +1,10 @@
 // Long-form text for each news story, keyed by the story title in data.js
 window.STORIES = {
+  "Oscar Piastri stays at McLaren for 2027": [
+    "Oscar Piastri will stay at McLaren for 2027, alongside back-to-back world champion Lando Norris.",
+    "The Australian finished third in the 2026 championship with 130 points. He passed Charles Leclerc at the final round in Abu Dhabi, and his points helped McLaren win the Constructors' title with 326.",
+    "McLaren's decision fills the last open seat on the grid. Every team has now confirmed its 2027 line-up."
+  ],
   "The 2027 grid is complete: Piastri stays at McLaren": [
     "The final seat is filled. Oscar Piastri will stay at McLaren for 2027 alongside double world champion Lando Norris, completing the 22-driver grid.",
     "Piastri finished third in the 2026 championship with 130 points, helping McLaren to the Constructors' title with 326 points. Keeping both drivers makes McLaren the clear favourites again.",
