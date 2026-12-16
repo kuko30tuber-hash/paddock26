@@ -1,14 +1,31 @@
 (() => {
-  const L = window.LEAGUE;
+  const L26 = window.LEAGUE, L27 = window.LEAGUE27;
+  const CUR = L27.season;                       // current season
+  const SHARED = { news: L26.news, gallery: L26.gallery, grid2027: L26.grid2027 };
+  const SEASONS = { 2026: L26, 2027: Object.assign(L27, SHARED) };
+  let L = SEASONS[CUR];
   const $app = document.getElementById("app");
-  document.getElementById("updated").textContent = L.updatedAfter;
-  const u2=document.getElementById("updated2"); if(u2) u2.textContent = L.updatedAfter;
+  document.getElementById("updated").textContent = `${CUR} season · ${L27.updatedAfter}`;
+  const started27 = L27.calendar.some(r => r.winner);
+  const cta = document.querySelector(".util-cta");
+  if (cta) cta.innerHTML = started27 ? `Updated after <b>${L27.updatedAfter}</b>` : `<b>Pre-season</b> · Round 1 ${L27.calendar[0].name}, ${L27.calendar[0].date}`;
+  const us = document.getElementById("useason"); if (us) us.textContent = CUR + " season";
 
   const T = k => L.teams[k] || { name: k, color: "#666", ink: "#fff" };
   const D = k => L.drivers[k];
   const full = k => `${D(k).first} ${D(k).last}`;
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-  const lastRound = Math.max(...L.calendar.filter(r => r.winner).map(r => r.round));
+  let lastRound = 0, wins = {}, poles = {};
+  const Y = () => L.season === CUR ? "" : "/" + L.season;   // hash suffix for the archive season
+  const head = k => D(k).head || `img/drivers/heads/${k}.webp`;
+  function useSeason(y) {
+    L = SEASONS[y] || SEASONS[CUR];
+    const done = L.calendar.filter(r => r.winner).map(r => r.round);
+    lastRound = done.length ? Math.max(...done) : 0;
+    wins = {}; poles = {};
+    L.calendar.forEach(r => { if (r.winner) wins[r.winner] = (wins[r.winner] || 0) + 1; if (r.pole) poles[r.pole] = (poles[r.pole] || 0) + 1; });
+  }
+  const isChamp = k => L.champions.driver === k;
 
   const drvCell = (k, teamOverride) => {
     const d = D(k), t = T(teamOverride || d.team);
@@ -18,9 +35,6 @@
   };
   const mv = m => m > 0 ? `<span class="mv up">▲${m}</span>` : m < 0 ? `<span class="mv down">▼${-m}</span>` : `<span class="mv same">–</span>`;
 
-  // derived stats
-  const wins = {}, poles = {};
-  L.calendar.forEach(r => { if (r.winner) wins[r.winner] = (wins[r.winner] || 0) + 1; if (r.pole) poles[r.pole] = (poles[r.pole] || 0) + 1; });
   const posOf = k => L.driverStandings.findIndex(r => r[0] === k) + 1;
   const ptsOf = k => (L.driverStandings.find(r => r[0] === k) || [0, 0])[1];
 
@@ -41,7 +55,7 @@
   function stDrivers(limit, compact) {
     return `<div class="st-card"><table class="st"><thead><tr><th>Pos.</th><th>Driver</th>${compact ? "" : '<th class="hide-sm">Nationality</th>'}<th class="hide-sm">Team</th><th class="r">Pts.</th></tr></thead><tbody>
       ${L.driverStandings.slice(0, limit || 99).map(([k, p], i) => { const d = D(k); return `<tr><td>${i + 1}</td>
-        <td><span class="st-who"><span class="st-av" style="--tc:${T(d.team).color};background-image:url('img/drivers/heads/${k}.webp')"></span>${esc(d.first)} ${esc(d.last)}${L.champions.driver === k ? ' <span class="st-crown">♛</span>' : ""}</span></td>
+        <td><span class="st-who"><span class="st-av" style="--tc:${T(d.team).color};background-image:url('${head(k)}')"></span>${esc(d.first)} ${esc(d.last)}${L.champions.driver === k ? ' <span class="st-crown">♛</span>' : ""}</span></td>
         ${compact ? "" : `<td class="hide-sm">${esc(d.nat)}</td>`}
         <td class="hide-sm"><span class="st-who">${tdot(d.team)}${esc(T(d.team).name)}</span></td>
         <td class="r">${p}</td></tr>`; }).join("")}
@@ -55,21 +69,7 @@
   function yearMenu(cur, base) {
     base = base || "calendar";
     return `<details class="cal-ydd"><summary class="cal-year">${cur} <svg viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></summary>
-      <div class="cal-ymenu"><a href="#${base}"${cur == 2026 ? ' class="on"' : ""}>2026</a><a href="#${base}/2027"${cur == 2027 ? ' class="on"' : ""}>2027</a></div></details>`;
-  }
-  function calendar27() {
-    const C = L.calendar2027;
-    const card = r => `<article class="rc rc27">
-        <div class="rc-top"><span class="rc-round">Round ${r.round}</span><span class="rc-pill">${esc(r.date)}</span></div>
-        <h3 class="rc-title"><img class="rc-flag" src="https://flagcdn.com/w80/${r.iso}.png" alt="">${esc(r.name)}</h3>
-        <div class="rc-circ">${esc(r.circuit)}${r.tag ? ` · <span class="rc-note">${esc(r.tag)}</span>` : ""}</div>
-        <div class="rc-strip"><div class="rc-slot rc-tbd">${r.sprint ? '<span class="rc-sprint">Sprint weekend</span>' : "Grand Prix weekend"}</div></div>
-      </article>`;
-    return `<section class="cal-banner"><div class="cal-inner">${yearMenu(2027)}
-        <h1>${L.season + 1} Formula One World Championship Race Calendar</h1>
-        <div class="cal-prog"><span>${C.length} rounds · ${C.filter(r => r.sprint).length} sprints · ${C[0].date} – ${C[C.length - 1].date}</span></div>
-      </div></section>
-      <div class="rc-grid">${C.map(card).join("")}</div>`;
+      <div class="cal-ymenu">${Object.keys(SEASONS).map(y => `<a href="#${base}${y == CUR ? "" : "/" + y}"${cur == y ? ' class="on"' : ""}>${y}</a>`).join("")}</div></details>`;
   }
   const newsList = n => `<div class="news">${L.news.slice(0, n || 999).map(x => `
     <a class="news-item" href="#story/${L.news.indexOf(x)}">${x.img ? `<span class="news-img" style="background-image:url('${x.img}')"></span>` : ""}<span class="tag ${x.tag === "2027" ? "t2027" : x.tag}">${esc(x.tag)}</span>
@@ -95,14 +95,17 @@
     <div class="gal">${L.gallery.map(g => `<a class="gal-item" href="${g.img}" target="_blank" rel="noopener"><div class="gal-img" style="background-image:url('${g.img}')"><span class="gal-r">R${g.round}</span></div><h4>${esc(g.title)}</h4></a>`).join("")}</div>`;
   }
 
-  const pages = {
-    home() {
-      const ch = L.champions.driver;
-      return `
-      <section class="champ" style="--tc:${T(D(ch).team).color}">
+  const ISO = { GBR:"gb", AUS:"au", MON:"mc", ITA:"it", NED:"nl", NZL:"nz", ESP:"es", THA:"th", FRA:"fr", ARG:"ar", GER:"de", BRA:"br", USA:"us", CAN:"ca", MEX:"mx", FIN:"fi", SWE:"se", COL:"co" };
+  const flag = iso => `<img class="rc-flag" src="https://flagcdn.com/w80/${iso}.png" alt="">`;
+  const trophy = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10v2h3v3a5 5 0 0 1-4.6 5A5 5 0 0 1 13 15.9V18h3v3H8v-3h3v-2.1A5 5 0 0 1 8.6 13 5 5 0 0 1 4 8V5h3zm0 4H6v1a3 3 0 0 0 1.4 2.5A7 7 0 0 1 7 8zm10 0v1a7 7 0 0 1-.4 2.5A3 3 0 0 0 18 8V7z"/></svg>`;
+  const headWithMenu = (title, sub, base) => `<div class="page-head dr-head"><div><h1>${title}</h1>${sub ? `<p>${sub}</p>` : ""}</div>${yearMenu(L.season, base)}</div>`;
+
+  function heroFinished() {   // a completed season: champion hero
+    const ch = L.champions.driver;
+    return `<section class="champ" style="--tc:${T(D(ch).team).color}">
         <div class="champ-num">${D(ch).num != null ? D(ch).num : ""}</div>
         <div class="champ-txt">
-          <div class="champ-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10v2h3v3a5 5 0 0 1-4.6 5A5 5 0 0 1 13 15.9V18h3v3H8v-3h3v-2.1A5 5 0 0 1 8.6 13 5 5 0 0 1 4 8V5h3zm0 4H6v1a3 3 0 0 0 1.4 2.5A7 7 0 0 1 7 8zm10 0v1a7 7 0 0 1-.4 2.5A3 3 0 0 0 18 8V7z"/></svg>${L.season} World Champion</div>
+          <div class="champ-badge">${trophy}${L.season} World Champion</div>
           <h1><span class="f">${esc(D(ch).first)}</span><span class="l">${esc(D(ch).last)}</span></h1>
           <div class="champ-sub">${esc(T(D(ch).team).name)} · Back-to-back champion · Clinched ${esc(L.champions.clinched)}</div>
           <p>${esc(full(ch))} is a back-to-back World Champion, ending the season with victory in Abu Dhabi, and ${esc(T(L.champions.constructor).name)} are Constructors' Champions.</p>
@@ -110,14 +113,47 @@
             <div><b>${wins[ch] || 0}</b><span>Wins</span></div>
             <div><b>${poles[ch] || 0}</b><span>Poles</span></div>
             <div><b>${ptsOf(ch)}</b><span>Points</span></div>
-            <div><b>+${ptsOf(ch) - ptsOf(L.driverStandings[1][0])}</b><span>Lead</span></div>
+            <div><b>+${ptsOf(ch) - ptsOf(L.driverStandings[1][0])}</b><span>Margin</span></div>
           </div>
-          ${L.calendar[lastRound] ? `<a class="champ-next" href="#calendar">Next: Round ${lastRound + 1} · ${esc(L.calendar[lastRound].name)} →</a>` : `<a class="champ-next" href="#calendar/2027">Season complete · See the 2027 calendar →</a>`}
+          <a class="champ-next" href="#calendar">See the ${CUR} calendar →</a>
         </div>
         <img class="champ-img" src="img/hero-norris.webp" alt="${esc(full(ch))}">
-      </section>
+      </section>`;
+  }
+  function heroLive() {       // current season: leader (or defending champion before round 1)
+    const next = L.calendar.find(r => !r.winner);
+    const started = lastRound > 0;
+    const k = started ? L.driverStandings[0][0] : L.champions.defending.driver;
+    const d = D(k), t = T(d.team);
+    const rookies = Object.values(L.drivers).filter(x => x.rookie).length;
+    const badge = started ? `Championship leader · after Round ${lastRound}` : `Defending World Champion`;
+    const sub = started ? `${esc(t.name)} · ${ptsOf(k)} points` : `${esc(t.name)} · Chasing a third straight title`;
+    const p = started
+      ? `${esc(full(k))} leads the ${L.season} championship after ${lastRound} of ${L.calendar.length} rounds.`
+      : `The ${L.season} season starts in ${esc(next.name)} on ${esc(next.date)}. Eleven teams, ${Object.keys(L.drivers).length} drivers, ${rookies} rookies, and two new names on the grid: Renault and Lamborghini.`;
+    const stats = started
+      ? `<div><b>${wins[k] || 0}</b><span>Wins</span></div><div><b>${poles[k] || 0}</b><span>Poles</span></div><div><b>${ptsOf(k)}</b><span>Points</span></div><div><b>+${ptsOf(k) - ptsOf(L.driverStandings[1][0])}</b><span>Lead</span></div>`
+      : `<div><b>${L.calendar.length}</b><span>Rounds</span></div><div><b>${L.calendar.filter(r => r.sprint).length}</b><span>Sprints</span></div><div><b>${Object.keys(L.drivers).length}</b><span>Drivers</span></div><div><b>${rookies}</b><span>Rookies</span></div>`;
+    const img = k === "norris" ? "img/hero-norris.webp" : d.photo;
+    return `<section class="champ" style="--tc:${t.color}">
+        <div class="champ-num">${d.num != null ? d.num : ""}</div>
+        <div class="champ-txt">
+          <div class="champ-badge">${trophy}${badge}</div>
+          <h1><span class="f">${esc(d.first)}</span><span class="l">${esc(d.last)}</span></h1>
+          <div class="champ-sub">${sub}</div>
+          <p>${p}</p>
+          <div class="champ-stats">${stats}</div>
+          ${next ? `<a class="champ-next" href="#calendar">Next: Round ${next.round} · ${esc(next.name)}${next.date ? " · " + esc(next.date) : ""} →</a>` : ""}
+        </div>
+        <img class="champ-img" src="${img}" alt="${esc(full(k))}">
+      </section>`;
+  }
+
+  const pages = {
+    home() {
+      return `${L.champions.driver ? heroFinished() : heroLive()}
       ${newsHub()}
-      <div class="section-title" style="margin-top:40px"><h2>Standings</h2><a href="#standings">Full standings →</a></div>
+      <div class="section-title" style="margin-top:40px"><h2>${L.season} Standings</h2><a href="#standings">Full standings →</a></div>
       <div class="grid2">
         <div class="st-home"><div class="st-ph"><span>Drivers</span><a href="#standings">View all →</a></div>${stDrivers(10, true)}</div>
         <div class="st-home"><div class="st-ph"><span>Teams</span><a href="#standings">View all →</a></div>${stTeams(11)}</div>
@@ -126,14 +162,20 @@
     },
 
     standings() {
-      return `<div class="tabs st-tabs"><button class="on" data-t="d">Drivers</button><button data-t="t">Teams</button></div>
-      <div id="tabd"><h1 class="st-h">${L.season} Drivers' Standings</h1><p class="st-sub">After ${esc(L.updatedAfter)}</p>${stDrivers()}</div>
-      <div id="tabt" hidden><h1 class="st-h">${L.season} Teams' Standings</h1><p class="st-sub">After ${esc(L.updatedAfter)}</p>${stTeams()}</div>`;
+      const after = lastRound ? `After ${esc(L.updatedAfter)}` : `Before Round 1 · ${esc(L.calendar[0].name)}, ${esc(L.calendar[0].date)}`;
+      return `<div class="st-top"><div class="tabs st-tabs"><button class="on" data-t="d">Drivers</button><button data-t="t">Teams</button></div>${yearMenu(L.season, "standings")}</div>
+      <div id="tabd"><h1 class="st-h">${L.season} Drivers' Standings</h1><p class="st-sub">${after}</p>${stDrivers()}</div>
+      <div id="tabt" hidden><h1 class="st-h">${L.season} Teams' Standings</h1><p class="st-sub">${after}</p>${stTeams()}</div>`;
     },
 
     results(param) {
       const done = L.calendar.filter(r => r.winner || L.results[r.round]);
-      const sel = Number(param) || lastRound;
+      if (!done.length) {
+        const n = L.calendar[0];
+        return `${headWithMenu("Results", `${L.season} season`, "results")}
+        <p class="empty">No results yet. The ${L.season} season starts with Round 1 in ${esc(n.name)} (${esc(n.circuit)}, ${esc(n.date)}). Results from last season are under <a href="#results/${L.season - 1}">${L.season - 1}</a>.</p>`;
+      }
+      const sel = Number(param) || Math.max(...done.map(r => r.round));
       const r = L.calendar.find(x => x.round === sel);
       const res = L.results[sel];
       let body;
@@ -149,53 +191,55 @@
       } else {
         body = `<div class="grid2"><div class="stat"><span>Winner</span><b>${esc(full(r.winner))}</b><small>${esc(T(D(r.winner).team).name)}</small></div>
         <div class="stat"><span>Pole position</span><b>${esc(full(r.pole))}</b><small>${esc(T(D(r.pole).team).name)}</small></div></div>
-        <p class="empty">Full classification not on file for this round — add it to <code>data.js</code> under <code>results</code>.</p>`;
+        <p class="empty">Full classification not on file for this round.</p>`;
       }
-      return `<div class="page-head"><h1>Round ${sel} · ${esc(r.name)}</h1><p>${esc(r.circuit)}</p></div>
-      <div class="tabs">${done.map(x => `<button class="${x.round === sel ? "on" : ""}" data-go="#results/${x.round}">R${x.round}</button>`).join("")}</div>
+      return `${headWithMenu(`Round ${sel} · ${esc(r.name)}`, `${L.season} · ${esc(r.circuit)}`, "results")}
+      <div class="tabs">${done.map(x => `<button class="${x.round === sel ? "on" : ""}" data-go="#results/${x.round}${Y()}">R${x.round}</button>`).join("")}</div>
       ${body}`;
     },
 
-    calendar(param) {
-      if (param === "2027") return calendar27();
+    calendar() {
       const next = L.calendar.find(r => !r.winner);
-      const code = k => D(k).last.normalize("NFD").replace(/[\u0300-\u036f]/g, "").slice(0, 3).toUpperCase();
+      const code = k => D(k).last.normalize("NFD").replace(/[̀-ͯ]/g, "").slice(0, 3).toUpperCase();
       const ord = ["1ST", "2ND", "3RD"];
       const slot = (k, label, sub) => { const t = T(D(k).team); return `
         <div class="rc-slot" style="--tc:${t.color}">
           <span class="rc-pos">${label}</span>
-          <span class="rc-av" style="background-image:url('img/drivers/heads/${k}.webp')"></span>
+          <span class="rc-av" style="background-image:url('${head(k)}')"></span>
           <span class="rc-who"><b>${code(k)}</b><i>${esc(sub)}</i></span>
         </div>`; };
       const card = r => {
         const done = !!r.winner, isNext = next && next.round === r.round;
         const res = L.results[r.round];
+        const last = r.round === L.calendar.length;
         let strip;
         if (res && !res.race.length) strip = slot(r.pole, "POLE", T(D(r.pole).team).name) + `<div class="rc-slot rc-tbd">Race on Sunday</div>`;
         else if (res) strip = res.race.slice(0, 3).map((x, i) => slot(x[0], ord[i], `${x[1]} PTS`)).join("");
         else if (done) strip = slot(r.winner, "WIN", T(D(r.winner).team).name) + slot(r.pole, "POLE", T(D(r.pole).team).name);
-        else strip = `<div class="rc-slot rc-tbd">${isNext ? "Lights out soon · season finale" : "Coming up"}</div>`;
-        return `<article class="rc ${done ? "rc-done" : ""} ${isNext ? "rc-next" : ""}" ${res ? `data-go="#results/${r.round}"` : ""}>
+        else strip = `<div class="rc-slot rc-tbd">${r.sprint ? '<span class="rc-sprint">Sprint weekend</span>' : isNext ? (r.round === 1 ? "Season opener" : last ? "Season finale" : "Next race") : "Grand Prix weekend"}</div>`;
+        return `<article class="rc ${done ? "rc-done" : ""} ${isNext ? "rc-next" : ""}" ${res ? `data-go="#results/${r.round}${Y()}"` : ""}>
           <div class="rc-top"><span class="rc-round">Round ${r.round}</span>
-            <span class="rc-pill">${isNext ? "Up next" : done ? "&#9873; Finished" : "Upcoming"}</span></div>
-          <h3 class="rc-title">${r.iso ? `<img class="rc-flag" src="https://flagcdn.com/w80/${r.iso}.png" alt="">` : `<span>${r.flag || ""}</span>`}${esc(r.name)}</h3>
+            <span class="rc-pill">${isNext ? "Up next" + (r.date ? " · " + esc(r.date) : "") : done ? "&#9873; Finished" : r.date ? esc(r.date) : "Upcoming"}</span></div>
+          <h3 class="rc-title">${r.iso ? flag(r.iso) : `<span>${r.flag || ""}</span>`}${esc(r.name)}</h3>
           <div class="rc-circ">${esc(r.circuit)}${r.note ? ` · <span class="rc-note">${esc(r.note)}</span>` : ""}</div>
           <div class="rc-strip">${strip}</div>
         </article>`;
       };
       const cx = c => `<article class="rc rc-cx">
           <div class="rc-top"><span class="rc-round">Cancelled</span><span class="rc-pill">&#10005; Cancelled</span></div>
-          <h3 class="rc-title"><img class="rc-flag" src="https://flagcdn.com/w80/${c.iso}.png" alt="">${esc(c.name)}</h3>
+          <h3 class="rc-title">${flag(c.iso)}${esc(c.name)}</h3>
           <div class="rc-circ">${esc(c.circuit)}</div>
           <div class="rc-strip"><div class="rc-slot rc-tbd">Race cancelled</div></div>
         </article>`;
       const doneCount = L.calendar.filter(r => r.winner).length;
+      const C = L.calendar;
+      const extra = C[0].date ? ` · ${C.filter(r => r.sprint).length} sprints · ${C[0].date} – ${C[C.length - 1].date}` : "";
       return `<section class="cal-banner"><div class="cal-inner">
           ${yearMenu(L.season)}
           <h1>${L.season} Formula One World Championship Race Calendar</h1>
-          <div class="cal-prog"><span>${doneCount} of ${L.calendar.length} rounds completed</span><div class="rc-progress"><span style="width:${doneCount / L.calendar.length * 100}%"></span></div></div>
+          <div class="cal-prog"><span>${doneCount} of ${C.length} rounds completed${extra}</span><div class="rc-progress"><span style="width:${doneCount / C.length * 100}%"></span></div></div>
         </div></section>
-      <div class="rc-grid">${L.calendar.map(r => (L.cancelled || []).filter(c => c.before === r.round).map(cx).join("") + card(r)).join("")}</div>`;
+      <div class="rc-grid">${C.map(r => (L.cancelled || []).filter(c => c.before === r.round).map(cx).join("") + card(r)).join("")}</div>`;
     },
 
     story(param) {
@@ -207,7 +251,7 @@
         <a class="story-back" href="#news">← All news</a>
         <span class="nh-tag">${esc(n.tag)}</span>
         <h1 class="story-title">${esc(n.title)}</h1>
-        <div class="story-meta">${L.season} season · After Round ${n.round}</div>
+        <div class="story-meta">${n.season || 2026} season · ${n.season && n.season !== 2026 ? (n.round ? "After Round " + n.round : "Pre-season") : "After Round " + n.round}</div>
         ${n.img ? `<img class="story-img" src="${n.img}" alt="">` : ""}${(n.extra || []).map(x => `<img class="story-img" src="${x}" alt="" loading="lazy">`).join("")}
         <div class="story-body">${paras.filter(Boolean).map(p => `<p>${esc(p)}</p>`).join("")}</div>
       </article>
@@ -216,51 +260,46 @@
     },
 
     news() {
-      return `<div class="page-head"><h1>News</h1><p>Every breaking story from the ${L.season} season</p></div>${newsList()}`;
+      return `<div class="page-head"><h1>News</h1><p>Every breaking story from the league</p></div>${newsList()}`;
     },
 
-    drivers(param) {
-      const ISO = { GBR:"gb", AUS:"au", MON:"mc", ITA:"it", NED:"nl", NZL:"nz", ESP:"es", THA:"th", FRA:"fr", ARG:"ar", GER:"de", BRA:"br", USA:"us", CAN:"ca", MEX:"mx", FIN:"fi", SWE:"se", COL:"co" };
+    drivers() {
       const helmet = `<svg class="dc-ph" viewBox="0 0 200 220" aria-hidden="true"><path d="M100 18c-46 0-78 34-78 82 0 30 10 52 24 66h108c16-12 30-34 30-60 0-50-36-88-84-88z" fill="currentColor"/><path d="M40 92c20-8 52-12 86-10 18 1 34 6 44 12v26c-22-6-52-9-86-7-18 1-34 4-44 8z" fill="rgba(0,0,0,.35)"/><path d="M30 190c18-14 44-20 70-20s52 6 70 20v30H30z" fill="currentColor"/></svg>`;
-      const card = (k, d, teamKey, title, extra, photo) => { const t = T(teamKey), iso = ISO[d.nat]; return `
-        <div class="dc" style="--tc:${t.color}"${title ? ` title="${title}"` : ""}>
+      const order = L.driverStandings.map(r => r[0]);
+      const rookies = order.filter(k => D(k).rookie).length;
+      const sub = lastRound
+        ? `${order.length} drivers · ${L.season} season · ordered by championship position`
+        : `${order.length} drivers on the ${L.season} grid${rookies ? ` · ${rookies} rookies` : ""} · ordered by team`;
+      return `${headWithMenu("Drivers", sub, "drivers")}
+      <div class="dgrid">${order.map(k => { const d = D(k), t = T(d.team), iso = ISO[d.nat];
+        const champ = isChamp(k) || (!lastRound && L.champions.defending && L.champions.defending.driver === k);
+        const title = lastRound || L.champions.driver ? `P${posOf(k)} · ${ptsOf(k)} pts · ${wins[k] || 0} wins · ${poles[k] || 0} poles` : (d.rookie ? "Rookie" : t.name);
+        const photo = d.photo || "img/drivers/" + k + ".webp";
+        return `
+        <div class="dc" style="--tc:${t.color}" title="${esc(title)}">
           <div class="dc-txt">
             <div class="dc-first">${esc(d.first)}</div>
-            <div class="dc-last">${esc(d.last)}${extra || ""}</div>
+            <div class="dc-last">${esc(d.last)}${champ ? " ♛" : ""}</div>
             <div class="dc-team">${esc(t.name)}</div>
-            <div class="dc-num">${d.rookieBadge ? '<span class="dc-rookie">Rookie</span>' : d.num != null ? d.num : ""}</div>
+            <div class="dc-num">${d.rookie ? '<span class="dc-rookie">Rookie</span>' : d.num != null ? d.num : ""}</div>
           </div>
-          ${photo ? `<img class="dc-img" data-k="${k}" src="${esc(photo)}" alt="${esc(d.first + " " + d.last)}" loading="lazy" onerror="this.remove()">` : ""}${helmet}
+          <img class="dc-img" data-k="${k}" src="${esc(photo)}" alt="${esc(d.first + " " + d.last)}" loading="lazy" onerror="this.remove()">${helmet}
           ${iso ? `<img class="dc-flag" src="https://flagcdn.com/w80/${iso}.png" alt="${esc(d.nat)}" loading="lazy">` : ""}
-        </div>`; };
-      if (param === "2027") {
-        const list = [];
-        L.grid2027.forEach(g => g.drivers.forEach(k => { if (k !== "TBC") list.push([k, g.team]); }));
-        const rookies = list.filter(([k]) => (L.drivers27[k] || {}).rookie).length;
-        return `<div class="page-head dr-head"><div><h1>Drivers</h1><p>${list.length} drivers on the ${L.season + 1} grid · ${rookies} rookies · ordered by team</p></div>${yearMenu(2027, "drivers")}</div>
-        <div class="dgrid">${list.map(([k, team]) => {
-          const base = D(k) || L.drivers27[k];
-          const d = Object.assign({}, base, { num: D(k) ? D(k).num : null });
-          const photo = (L.card27 || {})[k] || (D(k) ? (D(k).photo || "img/drivers/" + k + ".webp") : null);
-          const moved = D(k) && D(k).team !== team ? " · new team" : "";
-          d.rookieBadge = !!(L.drivers27[k] || {}).rookie;
-          return card(k, d, team, d.rookieBadge ? "Rookie" : esc(T(team).name) + moved, "", photo);
-        }).join("")}</div>`;
-      }
-      const order = L.driverStandings.map(r => r[0]);
-      return `<div class="page-head dr-head"><div><h1>Drivers</h1><p>${order.length} drivers raced in ${L.season} · ordered by championship position</p></div>${yearMenu(2026, "drivers")}</div>
-      <div class="dgrid">${order.map(k => { const d = D(k);
-        return card(k, d, d.team, `P${posOf(k)} · ${ptsOf(k)} pts · ${wins[k] || 0} wins · ${poles[k] || 0} poles`, L.champions.driver === k ? " ♛" : "", d.photo || "img/drivers/" + k + ".webp"); }).join("")}</div>`;
+        </div>`; }).join("")}</div>`;
     },
 
     grid2027() {
-      return `<div class="page-head"><h1>2027 Grid</h1><p>Driver line-up for next season · Alpine becomes Renault, Racing Bulls becomes Lamborghini</p></div>
+      return `<div class="page-head"><h1>2027 Grid</h1><p>The ${CUR} driver line-up · Alpine is now Renault, Racing Bulls is now Lamborghini</p></div>
       <img class="lu-img" src="img/lineup-2027-v11.webp" alt="2027 driver line-up">`;
     }
   };
 
   function render() {
-    const [route, param] = (location.hash.slice(1) || "home").split("/");
+    const parts = (location.hash.slice(1) || "home").split("/");
+    const year = parts.find(x => SEASONS[x]);
+    const rest = parts.filter(x => !SEASONS[x]);
+    const route = rest[0] || "home", param = rest[1];
+    useSeason(year || CUR);
     const page = pages[route] ? route : "home";
     $app.innerHTML = pages[page](param);
     document.querySelectorAll(".nav a").forEach(a => a.classList.toggle("active", a.getAttribute("href") === "#" + (page === "story" ? "news" : page)));
