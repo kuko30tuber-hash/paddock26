@@ -2,13 +2,13 @@
 window.STORIES = {
   "Australian Grand Prix to open the 2027 season": [
     "The Australian Grand Prix will open the 2027 season. Albert Park in Melbourne returns to the calendar and hosts the first race of the year.",
-    "Australia was dropped from the original 2027 schedule, so its return as the season opener is one of the biggest calendar changes of the winter. Oscar Piastri will start his home race as the team-mate of the defending champion, Lando Norris.",
+    "Australia was dropped from the original 2027 schedule. It now returns in place of Bahrain, which leaves the calendar, so the season still has 16 rounds and starts on the same weekend, 12–14 March. Oscar Piastri will start his home race as the team-mate of the defending champion, Lando Norris.",
     "It will also be the first Formula 1 race for the four rookies, Fornaroli, Montoya, Beganovic and Minì, and the first for Renault and Lamborghini under their new names."
   ],
   "No sprint races in 2027": [
     "There will be no sprint races in the 2027 season. All 16 rounds will be run as standard Grand Prix weekends, with practice, qualifying and a Sunday race.",
     "Sprints had been planned for four events: China (Round 5), Portugal (Round 8), Austria (Round 10) and Türkiye (Round 15). Those weekends now follow the same format as every other round.",
-    "Without the extra sprint points, every championship point in 2027 will come from the 16 Grand Prix races. The calendar itself is unchanged: the season still runs from Bahrain on 12–14 March to Abu Dhabi on 15–17 October."
+    "Without the extra sprint points, every championship point in 2027 will come from the 16 Grand Prix races. The calendar itself is unchanged: the season runs from Australia on 12–14 March to Abu Dhabi on 15–17 October."
   ],
   "Oscar Piastri stays at McLaren for 2027": [
     "Oscar Piastri will stay at McLaren for 2027, alongside back-to-back world champion Lando Norris.",

@@ -64,7 +64,7 @@ window.LEAGUE = {
 
   // 2027 calendar (sprint: true = sprint weekend)
   calendar2027: [
-    { round: 1,  iso: "bh", name: "Bahrain",       circuit: "Sakhir",                       date: "12–14 Mar" },
+    { round: 1,  iso: "au", name: "Australia",     circuit: "Albert Park",                  date: "12–14 Mar", tag: "Returns" },
     { round: 2,  iso: "sa", name: "Saudi Arabia",  circuit: "Jeddah Corniche Circuit",      date: "19–21 Mar" },
     { round: 3,  iso: "my", name: "Malaysia",      circuit: "Sepang International Circuit", date: "2–4 Apr", tag: "Returns" },
     { round: 4,  iso: "vn", name: "Vietnam",       circuit: "Hanoi Street Circuit",         date: "9–11 Apr", tag: "New" },

@@ -44,7 +44,7 @@ window.LEAGUE27 = {
   champions: { driver: null, constructor: null, defending: { driver: "norris", constructor: "mclaren" } },
   // Fill pole/winner after each round; add full classification under results.
   calendar: [
-    {"round":1,"iso":"bh","name":"Bahrain","circuit":"Sakhir","date":"12–14 Mar"},
+    {"round":1,"iso":"au","name":"Australia","circuit":"Albert Park","date":"12–14 Mar","note":"Returns"},
     {"round":2,"iso":"sa","name":"Saudi Arabia","circuit":"Jeddah Corniche Circuit","date":"19–21 Mar"},
     {"round":3,"iso":"my","name":"Malaysia","circuit":"Sepang International Circuit","date":"2–4 Apr","note":"Returns"},
     {"round":4,"iso":"vn","name":"Vietnam","circuit":"Hanoi Street Circuit","date":"9–11 Apr","note":"New"},
