@@ -1,5 +1,10 @@
 // Long-form text for each news story, keyed by the story title in data.js
 window.STORIES = {
+  "Liam Lawson joins Cadillac for 2027": [
+    "Liam Lawson will race for Cadillac in 2027. He leaves the Red Bull family after Lamborghini F1 chose Arvid Lindblad and Sebastian Montoya for their first line-up.",
+    "The New Zealander finished 12th in 2026 with 6 points. He joins Valtteri Bottas at Cadillac, who went through their first season without scoring.",
+    "Lawson takes the seat of the retiring Sergio Pérez, and Cadillac's 2027 line-up is now complete. McLaren now has the only open seat on the grid."
+  ],
   "Esteban Ocon joins Audi for 2027": [
     "Esteban Ocon will race for Audi in 2027. He leaves Haas after two seasons and takes the seat left by the retired Nico Hülkenberg.",
     "Audi scored only 4 points in 2026, and all of them came from Hülkenberg. Ocon brings the experience of a Grand Prix winner with more than 150 starts. That will matter to a manufacturer team still building its first years in Formula 1.",
