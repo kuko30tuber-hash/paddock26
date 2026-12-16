@@ -127,6 +127,7 @@ window.LEAGUE = {
   ],
 
   news: [
+    { tag: "Contract",  title: "Pierre Gasly joins Aston Martin for 2027", img: "img/gasly-astonmartin.webp", body: "Gasly leaves Alpine to partner Jak Crawford at Aston Martin.", round: 10 },
     { tag: "Contract",  title: "Sebastian Montoya joins Lamborghini for 2027", img: "img/montoya-lamborghini.webp", body: "The Red Bull junior completes Lamborghini's first line-up alongside Arvid Lindblad.", round: 10 },
     { tag: "Contract",  title: "Arvid Lindblad to drive for Lamborghini in 2027", img: "img/lindblad-lamborghini.webp", body: "Lindblad is the first driver confirmed for the rebranded Racing Bulls team.", round: 10 },
     { tag: "Contract",  title: "Leonardo Fornaroli joins Williams for 2027", img: "img/fornaroli-williams.webp", body: "The reigning Formula 2 champion steps up to F1 alongside Alexander Albon.", round: 10 },
@@ -164,6 +165,7 @@ window.LEAGUE = {
   ],
 
   gallery: [
+    { title: "Breaking — Gasly to Aston Martin", img: "img/gasly-astonmartin.webp", round: 10 },
     { title: "Breaking — Montoya to Lamborghini", img: "img/montoya-lamborghini.webp", round: 10 },
     { title: "Breaking — Lindblad to Lamborghini", img: "img/lindblad-lamborghini.webp", round: 10 },
     { title: "Breaking — Fornaroli to Williams", img: "img/fornaroli-williams.webp", round: 10 },
