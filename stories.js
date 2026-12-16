@@ -1,5 +1,10 @@
 // Long-form text for each news story, keyed by the story title in data.js
 window.STORIES = {
+  "The 2027 grid takes shape: 21 of 22 seats confirmed": [
+    "The 2027 grid is almost complete. Ten of the eleven teams have confirmed both drivers, and the only open seat is at McLaren, alongside double world champion Lando Norris.",
+    "Four rookies make their debut: Leonardo Fornaroli (Williams), Sebastian Montoya (Lamborghini), Dino Beganovic (Haas) and Gabriele Minì (Renault). Two teams race under new names, as Alpine becomes Renault and Racing Bulls becomes Lamborghini.",
+    "The biggest moves: Carlos Sainz returns to Ferrari in place of the retired Lewis Hamilton, Isack Hadjar steps up to Red Bull, Pierre Gasly joins Aston Martin, Esteban Ocon moves to Audi and Liam Lawson heads to Cadillac."
+  ],
   "Gabriel Bortoleto stays at Audi for 2027": [
     "Gabriel Bortoleto will stay at Audi for 2027.",
     "The Brazilian did not score in 2026. All 4 of the team's points came from the retiring Nico Hülkenberg. Audi are still backing Bortoleto as a long-term part of the project.",

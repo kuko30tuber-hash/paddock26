@@ -127,6 +127,7 @@ window.LEAGUE = {
   ],
 
   news: [
+    { tag: "Grid",      title: "The 2027 grid takes shape: 21 of 22 seats confirmed", img: "img/lineup-2027-v10.webp", body: "Only the second McLaren seat alongside Lando Norris is still open.", round: 10 },
     { tag: "Contract",  title: "Gabriel Bortoleto stays at Audi for 2027", img: "img/bortoleto-audi.webp", body: "Bortoleto stays at Audi and will partner Esteban Ocon.", round: 10 },
     { tag: "Contract",  title: "Oliver Bearman stays at Haas for 2027", img: "img/bearman-haas.webp", body: "Bearman stays at Haas and becomes team leader alongside rookie Dino Beganovic.", round: 10 },
     { tag: "Contract",  title: "Alex Albon stays at Williams for 2027", img: "img/albon-williams.webp", body: "Albon stays at Williams and will lead the team alongside rookie Leonardo Fornaroli.", round: 10 },
