@@ -1,5 +1,10 @@
 // Long-form text for each news story, keyed by the story title in data.js
 window.STORIES = {
+  "The 2027 grid is complete: Piastri stays at McLaren": [
+    "The final seat is filled. Oscar Piastri will stay at McLaren for 2027 alongside double world champion Lando Norris, completing the 22-driver grid.",
+    "Piastri finished third in the 2026 championship with 130 points, helping McLaren to the Constructors' title with 326 points. Keeping both drivers makes McLaren the clear favourites again.",
+    "All eleven teams now have their line-ups confirmed. There are four rookies, two teams with new names, and a number of big moves, including Sainz to Ferrari, Hadjar to Red Bull and Gasly to Aston Martin."
+  ],
   "The 2027 grid takes shape: 21 of 22 seats confirmed": [
     "The 2027 grid is almost complete. Ten of the eleven teams have confirmed both drivers, and the only open seat is at McLaren, alongside double world champion Lando Norris.",
     "Four rookies make their debut: Leonardo Fornaroli (Williams), Sebastian Montoya (Lamborghini), Dino Beganovic (Haas) and Gabriele Minì (Renault). Two teams race under new names, as Alpine becomes Renault and Racing Bulls becomes Lamborghini.",

@@ -127,6 +127,7 @@ window.LEAGUE = {
   ],
 
   news: [
+    { tag: "Grid",      title: "The 2027 grid is complete: Piastri stays at McLaren", img: "img/lineup-2027-v11.webp", body: "Oscar Piastri stays alongside Lando Norris, filling the last seat on the 2027 grid.", round: 10 },
     { tag: "Grid",      title: "The 2027 grid takes shape: 21 of 22 seats confirmed", img: "img/lineup-2027-v10.webp", body: "Only the second McLaren seat alongside Lando Norris is still open.", round: 10 },
     { tag: "Contract",  title: "Gabriel Bortoleto stays at Audi for 2027", img: "img/bortoleto-audi.webp", body: "Bortoleto stays at Audi and will partner Esteban Ocon.", round: 10 },
     { tag: "Contract",  title: "Oliver Bearman stays at Haas for 2027", img: "img/bearman-haas.webp", body: "Bearman stays at Haas and becomes team leader alongside rookie Dino Beganovic.", round: 10 },
@@ -174,6 +175,7 @@ window.LEAGUE = {
   ],
 
   gallery: [
+    { title: "2027 Driver Line-up — complete", img: "img/lineup-2027-v11.webp", round: 10 },
     { title: "Breaking — Bortoleto stays at Audi", img: "img/bortoleto-audi.webp", round: 10 },
     { title: "Breaking — Bearman stays at Haas", img: "img/bearman-haas.webp", round: 10 },
     { title: "Breaking — Albon stays at Williams", img: "img/albon-williams.webp", round: 10 },
@@ -213,7 +215,7 @@ window.LEAGUE = {
 
   // 2027 line-up (driver keys, or "TBC"). photo27 = 2027-suit photo where we have one.
   grid2027: [
-    { team: "mclaren",     drivers: ["norris", "TBC"] },
+    { team: "mclaren",     drivers: ["norris", "piastri"] },
     { team: "ferrari",     drivers: ["leclerc", "sainz"] },
     { team: "redbull",     drivers: ["verstappen", "hadjar"] },
     { team: "mercedes",    drivers: ["russell", "antonelli"] },
@@ -222,7 +224,7 @@ window.LEAGUE = {
     { team: "haas",        drivers: ["bearman", "beganovic"] },
     { team: "lamborghini", drivers: ["lindblad", "montoya"] },
     { team: "williams",    drivers: ["albon", "fornaroli"] },
-    { team: "audi",        drivers: ["bortoleto", "ocon"] },
+    { team: "audi",        drivers: ["ocon", "bortoleto"] },
     { team: "cadillac",    drivers: ["bottas", "lawson"] }
   ],
   photo27: { montoya: "img/drivers/bust/montoya27.png", fornaroli: "img/drivers/bust/fornaroli27.png", hadjar: "img/drivers/bust/hadjar27.webp", lindblad: "img/drivers/bust/lindblad27.webp" }
