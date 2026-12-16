@@ -229,5 +229,13 @@ window.LEAGUE = {
     { team: "audi",        drivers: ["ocon", "bortoleto"] },
     { team: "cadillac",    drivers: ["bottas", "lawson"] }
   ],
+  // Drivers new to the grid in 2027 (not in the 2026 drivers list)
+  drivers27: {
+    fornaroli:  { first: "Leonardo",  last: "Fornaroli",  nat: "ITA", rookie: true },
+    montoya:    { first: "Sebastian", last: "Montoya",    nat: "COL", rookie: true },
+    beganovic:  { first: "Dino",      last: "Beganovic",  nat: "SWE", rookie: true },
+    mini:       { first: "Gabriele",  last: "Minì",       nat: "ITA", rookie: true }
+  },
+  card27: { fornaroli: "img/drivers/27/fornaroli.webp", montoya: "img/drivers/27/montoya.webp" },
   photo27: { montoya: "img/drivers/bust/montoya27.png", fornaroli: "img/drivers/bust/fornaroli27.png", hadjar: "img/drivers/bust/hadjar27.webp", lindblad: "img/drivers/bust/lindblad27.webp" }
 };
