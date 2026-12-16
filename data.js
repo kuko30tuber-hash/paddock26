@@ -127,6 +127,7 @@ window.LEAGUE = {
   ],
 
   news: [
+    { tag: "Contract",  title: "Gabriel Bortoleto stays at Audi for 2027", img: "img/bortoleto-audi.webp", body: "Bortoleto stays at Audi and will partner Esteban Ocon.", round: 10 },
     { tag: "Contract",  title: "Oliver Bearman stays at Haas for 2027", img: "img/bearman-haas.webp", body: "Bearman stays at Haas and becomes team leader alongside rookie Dino Beganovic.", round: 10 },
     { tag: "Contract",  title: "Alex Albon stays at Williams for 2027", img: "img/albon-williams.webp", body: "Albon stays at Williams and will lead the team alongside rookie Leonardo Fornaroli.", round: 10 },
     { tag: "Contract",  title: "Franco Colapinto stays at Renault for 2027", img: "img/colapinto-renault.webp", body: "Colapinto stays on and partners Gabriele Minì in Renault's new era.", round: 10 },
@@ -172,6 +173,7 @@ window.LEAGUE = {
   ],
 
   gallery: [
+    { title: "Breaking — Bortoleto stays at Audi", img: "img/bortoleto-audi.webp", round: 10 },
     { title: "Breaking — Bearman stays at Haas", img: "img/bearman-haas.webp", round: 10 },
     { title: "Breaking — Albon stays at Williams", img: "img/albon-williams.webp", round: 10 },
     { title: "Breaking — Colapinto stays at Renault", img: "img/colapinto-renault.webp", round: 10 },

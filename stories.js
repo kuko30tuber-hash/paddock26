@@ -1,5 +1,10 @@
 // Long-form text for each news story, keyed by the story title in data.js
 window.STORIES = {
+  "Gabriel Bortoleto stays at Audi for 2027": [
+    "Gabriel Bortoleto will stay at Audi for 2027.",
+    "The Brazilian did not score in 2026. All 4 of the team's points came from the retiring Nico Hülkenberg. Audi are still backing Bortoleto as a long-term part of the project.",
+    "He partners Esteban Ocon, a Grand Prix winner who joins from Haas. Ocon's experience should help Bortoleto turn his speed into his first points. Audi's line-up is complete, and the second McLaren seat is now the only one left on the 2027 grid."
+  ],
   "Oliver Bearman stays at Haas for 2027": [
     "Oliver Bearman will stay at Haas for 2027.",
     "The British driver scored 4 of the team's 5 points in 2026 and helped Haas to seventh in the Constructors' Championship. With Esteban Ocon leaving for Audi, Bearman becomes the team's most experienced driver.",
