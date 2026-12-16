@@ -228,7 +228,7 @@
             <div class="dc-first">${esc(d.first)}</div>
             <div class="dc-last">${esc(d.last)}${extra || ""}</div>
             <div class="dc-team">${esc(t.name)}</div>
-            <div class="dc-num">${d.num != null ? d.num : ""}</div>
+            <div class="dc-num">${d.rookieBadge ? '<span class="dc-rookie">Rookie</span>' : d.num != null ? d.num : ""}</div>
           </div>
           ${photo ? `<img class="dc-img" data-k="${k}" src="${esc(photo)}" alt="${esc(d.first + " " + d.last)}" loading="lazy" onerror="this.remove()">` : ""}${helmet}
           ${iso ? `<img class="dc-flag" src="https://flagcdn.com/w80/${iso}.png" alt="${esc(d.nat)}" loading="lazy">` : ""}
@@ -243,7 +243,8 @@
           const d = Object.assign({}, base, { num: D(k) ? D(k).num : null });
           const photo = (L.card27 || {})[k] || (D(k) ? (D(k).photo || "img/drivers/" + k + ".webp") : null);
           const moved = D(k) && D(k).team !== team ? " · new team" : "";
-          return card(k, d, team, (L.drivers27[k] || {}).rookie ? "Rookie" : esc(T(team).name) + moved, (L.drivers27[k] || {}).rookie ? ' <span class="dc-rookie">Rookie</span>' : "", photo);
+          d.rookieBadge = !!(L.drivers27[k] || {}).rookie;
+          return card(k, d, team, d.rookieBadge ? "Rookie" : esc(T(team).name) + moved, "", photo);
         }).join("")}</div>`;
       }
       const order = L.driverStandings.map(r => r[0]);

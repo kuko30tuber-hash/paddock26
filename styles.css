@@ -384,5 +384,5 @@ table.st{width:100%;border-collapse:collapse;font-family:"Titillium Web",sans-se
 /* Drivers page year switch */
 .dr-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .dr-head .cal-ydd{margin-bottom:4px}
-.dc-rookie{display:inline-block;vertical-align:middle;margin-left:6px;padding:2px 7px;border-radius:999px;background:rgba(0,0,0,.55);color:#fff;font-family:"Titillium Web",sans-serif;font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+.dc-rookie{display:inline-block;vertical-align:middle;padding:4px 10px;border-radius:999px;background:rgba(0,0,0,.55);color:#fff;font-family:"Titillium Web",sans-serif;font-size:12px;font-style:normal;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
 .dr-head .cal-ymenu{left:auto;right:0}
