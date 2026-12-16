@@ -1,9 +1,14 @@
 // Long-form text for each news story, keyed by the story title in data.js
 window.STORIES = {
+  "Franco Colapinto stays at Renault for 2027": [
+    "Franco Colapinto will stay with the Enstone team for 2027, as Alpine becomes the Renault F1 Team. He partners Gabriele Minì, completing the line-up.",
+    "The Argentine scored 2 points in 2026. With Pierre Gasly gone to Aston Martin, Colapinto becomes the more experienced driver in a young pairing and is expected to lead the team's development.",
+    "Renault are the tenth team with a full 2027 line-up. Only one seat on the grid is still open: the drive alongside Lando Norris at McLaren."
+  ],
   "Gabriele Minì joins Renault for 2027": [
     "Gabriele Minì will make his Formula 1 debut with the Renault F1 Team in 2027. The Italian is a graduate of the Alpine Academy and the first driver confirmed for the team's new era under the Renault name.",
     "He has won in the junior categories, including a Formula 3 victory in Monaco, and moves up from Formula 2 to lead the next generation at Enstone.",
-    "Pierre Gasly has left for Aston Martin, so Renault start 2027 with a new line-up. The team scored 18 points as Alpine in 2026. Its second driver is still to be announced."
+    "Pierre Gasly has left for Aston Martin, so Renault start 2027 with a new line-up. The team scored 18 points as Alpine in 2026. Franco Colapinto was later confirmed as his team-mate."
   ],
   "Liam Lawson joins Cadillac for 2027": [
     "Liam Lawson will race for Cadillac in 2027. He leaves the Red Bull family after Lamborghini F1 chose Arvid Lindblad and Sebastian Montoya for their first line-up.",
