@@ -1,5 +1,10 @@
 // Long-form text for each news story, keyed by the story title in data.js
 window.STORIES = {
+  "Dino Beganovic joins Haas for 2027": [
+    "Haas have confirmed Dino Beganovic for 2027. The Swedish Ferrari Driver Academy member makes his Formula 1 debut with the American team.",
+    "He partners Oliver Bearman, who also came through the Ferrari academy. Bearman scored 4 of Haas's 5 points in 2026. Beganovic takes the seat left by Esteban Ocon.",
+    "Haas finished seventh in the Constructors' Championship. With two young Ferrari-backed drivers, the team is betting on growth over experience. Its 2027 line-up is now complete."
+  ],
   "Pierre Gasly joins Aston Martin for 2027": [
     "Pierre Gasly will race for Aston Martin in 2027. He leaves Alpine just as the team becomes Renault F1, and takes the seat alongside Jak Crawford.",
     "Gasly finished tenth in the 2026 championship with 16 points, which was almost all of Alpine's 18. He was often the only driver bringing the car into the points, and Aston Martin have signed him for that consistency. They finished the year on 4 points, tied with Audi near the bottom of the Constructors' standings.",
