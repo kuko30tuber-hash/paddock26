@@ -1,8 +1,13 @@
 // Long-form text for each news story, keyed by the story title in data.js
 window.STORIES = {
+  "Saudi Arabian Grand Prix cancelled for 2027": [
+    "The Saudi Arabian Grand Prix will not take place in 2027. The race at the Jeddah Corniche Circuit, planned as the second round of the season, has been cancelled.",
+    "The 2027 calendar now has 15 rounds. After the opener in Australia on 12–14 March, the next race is Malaysia at Sepang on 2–4 April, which gives teams a three-week gap early in the season.",
+    "It is the second race in a row to be cancelled in the Middle East, after the Qatar Grand Prix was dropped during the 2026 season. With no sprints in 2027 either, the championship will be decided over 15 Grand Prix races."
+  ],
   "Australian Grand Prix to open the 2027 season": [
     "The Australian Grand Prix will open the 2027 season. Albert Park in Melbourne returns to the calendar and hosts the first race of the year.",
-    "Australia was dropped from the original 2027 schedule. It now returns in place of Bahrain, which leaves the calendar, so the season still has 16 rounds and starts on the same weekend, 12–14 March. Oscar Piastri will start his home race as the team-mate of the defending champion, Lando Norris.",
+    "Australia was dropped from the original 2027 schedule. It now returns in place of Bahrain, which leaves the calendar, and the season starts on the same weekend, 12–14 March. Oscar Piastri will start his home race as the team-mate of the defending champion, Lando Norris.",
     "It will also be the first Formula 1 race for the four rookies, Fornaroli, Montoya, Beganovic and Minì, and the first for Renault and Lamborghini under their new names."
   ],
   "No sprint races in 2027": [

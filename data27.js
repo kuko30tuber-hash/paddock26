@@ -45,23 +45,22 @@ window.LEAGUE27 = {
   // Fill pole/winner after each round; add full classification under results.
   calendar: [
     {"round":1,"iso":"au","name":"Australia","circuit":"Albert Park","date":"12–14 Mar","note":"Returns"},
-    {"round":2,"iso":"sa","name":"Saudi Arabia","circuit":"Jeddah Corniche Circuit","date":"19–21 Mar"},
-    {"round":3,"iso":"my","name":"Malaysia","circuit":"Sepang International Circuit","date":"2–4 Apr","note":"Returns"},
-    {"round":4,"iso":"vn","name":"Vietnam","circuit":"Hanoi Street Circuit","date":"9–11 Apr","note":"New"},
-    {"round":5,"iso":"cn","name":"China","circuit":"Shanghai International Circuit","date":"23–25 Apr"},
-    {"round":6,"iso":"mc","name":"Monaco","circuit":"Circuit de Monaco","date":"21–23 May"},
-    {"round":7,"iso":"es","name":"Spain","circuit":"Madring, Madrid","date":"4–6 Jun"},
-    {"round":8,"iso":"pt","name":"Portugal","circuit":"Portimão","date":"11–13 Jun","note":"Returns"},
-    {"round":9,"iso":"ca","name":"Canada","circuit":"Circuit Gilles Villeneuve","date":"25–27 Jun"},
-    {"round":10,"iso":"at","name":"Austria","circuit":"Red Bull Ring","date":"2–4 Jul"},
-    {"round":11,"iso":"gb","name":"Great Britain","circuit":"Silverstone","date":"9–11 Jul"},
-    {"round":12,"iso":"de","name":"Germany","circuit":"Nürburgring","date":"23–25 Jul"},
-    {"round":13,"iso":"fr","name":"France","circuit":"Circuit Paul Ricard","date":"27–29 Aug","note":"Returns"},
-    {"round":14,"iso":"it","name":"Italy","circuit":"Monza","date":"3–5 Sep"},
-    {"round":15,"iso":"tr","name":"Türkiye","circuit":"Istanbul Park","date":"17–19 Sep"},
-    {"round":16,"iso":"ae","name":"Abu Dhabi","circuit":"Yas Marina Circuit","date":"15–17 Oct"}
+    {"round":2,"iso":"my","name":"Malaysia","circuit":"Sepang International Circuit","date":"2–4 Apr","note":"Returns"},
+    {"round":3,"iso":"vn","name":"Vietnam","circuit":"Hanoi Street Circuit","date":"9–11 Apr","note":"New"},
+    {"round":4,"iso":"cn","name":"China","circuit":"Shanghai International Circuit","date":"23–25 Apr"},
+    {"round":5,"iso":"mc","name":"Monaco","circuit":"Circuit de Monaco","date":"21–23 May"},
+    {"round":6,"iso":"es","name":"Spain","circuit":"Madring, Madrid","date":"4–6 Jun"},
+    {"round":7,"iso":"pt","name":"Portugal","circuit":"Portimão","date":"11–13 Jun","note":"Returns"},
+    {"round":8,"iso":"ca","name":"Canada","circuit":"Circuit Gilles Villeneuve","date":"25–27 Jun"},
+    {"round":9,"iso":"at","name":"Austria","circuit":"Red Bull Ring","date":"2–4 Jul"},
+    {"round":10,"iso":"gb","name":"Great Britain","circuit":"Silverstone","date":"9–11 Jul"},
+    {"round":11,"iso":"de","name":"Germany","circuit":"Nürburgring","date":"23–25 Jul"},
+    {"round":12,"iso":"fr","name":"France","circuit":"Circuit Paul Ricard","date":"27–29 Aug","note":"Returns"},
+    {"round":13,"iso":"it","name":"Italy","circuit":"Monza","date":"3–5 Sep"},
+    {"round":14,"iso":"tr","name":"Türkiye","circuit":"Istanbul Park","date":"17–19 Sep"},
+    {"round":15,"iso":"ae","name":"Abu Dhabi","circuit":"Yas Marina Circuit","date":"15–17 Oct"}
   ],
-  cancelled: [],
+  cancelled: [ { before: 2, name: "Saudi Arabia", iso: "sa", circuit: "Jeddah Corniche Circuit" } ],
   results: {},
   // [driver, points, places moved]
   driverStandings: [
