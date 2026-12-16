@@ -198,13 +198,13 @@ window.LEAGUE = {
     { team: "ferrari",     drivers: ["leclerc", "sainz"] },
     { team: "redbull",     drivers: ["verstappen", "hadjar"] },
     { team: "mercedes",    drivers: ["russell", "antonelli"] },
-    { team: "astonmartin", drivers: ["crawford", "TBC"] },
-    { team: "renault",     drivers: ["TBC", "TBC"] },
-    { team: "haas",        drivers: ["bearman", "TBC"] },
+    { team: "astonmartin", drivers: ["crawford", "gasly"] },
+    { team: "renault",     drivers: ["mini", "colapinto"] },
+    { team: "haas",        drivers: ["bearman", "beganovic"] },
     { team: "lamborghini", drivers: ["lindblad", "montoya"] },
     { team: "williams",    drivers: ["albon", "fornaroli"] },
-    { team: "audi",        drivers: ["TBC", "bortoleto"] },
-    { team: "cadillac",    drivers: ["bottas", "TBC"] }
+    { team: "audi",        drivers: ["bortoleto", "ocon"] },
+    { team: "cadillac",    drivers: ["bottas", "lawson"] }
   ],
   photo27: { montoya: "img/drivers/bust/montoya27.png", fornaroli: "img/drivers/bust/fornaroli27.png", hadjar: "img/drivers/bust/hadjar27.webp", lindblad: "img/drivers/bust/lindblad27.webp" }
 };
