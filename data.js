@@ -236,6 +236,6 @@ window.LEAGUE = {
     beganovic:  { first: "Dino",      last: "Beganovic",  nat: "SWE", rookie: true },
     mini:       { first: "Gabriele",  last: "Minì",       nat: "ITA", rookie: true }
   },
-  card27: { fornaroli: "img/drivers/27/fornaroli.webp", montoya: "img/drivers/27/montoya.webp", lawson: "img/drivers/27/lawson.webp", sainz: "img/drivers/27/sainz.webp", ocon: "img/drivers/27/ocon.webp", gasly: "img/drivers/27/gasly.webp", hadjar: "img/drivers/27/hadjar.webp", beganovic: "img/drivers/27/beganovic.webp" },
+  card27: { fornaroli: "img/drivers/27/fornaroli.webp", montoya: "img/drivers/27/montoya.webp", lawson: "img/drivers/27/lawson.webp", sainz: "img/drivers/27/sainz.webp", ocon: "img/drivers/27/ocon.webp", gasly: "img/drivers/27/gasly.webp", hadjar: "img/drivers/27/hadjar.webp", beganovic: "img/drivers/27/beganovic.webp", mini: "img/drivers/27/mini.webp", colapinto: "img/drivers/27/colapinto.webp", lindblad: "img/drivers/27/lindblad.webp" },
   photo27: { montoya: "img/drivers/bust/montoya27.png", fornaroli: "img/drivers/bust/fornaroli27.png", hadjar: "img/drivers/bust/hadjar27.webp", lindblad: "img/drivers/bust/lindblad27.webp" }
 };
