@@ -127,6 +127,7 @@ window.LEAGUE = {
   ],
 
   news: [
+    { tag: "Breaking",  title: "Australian Grand Prix to open the 2027 season", img: "img/australia-opener-2027.webp", body: "Albert Park in Melbourne will host the first race of the 2027 season.", season: 2027 },
     { tag: "Breaking",  title: "No sprint races in 2027", img: "img/no-sprints-2027.webp", body: "All 16 rounds of the 2027 season will be standard Grand Prix weekends.", season: 2027 },
     { tag: "Contract",  title: "Oscar Piastri stays at McLaren for 2027", img: "img/piastri-mclaren.webp", body: "The 2026 championship third-placed finisher stays alongside Lando Norris.", round: 10 },
     { tag: "Grid",      title: "The 2027 grid is complete: Piastri stays at McLaren", img: "img/lineup-2027-v11.webp", body: "Oscar Piastri stays alongside Lando Norris, filling the last seat on the 2027 grid.", round: 10 },
@@ -177,6 +178,7 @@ window.LEAGUE = {
   ],
 
   gallery: [
+    { title: "Breaking — Australia to open 2027", img: "img/australia-opener-2027.webp", round: 10 },
     { title: "Breaking — No sprints in 2027", img: "img/no-sprints-2027.webp", round: 10 },
     { title: "Breaking — Piastri stays at McLaren", img: "img/piastri-mclaren.webp", round: 10 },
     { title: "2027 Driver Line-up — complete", img: "img/lineup-2027-v11.webp", round: 10 },
