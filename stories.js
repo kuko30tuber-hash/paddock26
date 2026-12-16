@@ -1,5 +1,10 @@
 // Long-form text for each news story, keyed by the story title in data.js
 window.STORIES = {
+  "No sprint races in 2027": [
+    "There will be no sprint races in the 2027 season. All 16 rounds will be run as standard Grand Prix weekends, with practice, qualifying and a Sunday race.",
+    "Sprints had been planned for four events: China (Round 5), Portugal (Round 8), Austria (Round 10) and Türkiye (Round 15). Those weekends now follow the same format as every other round.",
+    "Without the extra sprint points, every championship point in 2027 will come from the 16 Grand Prix races. The calendar itself is unchanged: the season still runs from Bahrain on 12–14 March to Abu Dhabi on 15–17 October."
+  ],
   "Oscar Piastri stays at McLaren for 2027": [
     "Oscar Piastri will stay at McLaren for 2027, alongside back-to-back world champion Lando Norris.",
     "The Australian finished third in the 2026 championship with 130 points. He passed Charles Leclerc at the final round in Abu Dhabi, and his points helped McLaren win the Constructors' title with 326.",

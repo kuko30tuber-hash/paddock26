@@ -74,7 +74,7 @@
   const newsList = n => `<div class="news">${L.news.slice(0, n || 999).map(x => `
     <a class="news-item" href="#story/${L.news.indexOf(x)}">${x.img ? `<span class="news-img" style="background-image:url('${x.img}')"></span>` : ""}<span class="tag ${x.tag === "2027" ? "t2027" : x.tag}">${esc(x.tag)}</span>
     <div><h3>${esc(x.title)}</h3>${x.body ? `<p>${esc(x.body)}</p>` : ""}</div>
-    <span class="when">After R${x.round}</span></a>`).join("")}</div>`;
+    <span class="when">${x.round ? "After R" + x.round : (x.season || "") + " pre-season"}</span></a>`).join("")}</div>`;
 
 
   const sid = n => L.news.indexOf(n);
@@ -133,7 +133,7 @@
       : `The ${L.season} season starts in ${esc(next.name)} on ${esc(next.date)}. Eleven teams, ${Object.keys(L.drivers).length} drivers, ${rookies} rookies, and two new names on the grid: Renault and Lamborghini.`;
     const stats = started
       ? `<div><b>${wins[k] || 0}</b><span>Wins</span></div><div><b>${poles[k] || 0}</b><span>Poles</span></div><div><b>${ptsOf(k)}</b><span>Points</span></div><div><b>+${ptsOf(k) - ptsOf(L.driverStandings[1][0])}</b><span>Lead</span></div>`
-      : `<div><b>${L.calendar.length}</b><span>Rounds</span></div><div><b>${L.calendar.filter(r => r.sprint).length}</b><span>Sprints</span></div><div><b>${Object.keys(L.drivers).length}</b><span>Drivers</span></div><div><b>${rookies}</b><span>Rookies</span></div>`;
+      : `<div><b>${L.calendar.length}</b><span>Rounds</span></div>${L.calendar.some(r => r.sprint) ? `<div><b>${L.calendar.filter(r => r.sprint).length}</b><span>Sprints</span></div>` : `<div><b>${Object.keys(L.teams).length}</b><span>Teams</span></div>`}<div><b>${Object.keys(L.drivers).length}</b><span>Drivers</span></div><div><b>${rookies}</b><span>Rookies</span></div>`;
     const img = k === "norris" ? "img/hero-norris.webp" : d.photo;
     return `<section class="champ" style="--tc:${t.color}">
         <div class="champ-num">${d.num != null ? d.num : ""}</div>
@@ -233,7 +233,8 @@
         </article>`;
       const doneCount = L.calendar.filter(r => r.winner).length;
       const C = L.calendar;
-      const extra = C[0].date ? ` · ${C.filter(r => r.sprint).length} sprints · ${C[0].date} – ${C[C.length - 1].date}` : "";
+      const ns = C.filter(r => r.sprint).length;
+      const extra = C[0].date ? `${ns ? ` · ${ns} sprints` : " · no sprints"} · ${C[0].date} – ${C[C.length - 1].date}` : "";
       return `<section class="cal-banner"><div class="cal-inner">
           ${yearMenu(L.season)}
           <h1>${L.season} Formula One World Championship Race Calendar</h1>
