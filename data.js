@@ -127,6 +127,7 @@ window.LEAGUE = {
   ],
 
   news: [
+    { tag: "Contract",  title: "Gabriele Minì joins Renault for 2027", img: "img/mini-renault.webp", body: "The Alpine Academy graduate is the first driver confirmed for the new Renault F1 Team.", round: 10 },
     { tag: "Contract",  title: "Liam Lawson joins Cadillac for 2027", img: "img/lawson-cadillac.webp", body: "Lawson leaves the Red Bull family to partner Valtteri Bottas at Cadillac.", round: 10 },
     { tag: "Contract",  title: "Esteban Ocon joins Audi for 2027", img: "img/ocon-audi.webp", body: "Ocon moves from Haas to partner Gabriel Bortoleto at Audi.", round: 10 },
     { tag: "Contract",  title: "Dino Beganovic joins Haas for 2027", img: "img/beganovic-haas.webp", body: "The Ferrari junior makes his F1 debut alongside Oliver Bearman.", round: 10 },
@@ -168,6 +169,7 @@ window.LEAGUE = {
   ],
 
   gallery: [
+    { title: "Breaking — Minì to Renault", img: "img/mini-renault.webp", round: 10 },
     { title: "Breaking — Lawson to Cadillac", img: "img/lawson-cadillac.webp", round: 10 },
     { title: "Breaking — Ocon to Audi", img: "img/ocon-audi.webp", round: 10 },
     { title: "Breaking — Beganovic to Haas", img: "img/beganovic-haas.webp", round: 10 },

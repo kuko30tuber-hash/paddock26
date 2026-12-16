@@ -1,5 +1,10 @@
 // Long-form text for each news story, keyed by the story title in data.js
 window.STORIES = {
+  "Gabriele Minì joins Renault for 2027": [
+    "Gabriele Minì will make his Formula 1 debut with the Renault F1 Team in 2027. The Italian is a graduate of the Alpine Academy and the first driver confirmed for the team's new era under the Renault name.",
+    "He has won in the junior categories, including a Formula 3 victory in Monaco, and moves up from Formula 2 to lead the next generation at Enstone.",
+    "Pierre Gasly has left for Aston Martin, so Renault start 2027 with a new line-up. The team scored 18 points as Alpine in 2026. Its second driver is still to be announced."
+  ],
   "Liam Lawson joins Cadillac for 2027": [
     "Liam Lawson will race for Cadillac in 2027. He leaves the Red Bull family after Lamborghini F1 chose Arvid Lindblad and Sebastian Montoya for their first line-up.",
     "The New Zealander finished 12th in 2026 with 6 points. He joins Valtteri Bottas at Cadillac, who went through their first season without scoring.",
