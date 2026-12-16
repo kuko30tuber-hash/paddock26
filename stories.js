@@ -1,5 +1,10 @@
 // Long-form text for each news story, keyed by the story title in data.js
 window.STORIES = {
+  "Sebastian Montoya joins Lamborghini for 2027": [
+    "Lamborghini F1 have completed their first line-up. Sebastian Montoya, a Red Bull junior and son of former Grand Prix winner Juan Pablo Montoya, will make his Formula 1 debut in 2027.",
+    "He partners Arvid Lindblad, so the new team starts its first season with two young drivers from the Red Bull programme. Lindblad has one year of F1 experience and Montoya steps up from the junior categories.",
+    "Liam Lawson and Pepe Martí both missed out on the seat. Lamborghini are the fifth team with a full 2027 line-up, after Ferrari, Red Bull Racing, Mercedes and Williams, and 15 of the 22 seats are now filled."
+  ],
   "Arvid Lindblad to drive for Lamborghini in 2027": [
     "Arvid Lindblad stays with the Faenza team as it becomes Lamborghini F1. He is the first driver confirmed for the new-look outfit in 2027.",
     "His rookie season was tough. He did not score a point and missed the final two rounds, when Pepe Martí took his seat. The team are keeping faith in him anyway, giving him a second year to build on that experience.",
