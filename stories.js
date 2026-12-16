@@ -1,5 +1,10 @@
 // Long-form text for each news story, keyed by the story title in data.js
 window.STORIES = {
+  "Oliver Bearman stays at Haas for 2027": [
+    "Oliver Bearman will stay at Haas for 2027.",
+    "The British driver scored 4 of the team's 5 points in 2026 and helped Haas to seventh in the Constructors' Championship. With Esteban Ocon leaving for Audi, Bearman becomes the team's most experienced driver.",
+    "He partners rookie Dino Beganovic, another Ferrari Driver Academy graduate, giving Haas a young line-up with close links to Maranello."
+  ],
   "Alex Albon stays at Williams for 2027": [
     "Alex Albon will stay at Williams Racing for 2027, continuing one of the longest partnerships between a driver and a team on the current grid.",
     "Albon finished ninth in the 2026 championship with 26 points and helped Williams to fifth in the Constructors' standings on 82 points. With Carlos Sainz returning to Ferrari, he becomes the clear team leader.",
