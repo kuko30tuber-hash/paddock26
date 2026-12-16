@@ -1,5 +1,10 @@
 // Long-form text for each news story, keyed by the story title in data.js
 window.STORIES = {
+  "Bahrain Grand Prix to be Round 2 in 2027": [
+    "The Bahrain Grand Prix is back on the 2027 calendar as Round 2. The race at Sakhir takes the 19–21 March slot left by the cancelled Saudi Arabian Grand Prix.",
+    "Bahrain was due to open the season before Australia took Round 1. It now follows Melbourne a week later, so the season starts with two races back to back.",
+    "The calendar returns to 16 rounds, running from Australia on 12–14 March to Abu Dhabi on 15–17 October, with no sprint races."
+  ],
   "Saudi Arabian Grand Prix cancelled for 2027": [
     "The Saudi Arabian Grand Prix will not take place in 2027. The race at the Jeddah Corniche Circuit, planned as the second round of the season, has been cancelled.",
     "The 2027 calendar now has 15 rounds. After the opener in Australia on 12–14 March, the next race is Malaysia at Sepang on 2–4 April, which gives teams a three-week gap early in the season.",
@@ -7,7 +12,7 @@ window.STORIES = {
   ],
   "Australian Grand Prix to open the 2027 season": [
     "The Australian Grand Prix will open the 2027 season. Albert Park in Melbourne returns to the calendar and hosts the first race of the year.",
-    "Australia was dropped from the original 2027 schedule. It now returns in place of Bahrain, which leaves the calendar, and the season starts on the same weekend, 12–14 March. Oscar Piastri will start his home race as the team-mate of the defending champion, Lando Norris.",
+    "Australia was dropped from the original 2027 schedule. It now takes Bahrain's place as the opener on 12–14 March, and Bahrain moves to Round 2. Oscar Piastri will start his home race as the team-mate of the defending champion, Lando Norris.",
     "It will also be the first Formula 1 race for the four rookies, Fornaroli, Montoya, Beganovic and Minì, and the first for Renault and Lamborghini under their new names."
   ],
   "No sprint races in 2027": [
