@@ -1,5 +1,10 @@
 // Long-form text for each news story, keyed by the story title in data.js
 window.STORIES = {
+  "Albert Park to host 2027 pre-season testing": [
+    "Albert Park in Melbourne has been confirmed as the venue for 2027 pre-season testing. The teams will test their new cars at the same circuit that hosts the Australian Grand Prix, the opening round of the season.",
+    "Testing will give the four rookies their first opportunity to prepare for their Grand Prix debuts, while Renault and Lamborghini begin their first season under their new identities. Defending champion Lando Norris will start his preparations for a third consecutive title with McLaren.",
+    "The testing dates have not yet been announced. The Australian Grand Prix remains scheduled for 12–14 March, and the 16-round calendar is unchanged."
+  ],
   "Bahrain Grand Prix to be Round 2 in 2027": [
     "The Bahrain Grand Prix is back on the 2027 calendar as Round 2. The race at Sakhir takes the 19–21 March slot left by the cancelled Saudi Arabian Grand Prix.",
     "Bahrain was due to open the season before Australia took Round 1. It now follows Melbourne a week later, so the season starts with two races back to back.",
