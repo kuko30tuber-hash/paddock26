@@ -2,7 +2,7 @@
 // (2026 is kept in data.js as the archive season.)
 window.LEAGUE27 = {
   season: 2027,
-  updatedAfter: "Pre-season",
+  updatedAfter: "Round 1 — Australia (provisional)",
   teams: {
     mclaren: {"name":"McLaren","color":"#FF8000","ink":"#111"},
     ferrari: {"name":"Ferrari","color":"#E8002D","ink":"#fff"},
@@ -44,7 +44,7 @@ window.LEAGUE27 = {
   champions: { driver: null, constructor: null, defending: { driver: "norris", constructor: "mclaren" } },
   // Fill pole/winner after each round; add full classification under results.
   calendar: [
-    {"round":1,"iso":"au","name":"Australia","circuit":"Albert Park","date":"12–14 Mar","note":"Returns","pole":"leclerc"},
+    {"round":1,"iso":"au","name":"Australia","circuit":"Albert Park","date":"12–14 Mar","note":"Returns","pole":"leclerc","winner":"sainz"},
     {"round":2,"iso":"bh","name":"Bahrain","circuit":"Sakhir","date":"19–21 Mar"},
     {"round":3,"iso":"my","name":"Malaysia","circuit":"Sepang International Circuit","date":"2–4 Apr","note":"Returns"},
     {"round":4,"iso":"vn","name":"Vietnam","circuit":"Hanoi Street Circuit","date":"9–11 Apr","note":"New"},
@@ -62,13 +62,13 @@ window.LEAGUE27 = {
     {"round":16,"iso":"ae","name":"Abu Dhabi","circuit":"Yas Marina Circuit","date":"15–17 Oct"}
   ],
   cancelled: [ { before: 3, name: "Saudi Arabia", iso: "sa", circuit: "Jeddah Corniche Circuit" } ],
-  results: { 1: { race: [], qualifying: ["leclerc"] } },
+  results: { 1: { race: [["sainz",25]], qualifying: ["leclerc"] } },
   // [driver, points, places moved]
   driverStandings: [
+    ["sainz",25,0],
     ["norris",0,0],
     ["piastri",0,0],
     ["leclerc",0,0],
-    ["sainz",0,0],
     ["verstappen",0,0],
     ["hadjar",0,0],
     ["russell",0,0],
@@ -89,8 +89,8 @@ window.LEAGUE27 = {
     ["lawson",0,0]
   ],
   teamStandings: [
+    ["ferrari",25],
     ["mclaren",0],
-    ["ferrari",0],
     ["mercedes",0],
     ["redbull",0],
     ["williams",0],
