@@ -127,6 +127,7 @@ window.LEAGUE = {
   ],
 
   news: [
+    { tag: "Testing",   title: "Leclerc tops 2027 pre-season testing at Albert Park", img: "img/testing-2027.png", body: "Charles Leclerc sets the pace in Melbourne with a 1:21.775, just 0.058s clear of Lando Norris.", season: 2027 },
     { tag: "Breaking",  title: "Albert Park to host 2027 pre-season testing", img: "img/albert-park-testing-2027.webp", body: "Melbourne will welcome the teams for pre-season testing ahead of the opening round of 2027.", season: 2027 },
     { tag: "Breaking",  title: "Bahrain Grand Prix to be Round 2 in 2027", img: "img/bahrain-round2-2027.webp", body: "Bahrain takes the slot left by Saudi Arabia, and the calendar goes back to 16 rounds.", season: 2027 },
     { tag: "Breaking",  title: "Saudi Arabian Grand Prix cancelled for 2027", img: "img/saudi-cancelled-2027.webp", body: "The 2027 calendar drops to 15 rounds after the race in Jeddah is called off.", season: 2027 },
@@ -181,6 +182,7 @@ window.LEAGUE = {
   ],
 
   gallery: [
+    { title: "Pre-season testing — Albert Park", img: "img/testing-2027.png", round: 10 },
     { title: "Breaking — Albert Park pre-season testing", img: "img/albert-park-testing-2027.webp", round: 10 },
     { title: "Breaking — Bahrain as Round 2", img: "img/bahrain-round2-2027.webp", round: 10 },
     { title: "Breaking — Saudi Arabian GP cancelled", img: "img/saudi-cancelled-2027.webp", round: 10 },
