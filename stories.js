@@ -1,5 +1,10 @@
 // Long-form text for each news story, keyed by the story title in data.js
 window.STORIES = {
+  "Norris climbs from P13 to P4 in Australian Grand Prix recovery": [
+    "Lando Norris opened his 2027 title defence with a strong recovery at Albert Park. Starting 13th on the grid, the reigning world champion climbed nine places to finish fourth in the Australian Grand Prix.",
+    "Norris finished just outside the podium, behind race winner Carlos Sainz, George Russell and Max Verstappen. His result earned McLaren 12 points, while teammate Oscar Piastri added six in seventh.",
+    "The reigning constructors’ champions leave Melbourne with 18 points, fourth in the teams’ standings. Norris heads to Bahrain fourth in the drivers’ championship."
+  ],
   "Sainz wins the 2027 Australian Grand Prix on his Ferrari return": [
     "Carlos Sainz won the 2027 Australian Grand Prix at Albert Park on his return to Ferrari, ahead of George Russell and Max Verstappen. The Spaniard earns 25 points, with Russell collecting 18 and Verstappen 15.",
     "Lando Norris finished fourth, ahead of Isack Hadjar and pole-sitter Charles Leclerc. Oscar Piastri took seventh, Alexander Albon eighth and Kimi Antonelli ninth, while Leonardo Fornaroli scored a point for Williams in tenth.",
