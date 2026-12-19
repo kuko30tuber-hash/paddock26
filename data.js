@@ -127,6 +127,7 @@ window.LEAGUE = {
   ],
 
   news: [
+    { tag: "Race",      title: "Fornaroli scores his first Formula 1 point on debut in Australia", img: "img/points-leonardo-fornaroli.webp", body: "Leonardo Fornaroli finishes tenth at Albert Park to score on his Formula 1 debut for Williams.", season: 2027, round: 1 },
     { tag: "Race",      title: "Norris climbs from P13 to P4 in Australian Grand Prix recovery", img: "img/start-to-finish.webp", body: "Lando Norris gains nine places at Albert Park, finishing fourth and securing 12 points for McLaren.", season: 2027, round: 1 },
     { tag: "Race",      title: "Sainz wins the 2027 Australian Grand Prix on his Ferrari return", img: "img/f1-winner-sainz-australia.webp", extra: ["img/f1-results-australia.webp"], body: "Carlos Sainz wins on his Ferrari return, ahead of George Russell and Max Verstappen in Melbourne.", season: 2027, round: 1 },
     { tag: "Qualifying", title: "Leclerc takes pole for the 2027 Australian Grand Prix", img: "img/f1-pole-leclerc-australia.webp", body: "Charles Leclerc claims the first pole position of 2027 for Ferrari at Albert Park.", season: 2027, round: 1 },
@@ -187,6 +188,7 @@ window.LEAGUE = {
   ],
 
   gallery: [
+    { title: "First F1 point — Fornaroli, Australia", img: "img/points-leonardo-fornaroli.webp", round: 1 },
     { title: "Start to finish — Norris, Australia", img: "img/start-to-finish.webp", round: 1 },
     { title: "Race results — Australia", img: "img/f1-results-australia.webp", round: 1 },
     { title: "Race winner — Sainz, Australia", img: "img/f1-winner-sainz-australia.webp", round: 1 },
