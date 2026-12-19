@@ -127,6 +127,7 @@ window.LEAGUE = {
   ],
 
   news: [
+    { tag: "Qualifying", title: "Leclerc takes pole for the 2027 Australian Grand Prix", img: "img/f1-pole-leclerc-australia.webp", body: "Charles Leclerc claims the first pole position of 2027 for Ferrari at Albert Park.", season: 2027, round: 1 },
     { tag: "Tyres",     title: "Australian Grand Prix tyre compounds confirmed", img: "img/tyre-compounds-australian-grand-prix.webp", body: "C3 Soft, C4 Super Soft and C5 Ultra Soft have been selected for the 2027 season opener at Albert Park.", season: 2027 },
     { tag: "Race",      title: "Race week: Australia opens the 2027 season", img: "img/race-poster-australia.webp", body: "The 2027 season gets underway at Albert Park on 12–14 March, with 22 drivers and 11 teams ready for Round 1.", season: 2027 },
     { tag: "Testing",   title: "Leclerc tops 2027 pre-season testing at Albert Park", img: "img/testing-2027.png", body: "Charles Leclerc sets the pace in Melbourne with a 1:21.775, just 0.058s clear of Lando Norris.", season: 2027 },
@@ -184,6 +185,7 @@ window.LEAGUE = {
   ],
 
   gallery: [
+    { title: "Pole position — Leclerc, Australia", img: "img/f1-pole-leclerc-australia.webp", round: 1 },
     { title: "Tyre compounds — Australia", img: "img/tyre-compounds-australian-grand-prix.webp", round: 1 },
     { title: "Race week — Australia", img: "img/race-poster-australia.webp", round: 1 },
     { title: "Pre-season testing — Albert Park", img: "img/testing-2027.png", round: 10 },
