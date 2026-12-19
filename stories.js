@@ -1,5 +1,10 @@
 // Long-form text for each news story, keyed by the story title in data.js
 window.STORIES = {
+  "Fornaroli scores his first Formula 1 point on debut in Australia": [
+    "Leonardo Fornaroli made an immediate impact on his Formula 1 debut, finishing tenth in the 2027 Australian Grand Prix at Albert Park and scoring his first world championship point for Williams.",
+    "The reigning Formula 2 champion was the only rookie to score in the season opener. His experienced teammate Alexander Albon finished eighth, giving Williams a double points finish to begin the season.",
+    "With five points between its two drivers, Williams sits fifth in the constructors’ championship ahead of the Bahrain Grand Prix. Fornaroli heads to Sakhir tenth in the drivers’ standings."
+  ],
   "Norris climbs from P13 to P4 in Australian Grand Prix recovery": [
     "Lando Norris opened his 2027 title defence with a strong recovery at Albert Park. Starting 13th on the grid, the reigning world champion climbed nine places to finish fourth in the Australian Grand Prix.",
     "Norris finished just outside the podium, behind race winner Carlos Sainz, George Russell and Max Verstappen. His result earned McLaren 12 points, while teammate Oscar Piastri added six in seventh.",
