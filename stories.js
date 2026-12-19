@@ -1,5 +1,10 @@
 // Long-form text for each news story, keyed by the story title in data.js
 window.STORIES = {
+  "Sainz leads the 2027 drivers’ championship after Australia": [
+    "Carlos Sainz takes the early lead in the 2027 Formula 1 drivers’ championship following victory in the Australian Grand Prix. The Ferrari driver has 25 points, seven ahead of George Russell (18) and ten ahead of Max Verstappen (15).",
+    "Reigning champion Lando Norris sits fourth with 12 points, followed by Isack Hadjar on ten and Charles Leclerc on eight. Oscar Piastri is seventh with six points, while Alexander Albon has four and Kimi Antonelli two.",
+    "Leonardo Fornaroli completes the top ten with a point on his Formula 1 debut. With 15 rounds remaining, the championship moves to Bahrain for Round 2."
+  ],
   "Fornaroli scores his first Formula 1 point on debut in Australia": [
     "Leonardo Fornaroli made an immediate impact on his Formula 1 debut, finishing tenth in the 2027 Australian Grand Prix at Albert Park and scoring his first world championship point for Williams.",
     "The reigning Formula 2 champion was the only rookie to score in the season opener. His experienced teammate Alexander Albon finished eighth, giving Williams a double points finish to begin the season.",
