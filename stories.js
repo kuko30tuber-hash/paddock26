@@ -1,5 +1,9 @@
 // Long-form text for each news story, keyed by the story title in data.js
 window.STORIES = {
+  "Leclerc takes pole for the 2027 Australian Grand Prix": [
+    "Charles Leclerc has secured the first pole position of the 2027 Formula One season, qualifying first for Ferrari at the Australian Grand Prix in Melbourne. The result follows his fastest time in pre-season testing at the same circuit.",
+    "The Monegasque driver will lead the field away for Round 1 at Albert Park. Ferrari begins the new season from the front of the grid, with the full qualifying classification and lap times still to be added to the season hub."
+  ],
   "Australian Grand Prix tyre compounds confirmed": [
     "The dry-weather tyre compounds for the opening round of the 2027 season have been confirmed. Teams will have the C3 Soft (yellow), C4 Super Soft (red) and C5 Ultra Soft (purple) available at Albert Park for the Australian Grand Prix.",
     "Under the returning named-compound system, the C3 is the hardest of the three selected tyres, the C4 sits in the middle and the C5 is the softest. The selection offers teams a range of options when balancing short-run grip with tyre life over longer stints.",
