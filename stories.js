@@ -1,5 +1,10 @@
 // Long-form text for each news story, keyed by the story title in data.js
 window.STORIES = {
+  "Race week: Australia opens the 2027 season": [
+    "The wait is over. The 2027 Formula One season opens at Albert Park in Melbourne, with the Australian Grand Prix scheduled for 12–14 March. Twenty-two drivers representing eleven teams will contest the first of sixteen Grand Prix weekends.",
+    "Lando Norris begins his bid for a third consecutive drivers' title, while Charles Leclerc heads into the opener having set the fastest time in pre-season testing at the same circuit. Ferrari, McLaren and Red Bull filled the top three places in that classification, but the first competitive session will offer a much clearer picture of the new season's order.",
+    "The weekend also marks the Grand Prix debuts of Gabriele Minì, Leonardo Fornaroli, Dino Beganovic and Sebastián Montoya, and the opening race for Renault and Lamborghini under their new identities. With a fresh championship and no sprint on the schedule, the focus now turns to qualifying and Sunday's race."
+  ],
   "Leclerc tops 2027 pre-season testing at Albert Park": [
     "Charles Leclerc topped the 2027 pre-season testing classification at Albert Park, setting a best lap of 1:21.775 for Ferrari. Defending champion Lando Norris was just 0.058s behind for McLaren, while Red Bull's Isack Hadjar completed the top three, 0.581s off the benchmark.",
     "Carlos Sainz was fourth on his return to Ferrari, just 0.009s behind Hadjar. George Russell finished fifth ahead of Max Verstappen and Kimi Antonelli, with Pierre Gasly eighth for Aston Martin. Oscar Piastri and Gabriel Bortoleto rounded out the top ten for McLaren and Audi respectively.",
