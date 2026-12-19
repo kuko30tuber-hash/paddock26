@@ -1,5 +1,10 @@
 // Long-form text for each news story, keyed by the story title in data.js
 window.STORIES = {
+  "Australian Grand Prix tyre compounds confirmed": [
+    "The dry-weather tyre compounds for the opening round of the 2027 season have been confirmed. Teams will have the C3 Soft (yellow), C4 Super Soft (red) and C5 Ultra Soft (purple) available at Albert Park for the Australian Grand Prix.",
+    "Under the returning named-compound system, the C3 is the hardest of the three selected tyres, the C4 sits in the middle and the C5 is the softest. The selection offers teams a range of options when balancing short-run grip with tyre life over longer stints.",
+    "With the first race weekend of the season approaching, teams will use practice to assess how the three compounds perform around Albert Park. Qualifying and race strategy will depend on track conditions, degradation and each car's performance on the available tyres."
+  ],
   "Race week: Australia opens the 2027 season": [
     "The wait is over. The 2027 Formula One season opens at Albert Park in Melbourne, with the Australian Grand Prix scheduled for 12–14 March. Twenty-two drivers representing eleven teams will contest the first of sixteen Grand Prix weekends.",
     "Lando Norris begins his bid for a third consecutive drivers' title, while Charles Leclerc heads into the opener having set the fastest time in pre-season testing at the same circuit. Ferrari, McLaren and Red Bull filled the top three places in that classification, but the first competitive session will offer a much clearer picture of the new season's order.",
