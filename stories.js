@@ -1,9 +1,9 @@
 // Long-form text for each news story, keyed by the story title in data.js
 window.STORIES = {
   "Sainz wins the 2027 Australian Grand Prix on his Ferrari return": [
-    "Carlos Sainz has won the 2027 Australian Grand Prix at Albert Park, making a winning return to Ferrari in the opening round of the season. After Charles Leclerc claimed pole position on Saturday, it was Sainz who took the chequered flag first on Sunday.",
-    "Ferrari leaves the opening weekend with both the first pole position and race victory of 2027. Sainz has been credited provisionally with the standard 25 points for his win, while the rest of the race classification and championship standings are awaiting confirmation.",
-    "The championship now moves to Sakhir for the Bahrain Grand Prix on 19–21 March, the second round of the sixteen-race season."
+    "Carlos Sainz won the 2027 Australian Grand Prix at Albert Park on his return to Ferrari, ahead of George Russell and Max Verstappen. The Spaniard earns 25 points, with Russell collecting 18 and Verstappen 15.",
+    "Lando Norris finished fourth, ahead of Isack Hadjar and pole-sitter Charles Leclerc. Oscar Piastri took seventh, Alexander Albon eighth and Kimi Antonelli ninth, while Leonardo Fornaroli scored a point for Williams in tenth.",
+    "Ferrari leads the constructors’ championship with 33 points, eight ahead of Red Bull. Mercedes has 20, McLaren 18 and Williams five. The championship now moves to Sakhir for the Bahrain Grand Prix on 19–21 March."
   ],
   "Leclerc takes pole for the 2027 Australian Grand Prix": [
     "Charles Leclerc has secured the first pole position of the 2027 Formula One season, qualifying first for Ferrari at the Australian Grand Prix in Melbourne. The result follows his fastest time in pre-season testing at the same circuit.",
