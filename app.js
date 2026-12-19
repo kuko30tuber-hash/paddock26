@@ -231,6 +231,13 @@
           <div class="rc-circ">${esc(c.circuit)}</div>
           <div class="rc-strip"><div class="rc-slot rc-tbd">Race cancelled</div></div>
         </article>`;
+      const testingStory = L.season === 2027 && L.news.find(n => n.title === "Leclerc tops 2027 pre-season testing at Albert Park");
+      const testingCard = testingStory ? `<article class="rc rc-done" data-go="#story/${sid(testingStory)}">
+          <div class="rc-top"><span class="rc-round">Pre-season</span><span class="rc-pill">&#9873; Finished</span></div>
+          <h3 class="rc-title">${flag("au")}Testing</h3>
+          <div class="rc-circ">Albert Park · Australia</div>
+          <div class="rc-strip">${slot("leclerc", "1ST", "1:21.775")}${slot("norris", "2ND", "+0.058")}${slot("hadjar", "3RD", "+0.581")}</div>
+        </article>` : "";
       const doneCount = L.calendar.filter(r => r.winner).length;
       const C = L.calendar;
       const ns = C.filter(r => r.sprint).length;
@@ -240,7 +247,7 @@
           <h1>${L.season} Formula One World Championship Race Calendar</h1>
           <div class="cal-prog"><span>${doneCount} of ${C.length} rounds completed${extra}</span><div class="rc-progress"><span style="width:${doneCount / C.length * 100}%"></span></div></div>
         </div></section>
-      <div class="rc-grid">${C.map(r => (L.cancelled || []).filter(c => c.before === r.round).map(cx).join("") + card(r)).join("")}</div>`;
+      <div class="rc-grid">${testingCard}${C.map(r => (L.cancelled || []).filter(c => c.before === r.round).map(cx).join("") + card(r)).join("")}</div>`;
     },
 
     story(param) {
