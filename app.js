@@ -289,7 +289,7 @@
             <div class="dc-first">${esc(d.first)}</div>
             <div class="dc-last">${esc(d.last)}${champ ? " ♛" : ""}</div>
             <div class="dc-team">${esc(t.name)}</div>
-            <div class="dc-num">${d.rookie ? '<span class="dc-rookie">Rookie</span>' : d.num != null ? d.num : ""}</div>
+            <div class="dc-num">${d.num != null ? d.num : ""}${d.rookie ? ' <span class="dc-rookie">Rookie</span>' : ""}</div>
           </div>
           <img class="dc-img" data-k="${k}" src="${esc(photo)}" alt="${esc(d.first + " " + d.last)}" loading="lazy" onerror="this.remove()">${helmet}
           ${iso ? `<img class="dc-flag" src="https://flagcdn.com/w80/${iso}.png" alt="${esc(d.nat)}" loading="lazy">` : ""}
