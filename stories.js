@@ -20,6 +20,11 @@ window.STORIES = {
     "Sepang's high track temperatures and long, fast corners put heavy load through the tyres, so managing degradation will be key over a race distance.",
     "Intermediate and Full Wet tyres are also available, and they may well be needed: sudden tropical downpours are common in Malaysia."
   ],
+  "Race week: Hanoi hosts Formula 1 for the first time": [
+    "Formula 1 heads to Vietnam for the first time. The Hanoi Street Circuit hosts Round 4 of the 2027 season on 9–11 April, a week after Norris won in Malaysia.",
+    "It is a new venue for the whole grid, so no team or driver has any data from previous years. The track has a long main straight and a tight, twisty first sector.",
+    "Lando Norris leads the championship on 55 points, four ahead of Charles Leclerc, who has taken pole at all three races so far. Carlos Sainz is on 47 and George Russell on 45. Ferrari lead the constructors on 98 points, 18 clear of McLaren."
+  ],
   "Race week: Sepang returns for Round 3 in Malaysia": [
     "Formula 1 returns to the Sepang International Circuit for Round 3 of the 2027 season, on 2–4 April. After two weeks off following Bahrain, the Malaysian Grand Prix is back on the calendar for the first time in years.",
     "Ferrari arrive with the top two in the championship. Carlos Sainz leads on 35 points and Charles Leclerc is two behind after winning in Bahrain. Lando Norris and George Russell are tied for third on 30.",
