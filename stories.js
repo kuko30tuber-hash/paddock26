@@ -1,5 +1,10 @@
 // Long-form text for each news story, keyed by the story title in data.js
 window.STORIES = {
+  "Race week: Sepang returns for Round 3 in Malaysia": [
+    "Formula 1 returns to the Sepang International Circuit for Round 3 of the 2027 season, on 2–4 April. After two weeks off following Bahrain, the Malaysian Grand Prix is back on the calendar for the first time in years.",
+    "Ferrari arrive with the top two in the championship. Carlos Sainz leads on 35 points and Charles Leclerc is two behind after winning in Bahrain. Lando Norris and George Russell are tied for third on 30.",
+    "Sepang has two long straights, fast sweeping corners and a reputation for heat, humidity and sudden tropical rain. Ferrari lead the constructors on 68 points, 17 clear of McLaren."
+  ],
   "Montoya scores Lamborghini’s first points in Bahrain": [
     "Sebastián Montoya has scored the first points in Lamborghini F1's history. The Colombian rookie started 16th at the Bahrain Grand Prix and finished ninth, gaining seven places on a one-stop strategy.",
     "It was only his second Formula 1 race. His two points put Lamborghini eighth in the constructors' standings, ahead of Renault, Audi and Cadillac.",
