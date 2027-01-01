@@ -2,7 +2,7 @@
 window.STORIES = {
   "Leclerc makes it three poles from three in Malaysia": [
     "Charles Leclerc has taken pole position for the Malaysian Grand Prix with a 1:33.422, his third pole in three races in 2027. Kimi Antonelli will start alongside him, 0.170s back, with Oscar Piastri third.",
-    "Max Verstappen, George Russell and Isack Hadjar complete the top six. Lando Norris qualified eighth, so he faces another recovery drive, and Liam Lawson put his Cadillac ninth, the team's best qualifying result of the season.",
+    "Max Verstappen, George Russell and Isack Hadjar complete the top six. Lando Norris qualified eighth, so he faces another recovery drive, and Liam Lawson put his Cadillac ninth.",
     "Championship leader Carlos Sainz only managed 11th, so Leclerc, two points behind his teammate, has a chance to take the lead on Sunday. Both Lamborghinis and Dino Beganovic fill the last three places on the grid."
   ],
   "Malaysian Grand Prix tyre compounds confirmed": [
