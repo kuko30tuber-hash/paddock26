@@ -20,6 +20,11 @@ window.STORIES = {
     "Sepang's high track temperatures and long, fast corners put heavy load through the tyres, so managing degradation will be key over a race distance.",
     "Intermediate and Full Wet tyres are also available, and they may well be needed: sudden tropical downpours are common in Malaysia."
   ],
+  "Vietnamese Grand Prix tyre compounds confirmed": [
+    "Pirelli has confirmed the dry compounds for the first Vietnamese Grand Prix: Medium, Soft and Supersoft. It is the first time the Supersoft has appeared in 2027, after Hard, Medium and Soft in both Bahrain and Malaysia.",
+    "The Hanoi Street Circuit is new for every team, and its fresh surface is expected to be low on grip on Friday and improve through the weekend. Tyre warm-up and how quickly the Supersoft wears will be the main questions in practice.",
+    "The Medium is expected to be the main race tyre, with the Supersoft most likely saved for qualifying and short stints."
+  ],
   "Race week: Hanoi hosts Formula 1 for the first time": [
     "Formula 1 heads to Vietnam for the first time. The Hanoi Street Circuit hosts Round 4 of the 2027 season on 9–11 April, a week after Norris won in Malaysia.",
     "It is a new venue for the whole grid, so no team or driver has any data from previous years. The track has a long main straight and a tight, twisty first sector.",
