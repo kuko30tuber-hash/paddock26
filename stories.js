@@ -1,5 +1,10 @@
 // Long-form text for each news story, keyed by the story title in data.js
 window.STORIES = {
+  "Montoya scores Lamborghini’s first points in Bahrain": [
+    "Sebastián Montoya has scored the first points in Lamborghini F1's history. The Colombian rookie started 16th at the Bahrain Grand Prix and finished ninth, gaining seven places on a one-stop strategy.",
+    "It was only his second Formula 1 race. His two points put Lamborghini eighth in the constructors' standings, ahead of Renault, Audi and Cadillac.",
+    "His teammate Arvid Lindblad finished 16th after a two-stop race. Montoya is now the second rookie to score in 2027, after Leonardo Fornaroli, who added another point in Bahrain."
+  ],
   "Sainz holds on as Leclerc closes to two points after Bahrain": [
     "Carlos Sainz still leads the 2027 drivers' championship after two rounds, on 35 points. His fifth place in Bahrain was enough to stay ahead of his Ferrari teammate Charles Leclerc, who won and moved up four places to second on 33.",
     "Lando Norris and George Russell are tied for third on 30 points. Norris moved up one place after finishing second, and Russell dropped two. Oscar Piastri is fifth on 21 after his podium, ahead of Max Verstappen, who fell three places to sixth after finishing 13th.",
