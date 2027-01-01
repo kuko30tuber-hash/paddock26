@@ -1,5 +1,10 @@
 // Long-form text for each news story, keyed by the story title in data.js
 window.STORIES = {
+  "Race week: Bahrain hosts Round 2": [
+    "One week after the opener in Melbourne, the paddock arrives at the Bahrain International Circuit for Round 2 of the 2027 season, on 19–21 March.",
+    "Carlos Sainz leads the championship after his win on his Ferrari return, seven points ahead of George Russell and ten ahead of Max Verstappen. Defending champion Lando Norris is fourth after recovering from 13th to 4th in Australia.",
+    "Sakhir's long straights and heavy braking zones are a very different test from Albert Park. Ferrari lead the constructors on 33 points, eight clear of Red Bull."
+  ],
   "Sainz leads the 2027 drivers’ championship after Australia": [
     "Carlos Sainz takes the early lead in the 2027 Formula 1 drivers’ championship following victory in the Australian Grand Prix. The Ferrari driver has 25 points, seven ahead of George Russell (18) and ten ahead of Max Verstappen (15).",
     "Reigning champion Lando Norris sits fourth with 12 points, followed by Isack Hadjar on ten and Charles Leclerc on eight. Oscar Piastri is seventh with six points, while Alexander Albon has four and Kimi Antonelli two.",
