@@ -1,5 +1,11 @@
 // Long-form text for each news story, keyed by the story title in data.js
 window.STORIES = {
+  "Leclerc converts pole into Bahrain Grand Prix victory": [
+    "Charles Leclerc has won the Bahrain Grand Prix from pole position, holding off Lando Norris by 0.453s after a race-long fight. Oscar Piastri completed an all-McLaren chase in third, 2.476s behind.",
+    "Norris recovered from ninth on the grid for the second race running and finished second, and Piastri gained three places. George Russell was fourth and championship leader Carlos Sainz fifth, ahead of Alexander Albon, Oliver Bearman and Pierre Gasly. Sebastián Montoya took Lamborghini's first points with ninth from 16th on the grid, and Leonardo Fornaroli scored again in tenth.",
+    "It was a difficult day for Red Bull. Max Verstappen started second but finished 13th, and Isack Hadjar dropped from eighth to 17th. Kimi Antonelli set the fastest lap, a 1:30.699, but finished 21st after a two-stop race.",
+    "Sainz still leads the championship on 35 points, but Leclerc is now two points behind on 33. Norris and Russell are tied on 30. Ferrari extend their lead in the constructors' standings to 68 points, 17 ahead of McLaren."
+  ],
   "Leclerc takes back-to-back poles with Bahrain Grand Prix pole": [
     "Charles Leclerc has taken pole position for the Bahrain Grand Prix with a 1:28.701, his second pole in two races in 2027. Max Verstappen will start alongside him, 0.202s back, with George Russell third.",
     "Championship leader Carlos Sainz qualified fourth, so both Ferraris are in the top four. Kimi Antonelli, Oscar Piastri and Alexander Albon follow, and Lando Norris, who came from 13th to 4th in Australia, starts ninth.",
