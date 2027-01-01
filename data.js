@@ -127,7 +127,7 @@ window.LEAGUE = {
   ],
 
   news: [
-    { tag: "Standings", title: "Norris takes the championship lead after Malaysia", img: "img/f1-driver-standings-malaysia-2027.webp", extra: ["img/f1-team-standings-malaysia-2027.webp"], body: "Lando Norris leads for the first time in 2027 on 55 points, four ahead of Charles Leclerc.", season: 2027, round: 3 },
+    { tag: "Standings", title: "Norris takes the championship lead after Malaysia", img: "img/championship-leader-norris-malaysia.webp", extra: ["img/f1-driver-standings-malaysia-2027.webp", "img/f1-team-standings-malaysia-2027.webp"], body: "Lando Norris leads for the first time in 2027 on 55 points, four ahead of Charles Leclerc.", season: 2027, round: 3 },
     { tag: "Race",      title: "Norris wins the Malaysian Grand Prix from eighth on the grid", img: "img/f1-winner-norris-malaysia.webp", extra: ["img/f1-results-malaysia.webp"], body: "Lando Norris wins at Sepang from P8, 7.345s ahead of Charles Leclerc, with George Russell third.", season: 2027, round: 3 },
     { tag: "Qualifying", title: "Leclerc makes it three poles from three in Malaysia", img: "img/f1-pole-leclerc-malaysia.webp", extra: ["img/quali-malaysia-2027.webp"], body: "Charles Leclerc takes pole at Sepang by 0.170s from Kimi Antonelli, with Oscar Piastri third.", season: 2027, round: 3 },
     { tag: "Tyres",     title: "Malaysian Grand Prix tyre compounds confirmed", img: "img/tyre-compounds-malaysian-grand-prix.webp", body: "Hard, Medium and Soft are the dry compounds for Round 3 at Sepang.", season: 2027, round: 3 },
@@ -200,6 +200,7 @@ window.LEAGUE = {
   ],
 
   gallery: [
+    { title: "Championship leader — Norris", img: "img/championship-leader-norris-malaysia.webp", round: 3 },
     { title: "Team standings — Malaysia 2027", img: "img/f1-team-standings-malaysia-2027.webp", round: 3 },
     { title: "Race winner — Norris, Malaysia", img: "img/f1-winner-norris-malaysia.webp", round: 3 },
     { title: "Drivers’ standings — Malaysia 2027", img: "img/f1-driver-standings-malaysia-2027.webp", round: 3 },
