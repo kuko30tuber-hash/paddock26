@@ -284,7 +284,7 @@
         const title = lastRound || L.champions.driver ? `P${posOf(k)} · ${ptsOf(k)} pts · ${wins[k] || 0} wins · ${poles[k] || 0} poles` : (d.rookie ? "Rookie" : t.name);
         const photo = d.photo || "img/drivers/" + k + ".webp";
         return `
-        <div class="dc" style="--tc:${t.color}" title="${esc(title)}">
+        <div class="dc" style="--tc:${t.color}" title="${esc(title)}" data-go="#driver/${k}${Y()}">
           <div class="dc-txt">
             <div class="dc-first">${esc(d.first)}</div>
             <div class="dc-last">${esc(d.last)}${champ ? " ♛" : ""}</div>
@@ -294,6 +294,82 @@
           <img class="dc-img" data-k="${k}" src="${esc(photo)}" alt="${esc(d.first + " " + d.last)}" loading="lazy" onerror="this.remove()">${helmet}
           ${iso ? `<img class="dc-flag" src="https://flagcdn.com/w80/${iso}.png" alt="${esc(d.nat)}" loading="lazy">` : ""}
         </div>`; }).join("")}</div>`;
+    },
+
+    driver(param) {
+      const k = param, d = D(k);
+      if (!d) return `<p class="empty">Driver not found. <a href="#drivers">Back to drivers</a></p>`;
+      const t = T(d.team), iso = ISO[d.nat];
+      const NAT = { GBR:"United Kingdom", AUS:"Australia", MON:"Monaco", ITA:"Italy", NED:"Netherlands", NZL:"New Zealand", ESP:"Spain", THA:"Thailand", FRA:"France", ARG:"Argentina", GER:"Germany", BRA:"Brazil", USA:"United States", CAN:"Canada", MEX:"Mexico", FIN:"Finland", SWE:"Sweden", COL:"Colombia" };
+      const ord = n => n + (["th","st","nd","rd"][(n % 100 - 20) % 10] || ["th","st","nd","rd"][n % 100] || "th");
+      // per-season stats from the league data
+      const seasonStats = S => {
+        const st = S.driverStandings.findIndex(r => r[0] === k);
+        const s = { pos: st + 1, pts: st >= 0 ? S.driverStandings[st][1] : 0, races: 0, wins: 0, poles: 0, podiums: 0, top10: 0, fl: 0, best: null, rows: [] };
+        S.calendar.forEach(r => {
+          const res = S.results[r.round];
+          const raced = r.winner || (res && res.race.length);
+          if (r.pole === k) s.poles++;
+          if (r.winner === k) s.wins++;
+          let pos = null, q = null;
+          if (res) {
+            const i = res.race.findIndex(x => x[0] === k); if (i >= 0) pos = i + 1;
+            const j = (res.qualifying || []).indexOf(k); if (j >= 0) q = j + 1;
+            if (res.fastestLap && res.fastestLap.driver === k) s.fl++;
+          } else if (r.winner === k) pos = 1;
+          if (raced && st >= 0) s.races++;
+          if (pos) { if (pos <= 3) s.podiums++; if (pos <= 10) s.top10++; s.best = s.best ? Math.min(s.best, pos) : pos; }
+          if (raced || q) s.rows.push({ r, pos, q, full: !!(res && res.race.length), pts: res && res.race.find(x => x[0] === k) ? res.race.find(x => x[0] === k)[1] : null });
+        });
+        return s;
+      };
+      const all = Object.values(SEASONS).filter(S => S.drivers[k] && S.driverStandings.some(r => r[0] === k)).sort((x, y) => x.season - y.season);
+      const stats = all.map(S => [S, seasonStats(S)]);
+      const cur = seasonStats(L);
+      const sum = f => stats.reduce((n, [, s]) => n + s[f], 0);
+      const titles = all.filter(S => S.champions && S.champions.driver === k).map(S => S.season);
+      const bestChamp = stats.filter(([S, s]) => s.pos > 0 && (S.calendar.some(r => r.winner))).map(([, s]) => s.pos);
+      const cell = (l, v) => `<div class="dp-c"><span>${l}</span><b>${v}</b></div>`;
+      const row = (l, v) => `<div class="dp-r"><span>${l}</span><b>${v}</b></div>`;
+      const started = L.calendar.some(r => r.winner) || Object.keys(L.results).length;
+      const photo = d.photo || `img/drivers/${k}.webp`;
+      return `<section class="dp-hero" style="--tc:${t.color}">
+        <div class="dp-txt">
+          <div class="dp-first">${esc(d.first)}</div>
+          <div class="dp-last">${esc(d.last)}</div>
+          <div class="dp-meta">${iso ? `<img src="https://flagcdn.com/w40/${iso}.png" alt="">` : ""}<span>${esc(NAT[d.nat] || d.nat || "")}</span><i></i><span>${esc(t.name)}</span>${d.num != null ? `<i></i><span>${d.num}</span>` : ""}${d.rookie ? `<i></i><span class="dc-rookie">Rookie</span>` : ""}</div>
+          <a class="dp-back" href="#drivers${Y()}">← All drivers</a>
+        </div>
+        <div class="dp-num">${d.num != null ? d.num : ""}</div>
+        <img class="dp-img" src="${esc(photo)}" alt="${esc(full(k))}" onerror="this.remove()">
+      </section>
+      <div class="dp-wrap">
+        <div class="dp-season">
+          <h2 class="dp-h">${L.season} Season</h2>
+          ${started ? `<div class="dp-grid">${cell("Season position", cur.pos ? ord(cur.pos) : "–")}${cell("Season points", cur.pts)}</div>
+          <div class="dp-grid">${cell("Grand Prix races", cur.races)}${cell("Grand Prix wins", cur.wins)}${cell("Podiums", cur.podiums)}${cell("Pole positions", cur.poles)}${cell("Top 10s", cur.top10)}${cell("Fastest laps", cur.fl)}</div>
+          <h3 class="dp-sub">Race by race</h3>
+          <div class="card"><table><thead><tr><th>Round</th><th>Grand Prix</th><th class="r">Grid</th><th class="r">Finish</th><th class="r">Pts</th></tr></thead><tbody>
+            ${cur.rows.map(x => `<tr data-go="#results/${x.r.round}${Y()}"><td class="pos">R${x.r.round}</td><td>${esc(x.r.name)}</td><td class="pts">${x.q ? "P" + x.q : x.r.pole === k ? "P1" : "–"}</td><td class="pts">${x.pos ? "P" + x.pos : x.full ? "–" : x.r.winner ? "–" : "TBC"}</td><td class="pts">${x.pts != null ? x.pts : x.full ? 0 : x.r.winner === k ? 25 : "–"}</td></tr>`).join("") || `<tr><td colspan="5">No races yet</td></tr>`}
+          </tbody></table></div>
+          <p class="dp-note">Podiums, top 10s and grid slots count only rounds with a full classification on file.</p>`
+          : `<p class="empty">The ${L.season} season hasn't started yet. Round 1 is ${esc(L.calendar[0].name)}, ${esc(L.calendar[0].date)}.</p>`}
+          ${yearMenu(L.season, "driver/" + k)}
+        </div>
+        <aside class="dp-career">
+          <h2 class="dp-h">League career</h2>
+          ${row("Seasons", all.map(S => S.season).join(", ") || "–")}
+          ${row("World Championships", titles.length ? `${titles.length} (${titles.join(", ")})` : 0)}
+          ${row("Best championship finish", bestChamp.length ? ord(Math.min(...bestChamp)) : "–")}
+          ${row("Grands Prix entered", sum("races"))}
+          ${row("Career points", sum("pts"))}
+          ${row("Wins", sum("wins"))}
+          ${row("Podiums", sum("podiums"))}
+          ${row("Pole positions", sum("poles"))}
+          ${row("Fastest laps", sum("fl"))}
+          <a class="dp-btn" href="#standings${Y()}">Standings</a>
+        </aside>
+      </div>`;
     },
 
     grid2027() {
