@@ -1,5 +1,10 @@
 // Long-form text for each news story, keyed by the story title in data.js
 window.STORIES = {
+  "Leclerc makes it three poles from three in Malaysia": [
+    "Charles Leclerc has taken pole position for the Malaysian Grand Prix with a 1:33.422, his third pole in three races in 2027. Kimi Antonelli will start alongside him, 0.170s back, with Oscar Piastri third.",
+    "Max Verstappen, George Russell and Isack Hadjar complete the top six. Lando Norris qualified eighth, so he faces another recovery drive, and Liam Lawson put his Cadillac ninth, the team's best qualifying result of the season.",
+    "Championship leader Carlos Sainz only managed 11th, so Leclerc, two points behind his teammate, has a chance to take the lead on Sunday. Both Lamborghinis and Dino Beganovic fill the last three places on the grid."
+  ],
   "Malaysian Grand Prix tyre compounds confirmed": [
     "The tyre choice for Round 3 at the Sepang International Circuit on 2–4 April is confirmed. Teams will have the Hard, Medium and Soft compounds.",
     "Sepang's high track temperatures and long, fast corners put heavy load through the tyres, so managing degradation will be key over a race distance.",

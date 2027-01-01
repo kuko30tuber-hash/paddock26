@@ -2,7 +2,7 @@
 // (2026 is kept in data.js as the archive season.)
 window.LEAGUE27 = {
   season: 2027,
-  updatedAfter: "Round 2 — Bahrain",
+  updatedAfter: "Round 3 — Malaysia qualifying",
   teams: {
     mclaren: {"name":"McLaren","color":"#FF8000","ink":"#111"},
     ferrari: {"name":"Ferrari","color":"#E8002D","ink":"#fff"},
@@ -46,7 +46,7 @@ window.LEAGUE27 = {
   calendar: [
     {"round":1,"iso":"au","name":"Australia","circuit":"Albert Park","date":"12–14 Mar","note":"Returns","pole":"leclerc","winner":"sainz"},
     {"round":2,"iso":"bh","name":"Bahrain","circuit":"Sakhir","date":"19–21 Mar","pole":"leclerc","winner":"leclerc"},
-    {"round":3,"iso":"my","name":"Malaysia","circuit":"Sepang International Circuit","date":"2–4 Apr","note":"Returns"},
+    {"round":3,"iso":"my","name":"Malaysia","circuit":"Sepang International Circuit","date":"2–4 Apr","note":"Returns","pole":"leclerc"},
     {"round":4,"iso":"vn","name":"Vietnam","circuit":"Hanoi Street Circuit","date":"9–11 Apr","note":"New"},
     {"round":5,"iso":"cn","name":"China","circuit":"Shanghai International Circuit","date":"23–25 Apr"},
     {"round":6,"iso":"mc","name":"Monaco","circuit":"Circuit de Monaco","date":"21–23 May"},
@@ -62,7 +62,7 @@ window.LEAGUE27 = {
     {"round":16,"iso":"ae","name":"Abu Dhabi","circuit":"Yas Marina Circuit","date":"15–17 Oct"}
   ],
   cancelled: [ { before: 3, name: "Saudi Arabia", iso: "sa", circuit: "Jeddah Corniche Circuit" } ],
-  results: { 1: { race: [["sainz",25],["russell",18],["verstappen",15],["norris",12],["hadjar",10],["leclerc",8],["piastri",6],["albon",4],["antonelli",2],["fornaroli",1]], qualifying: ["leclerc"] }, 2: { race: [["leclerc", 25], ["norris", 18], ["piastri", 15], ["russell", 12], ["sainz", 10], ["albon", 8], ["bearman", 6], ["gasly", 4], ["montoya", 2], ["fornaroli", 1], ["ocon", 0], ["colapinto", 0], ["verstappen", 0], ["beganovic", 0], ["bottas", 0], ["lindblad", 0], ["hadjar", 0], ["mini", 0], ["crawford", 0], ["lawson", 0], ["antonelli", 0], ["bortoleto", 0]], fastestLap: { driver: "antonelli", time: "1:30.699" }, qualifying: ["leclerc", "verstappen", "russell", "sainz", "antonelli", "piastri", "albon", "hadjar", "norris", "fornaroli", "bearman", "gasly", "bottas", "bortoleto", "colapinto", "montoya", "lindblad", "ocon", "lawson", "crawford", "beganovic", "mini"], qualiTimes: ["1:28.701", "+0.202", "+0.224", "+0.446", "+0.515", "+0.615", "+0.641", "+0.741", "+0.796", "+1.012", "+1.223", "+1.417", "+1.478", "+1.524", "+1.682", "+1.728", "+1.817", "+1.878", "+1.953", "+1.986", "+2.201", "+2.206"] } },
+  results: { 1: { race: [["sainz",25],["russell",18],["verstappen",15],["norris",12],["hadjar",10],["leclerc",8],["piastri",6],["albon",4],["antonelli",2],["fornaroli",1]], qualifying: ["leclerc"] }, 2: { race: [["leclerc", 25], ["norris", 18], ["piastri", 15], ["russell", 12], ["sainz", 10], ["albon", 8], ["bearman", 6], ["gasly", 4], ["montoya", 2], ["fornaroli", 1], ["ocon", 0], ["colapinto", 0], ["verstappen", 0], ["beganovic", 0], ["bottas", 0], ["lindblad", 0], ["hadjar", 0], ["mini", 0], ["crawford", 0], ["lawson", 0], ["antonelli", 0], ["bortoleto", 0]], fastestLap: { driver: "antonelli", time: "1:30.699" }, qualifying: ["leclerc", "verstappen", "russell", "sainz", "antonelli", "piastri", "albon", "hadjar", "norris", "fornaroli", "bearman", "gasly", "bottas", "bortoleto", "colapinto", "montoya", "lindblad", "ocon", "lawson", "crawford", "beganovic", "mini"], qualiTimes: ["1:28.701", "+0.202", "+0.224", "+0.446", "+0.515", "+0.615", "+0.641", "+0.741", "+0.796", "+1.012", "+1.223", "+1.417", "+1.478", "+1.524", "+1.682", "+1.728", "+1.817", "+1.878", "+1.953", "+1.986", "+2.201", "+2.206"] } , 3: { race: [], qualifying: ["leclerc", "antonelli", "piastri", "verstappen", "russell", "hadjar", "albon", "norris", "lawson", "fornaroli", "sainz", "bearman", "gasly", "bottas", "ocon", "mini", "colapinto", "bortoleto", "crawford", "montoya", "lindblad", "beganovic"], qualiTimes: ["1:33.422", "+0.170", "+0.210", "+0.453", "+0.555", "+0.565", "+0.758", "+0.810", "+0.831", "+0.936", "+0.983", "+1.111", "+1.140", "+1.146", "+1.279", "+1.470", "+1.729", "+1.796", "+1.948", "+2.358", "+2.556", "+2.894"] } },
   // [driver, points, places moved]
   driverStandings: [
     ["sainz", 35, 0],
