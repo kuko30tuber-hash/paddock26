@@ -1,5 +1,10 @@
 // Long-form text for each news story, keyed by the story title in data.js
 window.STORIES = {
+  "Leclerc takes back-to-back poles with Bahrain Grand Prix pole": [
+    "Charles Leclerc has taken pole position for the Bahrain Grand Prix with a 1:28.701, his second pole in two races in 2027. Max Verstappen will start alongside him, 0.202s back, with George Russell third.",
+    "Championship leader Carlos Sainz qualified fourth, so both Ferraris are in the top four. Kimi Antonelli, Oscar Piastri and Alexander Albon follow, and Lando Norris, who came from 13th to 4th in Australia, starts ninth.",
+    "Leonardo Fornaroli made it into the top ten again in tenth. Both Lamborghinis and both Renaults qualified outside the top 14, with Gabriele Minì last, 2.206s off pole."
+  ],
   "Bahrain Grand Prix tyre compounds confirmed": [
     "The tyre choice for Round 2 of the 2027 season is confirmed. Teams will have the Hard, Medium and Soft compounds at the Bahrain International Circuit on 19–21 March.",
     "Sakhir's rough surface and high track temperatures are hard on the rear tyres, so tyre management is likely to matter more here than it did in Australia.",

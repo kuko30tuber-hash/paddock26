@@ -2,7 +2,7 @@
 // (2026 is kept in data.js as the archive season.)
 window.LEAGUE27 = {
   season: 2027,
-  updatedAfter: "Round 1 — Australia",
+  updatedAfter: "Round 2 — Bahrain qualifying",
   teams: {
     mclaren: {"name":"McLaren","color":"#FF8000","ink":"#111"},
     ferrari: {"name":"Ferrari","color":"#E8002D","ink":"#fff"},
@@ -45,7 +45,7 @@ window.LEAGUE27 = {
   // Fill pole/winner after each round; add full classification under results.
   calendar: [
     {"round":1,"iso":"au","name":"Australia","circuit":"Albert Park","date":"12–14 Mar","note":"Returns","pole":"leclerc","winner":"sainz"},
-    {"round":2,"iso":"bh","name":"Bahrain","circuit":"Sakhir","date":"19–21 Mar"},
+    {"round":2,"iso":"bh","name":"Bahrain","circuit":"Sakhir","date":"19–21 Mar","pole":"leclerc"},
     {"round":3,"iso":"my","name":"Malaysia","circuit":"Sepang International Circuit","date":"2–4 Apr","note":"Returns"},
     {"round":4,"iso":"vn","name":"Vietnam","circuit":"Hanoi Street Circuit","date":"9–11 Apr","note":"New"},
     {"round":5,"iso":"cn","name":"China","circuit":"Shanghai International Circuit","date":"23–25 Apr"},
@@ -62,7 +62,7 @@ window.LEAGUE27 = {
     {"round":16,"iso":"ae","name":"Abu Dhabi","circuit":"Yas Marina Circuit","date":"15–17 Oct"}
   ],
   cancelled: [ { before: 3, name: "Saudi Arabia", iso: "sa", circuit: "Jeddah Corniche Circuit" } ],
-  results: { 1: { race: [["sainz",25],["russell",18],["verstappen",15],["norris",12],["hadjar",10],["leclerc",8],["piastri",6],["albon",4],["antonelli",2],["fornaroli",1]], qualifying: ["leclerc"] } },
+  results: { 1: { race: [["sainz",25],["russell",18],["verstappen",15],["norris",12],["hadjar",10],["leclerc",8],["piastri",6],["albon",4],["antonelli",2],["fornaroli",1]], qualifying: ["leclerc"] }, 2: { race: [], qualifying: ["leclerc", "verstappen", "russell", "sainz", "antonelli", "piastri", "albon", "hadjar", "norris", "fornaroli", "bearman", "gasly", "bottas", "bortoleto", "colapinto", "montoya", "lindblad", "ocon", "lawson", "crawford", "beganovic", "mini"], qualiTimes: ["1:28.701", "+0.202", "+0.224", "+0.446", "+0.515", "+0.615", "+0.641", "+0.741", "+0.796", "+1.012", "+1.223", "+1.417", "+1.478", "+1.524", "+1.682", "+1.728", "+1.817", "+1.878", "+1.953", "+1.986", "+2.201", "+2.206"] } },
   // [driver, points, places moved]
   driverStandings: [
     ["sainz",25,0],
