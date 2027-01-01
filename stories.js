@@ -1,5 +1,10 @@
 // Long-form text for each news story, keyed by the story title in data.js
 window.STORIES = {
+  "Bahrain Grand Prix tyre compounds confirmed": [
+    "The tyre choice for Round 2 of the 2027 season is confirmed. Teams will have the Hard, Medium and Soft compounds at the Bahrain International Circuit on 19–21 March.",
+    "Sakhir's rough surface and high track temperatures are hard on the rear tyres, so tyre management is likely to matter more here than it did in Australia.",
+    "Intermediate and Full Wet tyres are also available, though rain is rarely a factor in Bahrain."
+  ],
   "Race week: Bahrain hosts Round 2": [
     "One week after the opener in Melbourne, the paddock arrives at the Bahrain International Circuit for Round 2 of the 2027 season, on 19–21 March.",
     "Carlos Sainz leads the championship after his win on his Ferrari return, seven points ahead of George Russell and ten ahead of Max Verstappen. Defending champion Lando Norris is fourth after recovering from 13th to 4th in Australia.",
