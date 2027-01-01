@@ -1,5 +1,10 @@
 // Long-form text for each news story, keyed by the story title in data.js
 window.STORIES = {
+  "Malaysian Grand Prix tyre compounds confirmed": [
+    "The tyre choice for Round 3 at the Sepang International Circuit on 2–4 April is confirmed. Teams will have the Hard, Medium and Soft compounds.",
+    "Sepang's high track temperatures and long, fast corners put heavy load through the tyres, so managing degradation will be key over a race distance.",
+    "Intermediate and Full Wet tyres are also available, and they may well be needed: sudden tropical downpours are common in Malaysia."
+  ],
   "Race week: Sepang returns for Round 3 in Malaysia": [
     "Formula 1 returns to the Sepang International Circuit for Round 3 of the 2027 season, on 2–4 April. After two weeks off following Bahrain, the Malaysian Grand Prix is back on the calendar for the first time in years.",
     "Ferrari arrive with the top two in the championship. Carlos Sainz leads on 35 points and Charles Leclerc is two behind after winning in Bahrain. Lando Norris and George Russell are tied for third on 30.",

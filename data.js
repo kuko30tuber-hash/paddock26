@@ -127,6 +127,7 @@ window.LEAGUE = {
   ],
 
   news: [
+    { tag: "Tyres",     title: "Malaysian Grand Prix tyre compounds confirmed", img: "img/tyre-compounds-malaysian-grand-prix.webp", body: "Hard, Medium and Soft are the dry compounds for Round 3 at Sepang.", season: 2027, round: 3 },
     { tag: "Race",      title: "Race week: Sepang returns for Round 3 in Malaysia", img: "img/race-poster-malaysia.webp", body: "Formula 1 returns to the Sepang International Circuit for Round 3 on 2–4 April.", season: 2027, round: 3 },
     { tag: "Race",      title: "Montoya scores Lamborghini’s first points in Bahrain", img: "img/points-sebastian-montoya.webp", body: "Sebastián Montoya climbs from 16th to ninth at Sakhir to open Lamborghini F1’s account.", season: 2027, round: 2 },
     { tag: "Standings", title: "Sainz holds on as Leclerc closes to two points after Bahrain", img: "img/f1-driver-standings-bahrain-2027.webp", body: "Carlos Sainz leads on 35 points, with Charles Leclerc two behind and Norris and Russell level on 30.", season: 2027, round: 2 },
@@ -196,6 +197,7 @@ window.LEAGUE = {
   ],
 
   gallery: [
+    { title: "Tyre compounds — Malaysia", img: "img/tyre-compounds-malaysian-grand-prix.webp", round: 3 },
     { title: "Race week — Malaysia", img: "img/race-poster-malaysia.webp", round: 3 },
     { title: "First F1 points — Montoya, Bahrain", img: "img/points-sebastian-montoya.webp", round: 2 },
     { title: "Drivers’ standings — Bahrain 2027", img: "img/f1-driver-standings-bahrain-2027.webp", round: 2 },
