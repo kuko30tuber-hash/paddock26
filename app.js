@@ -328,7 +328,7 @@
       const cur = seasonStats(L);
       const sum = f => stats.reduce((n, [, s]) => n + s[f], 0);
       const titles = all.filter(S => S.champions && S.champions.driver === k).map(S => S.season);
-      const bestChamp = stats.filter(([S, s]) => s.pos > 0 && (S.calendar.some(r => r.winner))).map(([, s]) => s.pos);
+      const bestChamp = stats.filter(([S, s]) => s.pos > 0 && S.champions && S.champions.driver).map(([, s]) => s.pos);
       const cell = (l, v) => `<div class="dp-c"><span>${l}</span><b>${v}</b></div>`;
       const row = (l, v) => `<div class="dp-r"><span>${l}</span><b>${v}</b></div>`;
       const started = L.calendar.some(r => r.winner) || Object.keys(L.results).length;
