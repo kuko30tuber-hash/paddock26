@@ -127,6 +127,9 @@ window.LEAGUE = {
   ],
 
   news: [
+    { tag: "Standings", title: "Leclerc takes the championship lead after Vietnam", img: "img/championship-leader-leclerc-vietnam.webp", extra: ["img/f1-driver-standings-vietnam-2027.webp", "img/f1-team-standings-vietnam-2027.webp"], body: "Charles Leclerc leads the championship for the first time in 2027 on 66 points, nine clear of George Russell.", season: 2027, round: 4 },
+    { tag: "Race", title: "Piastri wins the first Vietnamese Grand Prix", img: "img/f1-winner-piastri-vietnam.webp", extra: ["img/f1-results-vietnam.webp"], body: "Oscar Piastri wins in Hanoi from third on the grid, 3.204s ahead of Isack Hadjar, with Charles Leclerc third from ninth.", season: 2027, round: 4 },
+    { tag: "Qualifying", title: "Sainz takes pole for the first Vietnamese Grand Prix", img: "img/f1-pole-sainz-vietnam.webp", extra: ["img/quali-vietnam-2027.webp"], body: "Carlos Sainz ends Charles Leclerc’s run of three straight poles, with Max Verstappen second and Oscar Piastri third.", season: 2027, round: 4 },
     { tag: "Tyres",     title: "Vietnamese Grand Prix tyre compounds confirmed", img: "img/tyre-compounds-vietnamese-grand-prix.webp", body: "Medium, Soft and Supersoft are the dry compounds for Round 4 in Hanoi, the softest allocation of 2027 so far.", season: 2027, round: 4 },
     { tag: "Race",      title: "Race week: Hanoi hosts Formula 1 for the first time", img: "img/race-poster-vietnam.webp", body: "The Hanoi Street Circuit makes its debut as Round 4 of the 2027 season on 9–11 April.", season: 2027, round: 4 },
     { tag: "Standings", title: "Norris takes the championship lead after Malaysia", img: "img/championship-leader-norris-malaysia.webp", extra: ["img/f1-driver-standings-malaysia-2027.webp", "img/f1-team-standings-malaysia-2027.webp"], body: "Lando Norris leads for the first time in 2027 on 55 points, four ahead of Charles Leclerc.", season: 2027, round: 3 },
@@ -202,6 +205,13 @@ window.LEAGUE = {
   ],
 
   gallery: [
+    { title: "Championship leader — Leclerc, Vietnam", img: "img/championship-leader-leclerc-vietnam.webp", round: 4 },
+    { title: "Team standings — Vietnam 2027", img: "img/f1-team-standings-vietnam-2027.webp", round: 4 },
+    { title: "Drivers’ standings — Vietnam 2027", img: "img/f1-driver-standings-vietnam-2027.webp", round: 4 },
+    { title: "Race results — Vietnam", img: "img/f1-results-vietnam.webp", round: 4 },
+    { title: "Race winner — Piastri, Vietnam", img: "img/f1-winner-piastri-vietnam.webp", round: 4 },
+    { title: "Pole position — Sainz, Vietnam", img: "img/f1-pole-sainz-vietnam.webp", round: 4 },
+    { title: "Qualifying — Vietnam", img: "img/quali-vietnam-2027.webp", round: 4 },
     { title: "Tyre compounds — Vietnam", img: "img/tyre-compounds-vietnamese-grand-prix.webp", round: 4 },
     { title: "Race week — Vietnam", img: "img/race-poster-vietnam.webp", round: 4 },
     { title: "Championship leader — Norris", img: "img/championship-leader-norris-malaysia.webp", round: 3 },

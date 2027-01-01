@@ -20,6 +20,21 @@ window.STORIES = {
     "Sepang's high track temperatures and long, fast corners put heavy load through the tyres, so managing degradation will be key over a race distance.",
     "Intermediate and Full Wet tyres are also available, and they may well be needed: sudden tropical downpours are common in Malaysia."
   ],
+  "Leclerc takes the championship lead after Vietnam": [
+    "Charles Leclerc leads the 2027 championship for the first time. His third place in Hanoi puts him on 66 points, nine clear of George Russell, who climbs to second after finishing fourth from 11th on the grid.",
+    "Lando Norris drops from first to third on 55 points after finishing 20th, and Carlos Sainz falls to fifth after finishing 18th from pole. Oscar Piastri moves up to fourth on 50 points.",
+    "Ferrari still lead the constructors on 113 points, but McLaren close the gap to eight. Renault score their first points of the season, 11 in total from Colapinto and Minì, and move up to seventh."
+  ],
+  "Piastri wins the first Vietnamese Grand Prix": [
+    "Oscar Piastri has won the first Vietnamese Grand Prix. Starting third, he finished 3.204 seconds ahead of Isack Hadjar on a wet day in Hanoi. It is his first win of 2027.",
+    "Charles Leclerc came through from ninth to finish third, and George Russell gained seven places to take fourth. Franco Colapinto was fifth for Renault, and Jak Crawford climbed from 15th to seventh.",
+    "It was a hard afternoon for several of the front-runners. Polesitter Carlos Sainz finished 18th, Kimi Antonelli 19th and Lando Norris 20th. Max Verstappen retired after starting second. Liam Lawson set the fastest lap, a 1:52.625."
+  ],
+  "Sainz takes pole for the first Vietnamese Grand Prix": [
+    "Carlos Sainz will start the first Vietnamese Grand Prix from pole position. It ends Charles Leclerc's run of three straight poles, and Leclerc starts down in ninth.",
+    "Max Verstappen lines up second alongside Sainz, with Oscar Piastri third and Kimi Antonelli fourth. Isack Hadjar and championship leader Lando Norris complete the top six.",
+    "George Russell starts 11th. At the back, rookie Leonardo Fornaroli lines up 22nd."
+  ],
   "Vietnamese Grand Prix tyre compounds confirmed": [
     "Pirelli has confirmed the dry compounds for the first Vietnamese Grand Prix: Medium, Soft and Supersoft. It is the first time the Supersoft has appeared in 2027, after Hard, Medium and Soft in both Bahrain and Malaysia.",
     "The Hanoi Street Circuit is new for every team, and its fresh surface is expected to be low on grip on Friday and improve through the weekend. Tyre warm-up and how quickly the Supersoft wears will be the main questions in practice.",
