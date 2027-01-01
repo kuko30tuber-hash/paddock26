@@ -127,7 +127,8 @@ window.LEAGUE = {
   ],
 
   news: [
-    { tag: "Race",      title: "Leclerc converts pole into Bahrain Grand Prix victory", img: "img/f1-winner-leclerc-bahrain.webp", body: "Charles Leclerc wins from pole in Sakhir, 0.453s ahead of Lando Norris, with Oscar Piastri third.", season: 2027, round: 2 },
+    { tag: "Standings", title: "Sainz holds on as Leclerc closes to two points after Bahrain", img: "img/f1-driver-standings-bahrain-2027.webp", body: "Carlos Sainz leads on 35 points, with Charles Leclerc two behind and Norris and Russell level on 30.", season: 2027, round: 2 },
+    { tag: "Race",      title: "Leclerc converts pole into Bahrain Grand Prix victory", img: "img/f1-winner-leclerc-bahrain.webp", extra: ["img/f1-results-bahrain.webp"], body: "Charles Leclerc wins from pole in Sakhir, 0.453s ahead of Lando Norris, with Oscar Piastri third.", season: 2027, round: 2 },
     { tag: "Qualifying", title: "Leclerc takes back-to-back poles with Bahrain Grand Prix pole", img: "img/f1-pole-leclerc-bahrain.webp", extra: ["img/quali-bahrain-2027.webp"], body: "Charles Leclerc beats Max Verstappen by 0.202s to take pole for Round 2 at Sakhir.", season: 2027, round: 2 },
     { tag: "Tyres",     title: "Bahrain Grand Prix tyre compounds confirmed", img: "img/tyre-compounds-bahrain-grand-prix.webp", body: "Hard, Medium and Soft are the dry compounds for Round 2 in Sakhir.", season: 2027, round: 2 },
     { tag: "Race",      title: "Race week: Bahrain hosts Round 2", img: "img/race-poster-bahrain.webp", body: "The Bahrain International Circuit hosts Round 2 on 19–21 March, one week after the season opener in Australia.", season: 2027, round: 2 },
@@ -193,6 +194,8 @@ window.LEAGUE = {
   ],
 
   gallery: [
+    { title: "Drivers’ standings — Bahrain 2027", img: "img/f1-driver-standings-bahrain-2027.webp", round: 2 },
+    { title: "Race results — Bahrain", img: "img/f1-results-bahrain.webp", round: 2 },
     { title: "Race winner — Leclerc, Bahrain", img: "img/f1-winner-leclerc-bahrain.webp", round: 2 },
     { title: "Pole position — Leclerc, Bahrain", img: "img/f1-pole-leclerc-bahrain.webp", round: 2 },
     { title: "Qualifying — Bahrain", img: "img/quali-bahrain-2027.webp", round: 2 },

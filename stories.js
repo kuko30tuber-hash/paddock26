@@ -1,5 +1,10 @@
 // Long-form text for each news story, keyed by the story title in data.js
 window.STORIES = {
+  "Sainz holds on as Leclerc closes to two points after Bahrain": [
+    "Carlos Sainz still leads the 2027 drivers' championship after two rounds, on 35 points. His fifth place in Bahrain was enough to stay ahead of his Ferrari teammate Charles Leclerc, who won and moved up four places to second on 33.",
+    "Lando Norris and George Russell are tied for third on 30 points. Norris moved up one place after finishing second, and Russell dropped two. Oscar Piastri is fifth on 21 after his podium, ahead of Max Verstappen, who fell three places to sixth after finishing 13th.",
+    "Alexander Albon is seventh, Isack Hadjar eighth, Oliver Bearman climbs six places to ninth and Pierre Gasly completes the top ten. Ferrari lead the constructors on 68, 17 points clear of McLaren."
+  ],
   "Leclerc converts pole into Bahrain Grand Prix victory": [
     "Charles Leclerc has won the Bahrain Grand Prix from pole position, holding off Lando Norris by 0.453s after a race-long fight. Oscar Piastri completed an all-McLaren chase in third, 2.476s behind.",
     "Norris recovered from ninth on the grid for the second race running and finished second, and Piastri gained three places. George Russell was fourth and championship leader Carlos Sainz fifth, ahead of Alexander Albon, Oliver Bearman and Pierre Gasly. Sebastián Montoya took Lamborghini's first points with ninth from 16th on the grid, and Leonardo Fornaroli scored again in tenth.",
