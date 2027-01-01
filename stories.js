@@ -1,5 +1,15 @@
 // Long-form text for each news story, keyed by the story title in data.js
 window.STORIES = {
+  "Norris wins the Malaysian Grand Prix from eighth on the grid": [
+    "Lando Norris has won the Malaysian Grand Prix from eighth on the grid, finishing 7.345s ahead of polesitter Charles Leclerc. George Russell completed the podium in third after starting fifth.",
+    "It is the defending champion's first win of 2027, after recovering from ninth in Bahrain and 13th in Australia. Carlos Sainz came from 11th to fourth, and Kimi Antonelli dropped from second to fifth. Alexander Albon, Isack Hadjar and Oscar Piastri followed, with Leonardo Fornaroli ninth and Max Verstappen tenth.",
+    "Leclerc set the fastest lap, a 1:35.546, and finished second, which means he has started all three races from pole but won only one. Both Renaults, both Lamborghinis and both Audis finished outside the points."
+  ],
+  "Norris takes the championship lead after Malaysia": [
+    "Lando Norris leads the 2027 drivers' championship for the first time after his win at Sepang, on 55 points. He moves up two places, ahead of Charles Leclerc on 51 and Carlos Sainz on 47.",
+    "George Russell stays fourth on 45, while Oscar Piastri is a distant fifth on 25. Alexander Albon moves up to sixth on 20, ahead of Max Verstappen and Isack Hadjar, who are both on 16. Kimi Antonelli climbs four places to ninth, and Oliver Bearman completes the top ten.",
+    "Ferrari still lead the constructors on 98 points, but McLaren have closed to 80. Mercedes are third on 57."
+  ],
   "Leclerc makes it three poles from three in Malaysia": [
     "Charles Leclerc has taken pole position for the Malaysian Grand Prix with a 1:33.422, his third pole in three races in 2027. Kimi Antonelli will start alongside him, 0.170s back, with Oscar Piastri third.",
     "Max Verstappen, George Russell and Isack Hadjar complete the top six. Lando Norris qualified eighth, so he faces another recovery drive, and Liam Lawson put his Cadillac ninth.",
