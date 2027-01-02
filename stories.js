@@ -20,6 +20,16 @@ window.STORIES = {
     "Sepang's high track temperatures and long, fast corners put heavy load through the tyres, so managing degradation will be key over a race distance.",
     "Intermediate and Full Wet tyres are also available, and they may well be needed: sudden tropical downpours are common in Malaysia."
   ],
+  "Leclerc converts pole into victory in Shanghai": [
+    "Charles Leclerc has won the Chinese Grand Prix from pole position. He led from start to finish and crossed the line 0.751 seconds ahead of Lando Norris. He also set the fastest lap, a 1:34.398.",
+    "It is Leclerc's second win of 2027 after Bahrain, and his first victory from pole this season. Norris bounced back from his difficult weekend in Hanoi with second place, and Oscar Piastri completed a double podium for McLaren.",
+    "Max Verstappen finished fourth after starting second, with George Russell fifth and Carlos Sainz sixth. Liam Lawson finished ninth to score Cadillac's first points of the season."
+  ],
+  "Leclerc stretches his lead to 18 points after China": [
+    "Charles Leclerc's win in Shanghai takes him to 91 points and an 18-point lead in the drivers' championship.",
+    "Lando Norris moves back up to second on 73 points. George Russell drops to third on 67, with Oscar Piastri fourth on 65 and Carlos Sainz fifth on 55. Max Verstappen climbs to seventh.",
+    "In the constructors' championship, Ferrari lead McLaren by eight points, 146 to 138. Cadillac are off the mark with two points and move up to tenth, leaving Audi as the only team without a point."
+  ],
   "Leclerc back on pole in Shanghai": [
     "Charles Leclerc will start the Chinese Grand Prix from pole position. The championship leader set a 1:32.595 on the Supersoft, 0.419 seconds clear of Max Verstappen. It is his fourth pole in five races this season.",
     "Lando Norris starts third, a strong response after his difficult weekend in Hanoi, with team-mate Oscar Piastri fourth. Carlos Sainz, who took pole last time out, lines up fifth.",

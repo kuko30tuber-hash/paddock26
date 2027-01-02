@@ -2,7 +2,7 @@
 // (2026 is kept in data.js as the archive season.)
 window.LEAGUE27 = {
   season: 2027,
-  updatedAfter: "Round 4 — Vietnam",
+  updatedAfter: "Round 5 — China",
   teams: {
     mclaren: {"name":"McLaren","color":"#FF8000","ink":"#111"},
     ferrari: {"name":"Ferrari","color":"#E8002D","ink":"#fff"},
@@ -48,7 +48,7 @@ window.LEAGUE27 = {
     {"round":2,"iso":"bh","name":"Bahrain","circuit":"Sakhir","date":"19–21 Mar","pole":"leclerc","winner":"leclerc"},
     {"round":3,"iso":"my","name":"Malaysia","circuit":"Sepang International Circuit","date":"2–4 Apr","note":"Returns","pole":"leclerc","winner":"norris"},
     {"round":4,"iso":"vn","name":"Vietnam","circuit":"Hanoi Street Circuit","date":"9–11 Apr","note":"New","pole":"sainz","winner":"piastri"},
-    {"round":5,"iso":"cn","name":"China","circuit":"Shanghai International Circuit","date":"23–25 Apr","pole":"leclerc"},
+    {"round":5,"iso":"cn","name":"China","circuit":"Shanghai International Circuit","date":"23–25 Apr","pole":"leclerc","winner":"leclerc"},
     {"round":6,"iso":"mc","name":"Monaco","circuit":"Circuit de Monaco","date":"21–23 May"},
     {"round":7,"iso":"es","name":"Spain","circuit":"Madring, Madrid","date":"4–6 Jun"},
     {"round":8,"iso":"pt","name":"Portugal","circuit":"Portimão","date":"11–13 Jun","note":"Returns"},
@@ -62,7 +62,7 @@ window.LEAGUE27 = {
     {"round":16,"iso":"ae","name":"Abu Dhabi","circuit":"Yas Marina Circuit","date":"15–17 Oct"}
   ],
   cancelled: [ { before: 3, name: "Saudi Arabia", iso: "sa", circuit: "Jeddah Corniche Circuit" } ],
-  results: { 1: { race: [["sainz",25],["russell",18],["verstappen",15],["norris",12],["hadjar",10],["leclerc",8],["piastri",6],["albon",4],["antonelli",2],["fornaroli",1]], qualifying: ["leclerc"] }, 2: { race: [["leclerc", 25], ["norris", 18], ["piastri", 15], ["russell", 12], ["sainz", 10], ["albon", 8], ["bearman", 6], ["gasly", 4], ["montoya", 2], ["fornaroli", 1], ["ocon", 0], ["colapinto", 0], ["verstappen", 0], ["beganovic", 0], ["bottas", 0], ["lindblad", 0], ["hadjar", 0], ["mini", 0], ["crawford", 0], ["lawson", 0], ["antonelli", 0], ["bortoleto", 0]], fastestLap: { driver: "antonelli", time: "1:30.699" }, qualifying: ["leclerc", "verstappen", "russell", "sainz", "antonelli", "piastri", "albon", "hadjar", "norris", "fornaroli", "bearman", "gasly", "bottas", "bortoleto", "colapinto", "montoya", "lindblad", "ocon", "lawson", "crawford", "beganovic", "mini"], qualiTimes: ["1:28.701", "+0.202", "+0.224", "+0.446", "+0.515", "+0.615", "+0.641", "+0.741", "+0.796", "+1.012", "+1.223", "+1.417", "+1.478", "+1.524", "+1.682", "+1.728", "+1.817", "+1.878", "+1.953", "+1.986", "+2.201", "+2.206"] } , 3: { race: [["norris", 25], ["leclerc", 18], ["russell", 15], ["sainz", 12], ["antonelli", 10], ["albon", 8], ["hadjar", 6], ["piastri", 4], ["fornaroli", 2], ["verstappen", 1], ["bottas", 0], ["colapinto", 0], ["lawson", 0], ["mini", 0], ["ocon", 0], ["bearman", 0], ["bortoleto", 0], ["montoya", 0], ["crawford", 0], ["lindblad", 0], ["gasly", 0], ["beganovic", 0]], fastestLap: { driver: "leclerc", time: "1:35.546" }, qualifying: ["leclerc", "antonelli", "piastri", "verstappen", "russell", "hadjar", "albon", "norris", "lawson", "fornaroli", "sainz", "bearman", "gasly", "bottas", "ocon", "mini", "colapinto", "bortoleto", "crawford", "montoya", "lindblad", "beganovic"], qualiTimes: ["1:33.422", "+0.170", "+0.210", "+0.453", "+0.555", "+0.565", "+0.758", "+0.810", "+0.831", "+0.936", "+0.983", "+1.111", "+1.140", "+1.146", "+1.279", "+1.470", "+1.729", "+1.796", "+1.948", "+2.358", "+2.556", "+2.894"] } , 4: { race: [["piastri", 25], ["hadjar", 18], ["leclerc", 15], ["russell", 12], ["colapinto", 10], ["gasly", 8], ["crawford", 6], ["lindblad", 4], ["albon", 2], ["mini", 1], ["ocon", 0], ["bearman", 0], ["fornaroli", 0], ["bottas", 0], ["montoya", 0], ["beganovic", 0], ["bortoleto", 0], ["sainz", 0], ["antonelli", 0], ["norris", 0], ["lawson", 0], ["verstappen", 0]], fastestLap: { driver: "lawson", time: "1:52.625" }, qualifying: ["sainz", "verstappen", "piastri", "antonelli", "hadjar", "norris", "gasly", "lawson", "leclerc", "colapinto", "russell", "bottas", "ocon", "lindblad", "crawford", "albon", "bearman", "montoya", "mini", "bortoleto", "beganovic", "fornaroli"], qualiNote: "Grid order (no times recorded)", dnf: ["verstappen"] } },
+  results: { 1: { race: [["sainz",25],["russell",18],["verstappen",15],["norris",12],["hadjar",10],["leclerc",8],["piastri",6],["albon",4],["antonelli",2],["fornaroli",1]], qualifying: ["leclerc"] }, 2: { race: [["leclerc", 25], ["norris", 18], ["piastri", 15], ["russell", 12], ["sainz", 10], ["albon", 8], ["bearman", 6], ["gasly", 4], ["montoya", 2], ["fornaroli", 1], ["ocon", 0], ["colapinto", 0], ["verstappen", 0], ["beganovic", 0], ["bottas", 0], ["lindblad", 0], ["hadjar", 0], ["mini", 0], ["crawford", 0], ["lawson", 0], ["antonelli", 0], ["bortoleto", 0]], fastestLap: { driver: "antonelli", time: "1:30.699" }, qualifying: ["leclerc", "verstappen", "russell", "sainz", "antonelli", "piastri", "albon", "hadjar", "norris", "fornaroli", "bearman", "gasly", "bottas", "bortoleto", "colapinto", "montoya", "lindblad", "ocon", "lawson", "crawford", "beganovic", "mini"], qualiTimes: ["1:28.701", "+0.202", "+0.224", "+0.446", "+0.515", "+0.615", "+0.641", "+0.741", "+0.796", "+1.012", "+1.223", "+1.417", "+1.478", "+1.524", "+1.682", "+1.728", "+1.817", "+1.878", "+1.953", "+1.986", "+2.201", "+2.206"] } , 3: { race: [["norris", 25], ["leclerc", 18], ["russell", 15], ["sainz", 12], ["antonelli", 10], ["albon", 8], ["hadjar", 6], ["piastri", 4], ["fornaroli", 2], ["verstappen", 1], ["bottas", 0], ["colapinto", 0], ["lawson", 0], ["mini", 0], ["ocon", 0], ["bearman", 0], ["bortoleto", 0], ["montoya", 0], ["crawford", 0], ["lindblad", 0], ["gasly", 0], ["beganovic", 0]], fastestLap: { driver: "leclerc", time: "1:35.546" }, qualifying: ["leclerc", "antonelli", "piastri", "verstappen", "russell", "hadjar", "albon", "norris", "lawson", "fornaroli", "sainz", "bearman", "gasly", "bottas", "ocon", "mini", "colapinto", "bortoleto", "crawford", "montoya", "lindblad", "beganovic"], qualiTimes: ["1:33.422", "+0.170", "+0.210", "+0.453", "+0.555", "+0.565", "+0.758", "+0.810", "+0.831", "+0.936", "+0.983", "+1.111", "+1.140", "+1.146", "+1.279", "+1.470", "+1.729", "+1.796", "+1.948", "+2.358", "+2.556", "+2.894"] } , 4: { race: [["piastri", 25], ["hadjar", 18], ["leclerc", 15], ["russell", 12], ["colapinto", 10], ["gasly", 8], ["crawford", 6], ["lindblad", 4], ["albon", 2], ["mini", 1], ["ocon", 0], ["bearman", 0], ["fornaroli", 0], ["bottas", 0], ["montoya", 0], ["beganovic", 0], ["bortoleto", 0], ["sainz", 0], ["antonelli", 0], ["norris", 0], ["lawson", 0], ["verstappen", 0]], fastestLap: { driver: "lawson", time: "1:52.625" }, qualifying: ["sainz", "verstappen", "piastri", "antonelli", "hadjar", "norris", "gasly", "lawson", "leclerc", "colapinto", "russell", "bottas", "ocon", "lindblad", "crawford", "albon", "bearman", "montoya", "mini", "bortoleto", "beganovic", "fornaroli"], qualiNote: "Grid order (no times recorded)", dnf: ["verstappen"] } , 5: { race: [["leclerc", 25], ["norris", 18], ["piastri", 15], ["verstappen", 12], ["russell", 10], ["sainz", 8], ["antonelli", 6], ["hadjar", 4], ["lawson", 2], ["fornaroli", 1], ["colapinto", 0], ["bearman", 0], ["albon", 0], ["ocon", 0], ["lindblad", 0], ["gasly", 0], ["mini", 0], ["crawford", 0], ["montoya", 0], ["bortoleto", 0], ["beganovic", 0], ["bottas", 0]], fastestLap: { driver: "leclerc", time: "1:34.398" }, qualifying: ["leclerc", "verstappen", "norris", "piastri", "sainz", "russell", "albon", "fornaroli", "antonelli", "lawson", "hadjar", "colapinto", "ocon", "lindblad", "bearman", "gasly", "crawford", "mini", "bottas", "montoya", "bortoleto", "beganovic"], qualiTimes: ["1:32.595", "+0.419", "+0.530", "+0.628", "+0.708", "+0.959", "+1.077", "+1.135", "+1.272", "+1.377", "+1.595", "+1.670", "+1.673", "+1.904", "+2.029", "+2.157", "+2.215", "+2.282", "+2.376", "+2.394", "+2.558", "+2.999"] } },
   // 2028 grid: confirmed seats only (null = to be decided). Update as contracts are signed.
   grid2028: [
     ["mclaren", [null, "piastri"]],
@@ -78,43 +78,42 @@ window.LEAGUE27 = {
     ["renault", [null, null]]
   ],
   // Qualifying stored before the race is run
-  pendingQuali: { 5: { qualifying: ["leclerc", "verstappen", "norris", "piastri", "sainz", "russell", "albon", "fornaroli", "antonelli", "lawson", "hadjar", "colapinto", "ocon", "lindblad", "bearman", "gasly", "crawford", "mini", "bottas", "montoya", "bortoleto", "beganovic"], qualiTimes: ["1:32.595", "+0.419", "+0.530", "+0.628", "+0.708", "+0.959", "+1.077", "+1.135", "+1.272", "+1.377", "+1.595", "+1.670", "+1.673", "+1.904", "+2.029", "+2.157", "+2.215", "+2.282", "+2.376", "+2.394", "+2.558", "+2.999"] } },
   // [driver, points, places moved]
   driverStandings: [
-    ["leclerc", 66, 1],
-    ["russell", 57, 2],
-    ["norris", 55, -2],
-    ["piastri", 50, 1],
-    ["sainz", 47, -2],
-    ["hadjar", 34, 2],
+    ["leclerc", 91, 0],
+    ["norris", 73, 1],
+    ["russell", 67, -1],
+    ["piastri", 65, 0],
+    ["sainz", 55, 0],
+    ["hadjar", 38, 0],
+    ["verstappen", 28, 1],
     ["albon", 22, -1],
-    ["verstappen", 16, -1],
-    ["antonelli", 12, 0],
-    ["gasly", 12, 1],
-    ["colapinto", 10, 5],
-    ["bearman", 6, -2],
-    ["crawford", 6, 9],
-    ["lindblad", 4, 6],
-    ["fornaroli", 4, -3],
-    ["montoya", 2, -3],
-    ["mini", 1, 1],
-    ["ocon", 0, -4],
-    ["bottas", 0, -4],
-    ["lawson", 0, -3],
-    ["beganovic", 0, -2],
-    ["bortoleto", 0, -1]
+    ["antonelli", 18, 0],
+    ["gasly", 12, 0],
+    ["colapinto", 10, 0],
+    ["bearman", 6, 0],
+    ["crawford", 6, 0],
+    ["fornaroli", 5, 1],
+    ["lindblad", 4, -1],
+    ["lawson", 2, 4],
+    ["montoya", 2, -1],
+    ["mini", 1, -1],
+    ["ocon", 0, -1],
+    ["bottas", 0, -1],
+    ["beganovic", 0, 0],
+    ["bortoleto", 0, 0]
   ],
   teamStandings: [
-    ["ferrari", 113],
-    ["mclaren", 105],
-    ["mercedes", 69],
-    ["redbull", 50],
-    ["williams", 26],
+    ["ferrari", 146],
+    ["mclaren", 138],
+    ["mercedes", 85],
+    ["redbull", 66],
+    ["williams", 27],
     ["astonmartin", 18],
     ["renault", 11],
     ["haas", 6],
     ["lamborghini", 6],
-    ["audi", 0],
-    ["cadillac", 0]
+    ["cadillac", 2],
+    ["audi", 0]
   ]
 };

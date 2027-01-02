@@ -127,6 +127,8 @@ window.LEAGUE = {
   ],
 
   news: [
+    { tag: "Standings", title: "Leclerc stretches his lead to 18 points after China", img: "img/f1-driver-standings-china-2027.webp", extra: ["img/f1-team-standings-china-2027.webp"], body: "Charles Leclerc leads on 91 points. Lando Norris moves back up to second on 73, with George Russell third.", season: 2027, round: 5 },
+    { tag: "Race", title: "Leclerc converts pole into victory in Shanghai", img: "img/f1-winner-leclerc-china.webp", extra: ["img/f1-results-china.webp"], body: "Charles Leclerc wins the Chinese Grand Prix from pole, 0.751s ahead of Lando Norris, with Oscar Piastri third.", season: 2027, round: 5 },
     { tag: "Qualifying", title: "Leclerc back on pole in Shanghai", img: "img/f1-pole-leclerc-china.webp", extra: ["img/quali-china-2027.webp"], body: "Charles Leclerc takes his fourth pole of 2027 by 0.419s from Max Verstappen, with Lando Norris third.", season: 2027, round: 5 },
     { tag: "Tyres",     title: "Chinese Grand Prix tyre compounds confirmed", img: "img/tyre-compounds-chinese-grand-prix.webp", body: "Medium, Soft and Supersoft are the dry compounds for Round 5 in Shanghai, the same allocation as in Hanoi.", season: 2027, round: 5 },
     { tag: "Quotes",    title: "Verstappen: “We have to improve. And fast”", img: "img/quotes-verstappen-hadjar-vietnam.webp", body: "Max Verstappen and Isack Hadjar admit Red Bull are not where they want to be after a difficult weekend in Hanoi.", season: 2027, round: 4 },
@@ -208,6 +210,10 @@ window.LEAGUE = {
   ],
 
   gallery: [
+    { title: "Team standings — China 2027", img: "img/f1-team-standings-china-2027.webp", round: 5 },
+    { title: "Drivers’ standings — China 2027", img: "img/f1-driver-standings-china-2027.webp", round: 5 },
+    { title: "Race results — China", img: "img/f1-results-china.webp", round: 5 },
+    { title: "Race winner — Leclerc, China", img: "img/f1-winner-leclerc-china.webp", round: 5 },
     { title: "Pole position — Leclerc, China", img: "img/f1-pole-leclerc-china.webp", round: 5 },
     { title: "Qualifying — China", img: "img/quali-china-2027.webp", round: 5 },
     { title: "Tyre compounds — China", img: "img/tyre-compounds-chinese-grand-prix.webp", round: 5 },
