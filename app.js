@@ -271,6 +271,60 @@
       return `<div class="page-head"><h1>News</h1><p>Every breaking story from the league</p></div>${newsList()}`;
     },
 
+    social() {
+      const S = window.SOCIAL || { accounts: {}, posts: [] }, LL = SEASONS[CUR];
+      const done = LL.calendar.filter(r => LL.results[r.round]).map(r => r.round);
+      const last = done.length ? Math.max(...done) : 0;
+      const MON = { Jan: 0, Feb: 1, Mar: 2, Apr: 3, May: 4, Jun: 5, Jul: 6, Aug: 7, Sep: 8, Oct: 9, Nov: 10, Dec: 11 };
+      const rng = seed => { let s = 0; for (const c of seed) s = (s * 31 + c.charCodeAt(0)) >>> 0; const f = () => { s ^= s << 13; s >>>= 0; s ^= s >>> 17; s ^= s << 5; s >>>= 0; return s / 4294967296; }; for (let i = 0; i < 8; i++) f(); return f; };
+      const pick = (r, arr) => { r.used = r.used || new Set(); const free = arr.filter(x => !r.used.has(x)); const s = (free.length ? free : arr)[Math.floor(r() * (free.length || arr.length))]; r.used.add(s); return s; };
+      const raceDay = c => { const m = String(c.date).match(/(\d+)\s*([A-Z][a-z]{2})\s*$/); return m ? new Date(CUR, MON[m[2]], +m[1], 18, 0) : new Date(CUR, 0, 1); };
+      const tag = c => "#" + String(c.name).replace(/[^A-Za-z]/g, "") + "GP";
+      const posts = [];
+      // Auto driver posts after every Grand Prix
+      done.forEach(rd => {
+        const c = LL.calendar.find(x => x.round === rd), res = LL.results[rd], race = res.race.map(x => x[0]);
+        const grid = res.qualifying || [], gp = k => grid.indexOf(k) + 1, fp = k => race.indexOf(k) + 1;
+        const before = {}; done.filter(x => x < rd).forEach(x => LL.results[x].race.forEach(([k, p]) => before[k] = (before[k] || 0) + p));
+        const r = rng("paddock26 round " + rd * 7919), base = raceDay(c), ht = `#F125 ${tag(c)}`, where = c.circuit || c.name;
+        const seen = new Set(), dnf = res.dnf || [];
+        const add = (k, text, mins) => D(k) && !seen.has(k) && seen.add(k) && posts.push({ author: k, text: text + "\n\n" + ht, t: new Date(base.getTime() + mins * 60000), likes: Math.round(20000 + r() * 90000), reposts: Math.round(800 + r() * 9000), auto: true, round: rd });
+        const [w, p2, p3] = race;
+        add(w, pick(r, [
+          `WHAT A DAY!! 🏆 Winning in ${c.name} feels unreal. Massive thanks to everyone at the team, we did it together.`,
+          `P1 in ${c.name} 🏆 Couldn't be prouder of this team. Let's keep this going!`,
+          `${c.name} winner 🏆 Sometimes everything just clicks. Thank you team, thank you fans!`,
+          `Top step in ${c.name}! 🏆🍾 One of the best days of my career.`]), 35 + Math.round(r() * 60));
+        if (p2) add(p2, pick(r, [`P2 in ${c.name} 🥈 Strong race, great points. We keep pushing.`, `Podium! 🥈 Really happy with P2 today. The car felt great.`, `Second place and a trophy to take home 🥈 Good job team!`]), 80 + Math.round(r() * 60));
+        if (p3) add(p3, pick(r, [`Back on the podium 🥉 ${gp(p3) > 3 ? `From P${gp(p3)} to P3, ` : ""}great work from everyone today.`, `P3 🥉 Happy with that. Points on the board and a podium to celebrate.`, `Podium in ${c.name}! 🥉 Thanks team.`]), 100 + Math.round(r() * 60));
+        if (grid[0] && grid[0] !== w && fp(grid[0]) > 3) add(grid[0], pick(r, [`Pole yesterday, P${fp(grid[0])} today. Not the Sunday we wanted. We'll learn from it and come back stronger.`, `Tough one. We had the pace on Saturday but it didn't come together today. On to the next one.`]), 140);
+        let gainer = null, gain = 4;
+        race.slice(3, 10).forEach(k => { const g = gp(k) - fp(k); if (gp(k) && g > gain) { gain = g; gainer = k; } });
+        if (gainer) add(gainer, pick(r, [`P${gp(gainer)} ➡️ P${fp(gainer)}. Love a comeback drive! 💪`, `+${gain} places today 💪 Great strategy and a really fun race.`, `Started P${gp(gainer)}, finished P${fp(gainer)}. That's how you do it 😎`]), 120);
+        res.race.forEach(([k, p]) => { if (p > 0 && !before[k] && rd > 1 && k !== w && k !== p2 && k !== p3) add(k, pick(r, [`FIRST POINTS OF THE SEASON! 🙌 Been waiting for this one. Thanks team!`, `Finally on the board this year 🙌 P${fp(k)} in ${c.name}. Much more to come.`, `P${fp(k)} and my first points of 2027 ✅ Big thanks to the whole team.`, `Points! 🙌 P${fp(k)} today. That one's for everyone back at the factory.`]), 160 + Math.round(r() * 40)); });
+        dnf.forEach(k => add(k, pick(r, [`DNF. Not how we wanted ${c.name} to go. Nothing more to say today.`, `Out of the race in ${c.name}. Frustrating. We need to sort things out, fast.`, `Early end to the day. Gutted for the team.`]), 190));
+        race.forEach(k => { if (!dnf.includes(k) && gp(k) && gp(k) <= 6 && fp(k) >= 15 && k !== grid[0]) add(k, pick(r, [`Not our day. Started P${gp(k)} and finished P${fp(k)}. Head down, we go again.`, `Difficult race in ${c.name}. P${fp(k)} isn't where we belong. We'll look at what went wrong 💪`, `That one hurts. Sorry team, we'll bounce back.`]), 200 + Math.round(r() * 60)); });
+        if (res.fastestLap && D(res.fastestLap.driver)) add(res.fastestLap.driver, `Fastest lap in ${c.name} ⏱️ ${res.fastestLap.time}. Small win on a busy day!`, 90);
+      });
+      // Hand-written posts (Paddock Insider etc.)
+      S.posts.filter(p => p.showAfter <= last).forEach(p => posts.push(Object.assign({}, p, { t: new Date(p.date) })));
+      posts.sort((a, b) => b.t - a.t);
+      const fmt = n => n >= 1000 ? (n / 1000).toFixed(n >= 10000 ? 0 : 1) + "K" : String(n);
+      const when = d => d.toLocaleString("en-GB", { hour: "2-digit", minute: "2-digit" }) + " · " + d.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });
+      const body = s => esc(s).replace(/(#\w+|@\w+)/g, '<span class="so-tag">$1</span>').replace(/\n/g, "<br>");
+      const card = p => {
+        let av, name, sub;
+        if (S.accounts[p.author]) { const a = S.accounts[p.author]; av = `<span class="so-av so-av-txt" style="background:${a.color}">${esc(a.avatar)}</span>`; name = a.name; sub = "@" + a.handle; }
+        else { const d = L27.drivers[p.author], t = L27.teams[d.team] || {}; av = `<span class="so-av" style="--tc:${t.color || "#666"}"><img src="${esc(d.head || "img/drivers/heads/" + p.author + ".webp")}" alt="" onerror="this.remove()"></span>`; name = d.first + " " + d.last; sub = t.name || ""; }
+        return `<article class="so-card${p.author === "insider" ? " so-insider" : ""}">${av}<div class="so-main">
+          <div class="so-head"><b>${esc(name)}</b><span class="so-tick">✓</span><span class="so-sub">${esc(sub)}</span></div>
+          <p class="so-text">${body(p.text)}</p>
+          <div class="so-foot"><span>${when(p.t)}</span><span>🔁 ${fmt(p.reposts || 0)}</span><span>♥ ${fmt(p.likes || 0)}</span></div></div></article>`;
+      };
+      return `<div class="page-head"><h1>Social</h1><p>What the paddock is saying · posts from inside our ${CUR} F1 25 save (fan fiction)</p></div>
+      ${posts.length ? `<div class="so-feed">${posts.map(card).join("")}</div>` : `<p class="empty">No posts yet. The feed fills up after Round 1.</p>`}`;
+    },
+
     drivers() {
       const helmet = `<svg class="dc-ph" viewBox="0 0 200 220" aria-hidden="true"><path d="M100 18c-46 0-78 34-78 82 0 30 10 52 24 66h108c16-12 30-34 30-60 0-50-36-88-84-88z" fill="currentColor"/><path d="M40 92c20-8 52-12 86-10 18 1 34 6 44 12v26c-22-6-52-9-86-7-18 1-34 4-44 8z" fill="rgba(0,0,0,.35)"/><path d="M30 190c18-14 44-20 70-20s52 6 70 20v30H30z" fill="currentColor"/></svg>`;
       const order = L.driverStandings.map(r => r[0]);

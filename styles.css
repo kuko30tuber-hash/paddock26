@@ -414,3 +414,20 @@ table.st{width:100%;border-collapse:collapse;font-family:"Titillium Web",sans-se
 .dp-season .cal-ydd{margin-top:18px}
 .dp-season tr[data-go]{cursor:pointer}
 @media(max-width:800px){.dp-wrap{grid-template-columns:1fr}.dp-txt{max-width:100%;padding:28px}.dp-last{font-size:44px}.dp-img{opacity:.35}.dp-num{display:none}}
+
+/* Social feed */
+.so-feed{max-width:640px;margin:0 auto;display:flex;flex-direction:column;gap:12px}
+.so-card{display:flex;gap:12px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px}
+.so-insider{border-color:#3a2026;background:linear-gradient(180deg,#1d1418,var(--panel))}
+.so-av{flex:0 0 48px;width:48px;height:48px;border-radius:50%;overflow:hidden;background:var(--tc,#444);display:grid;place-items:center;box-shadow:0 0 0 2px var(--tc,#444)}
+.so-av img{width:100%;height:100%;object-fit:cover;object-position:top}
+.so-av-txt{font-weight:800;color:#fff;font-size:16px;letter-spacing:.02em}
+.so-main{min-width:0;flex:1}
+.so-head{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.so-head b{font-size:15px}
+.so-tick{display:inline-grid;place-items:center;width:16px;height:16px;border-radius:50%;background:#1d9bf0;color:#fff;font-size:10px;font-weight:800}
+.so-sub{color:var(--muted);font-size:13px}
+.so-text{margin:6px 0 10px;font-size:15px;line-height:1.5;word-wrap:break-word}
+.so-tag{color:#1d9bf0}
+.so-foot{display:flex;gap:18px;color:var(--muted);font-size:12px}
+.so-foot span:first-child{margin-right:auto}
