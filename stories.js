@@ -20,6 +20,11 @@ window.STORIES = {
     "Sepang's high track temperatures and long, fast corners put heavy load through the tyres, so managing degradation will be key over a race distance.",
     "Intermediate and Full Wet tyres are also available, and they may well be needed: sudden tropical downpours are common in Malaysia."
   ],
+  "Leclerc back on pole in Shanghai": [
+    "Charles Leclerc will start the Chinese Grand Prix from pole position. The championship leader set a 1:32.595 on the Supersoft, 0.419 seconds clear of Max Verstappen. It is his fourth pole in five races this season.",
+    "Lando Norris starts third, a strong response after his difficult weekend in Hanoi, with team-mate Oscar Piastri fourth. Carlos Sainz, who took pole last time out, lines up fifth.",
+    "Williams had a strong session, with Alexander Albon seventh and rookie Leonardo Fornaroli eighth. Isack Hadjar, second in Vietnam, starts only 11th, and Aston Martin's Pierre Gasly and Jak Crawford are 16th and 17th."
+  ],
   "Chinese Grand Prix tyre compounds confirmed": [
     "Pirelli has confirmed the dry compounds for the Chinese Grand Prix: Medium, Soft and Supersoft. It is the same allocation as two weeks ago in Vietnam.",
     "Shanghai puts far more load on the tyres than Hanoi. The long Turn 1–2 spiral and the sweeping Turn 13 work the front-left hard, so graining on the Supersoft could be a problem over long runs.",

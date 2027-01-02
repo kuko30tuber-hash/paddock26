@@ -48,7 +48,7 @@ window.LEAGUE27 = {
     {"round":2,"iso":"bh","name":"Bahrain","circuit":"Sakhir","date":"19–21 Mar","pole":"leclerc","winner":"leclerc"},
     {"round":3,"iso":"my","name":"Malaysia","circuit":"Sepang International Circuit","date":"2–4 Apr","note":"Returns","pole":"leclerc","winner":"norris"},
     {"round":4,"iso":"vn","name":"Vietnam","circuit":"Hanoi Street Circuit","date":"9–11 Apr","note":"New","pole":"sainz","winner":"piastri"},
-    {"round":5,"iso":"cn","name":"China","circuit":"Shanghai International Circuit","date":"23–25 Apr"},
+    {"round":5,"iso":"cn","name":"China","circuit":"Shanghai International Circuit","date":"23–25 Apr","pole":"leclerc"},
     {"round":6,"iso":"mc","name":"Monaco","circuit":"Circuit de Monaco","date":"21–23 May"},
     {"round":7,"iso":"es","name":"Spain","circuit":"Madring, Madrid","date":"4–6 Jun"},
     {"round":8,"iso":"pt","name":"Portugal","circuit":"Portimão","date":"11–13 Jun","note":"Returns"},
@@ -77,6 +77,8 @@ window.LEAGUE27 = {
     ["williams", [null, null]],
     ["renault", [null, null]]
   ],
+  // Qualifying stored before the race is run
+  pendingQuali: { 5: { qualifying: ["leclerc", "verstappen", "norris", "piastri", "sainz", "russell", "albon", "fornaroli", "antonelli", "lawson", "hadjar", "colapinto", "ocon", "lindblad", "bearman", "gasly", "crawford", "mini", "bottas", "montoya", "bortoleto", "beganovic"], qualiTimes: ["1:32.595", "+0.419", "+0.530", "+0.628", "+0.708", "+0.959", "+1.077", "+1.135", "+1.272", "+1.377", "+1.595", "+1.670", "+1.673", "+1.904", "+2.029", "+2.157", "+2.215", "+2.282", "+2.376", "+2.394", "+2.558", "+2.999"] } },
   // [driver, points, places moved]
   driverStandings: [
     ["leclerc", 66, 1],

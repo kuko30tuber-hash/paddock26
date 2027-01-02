@@ -127,6 +127,7 @@ window.LEAGUE = {
   ],
 
   news: [
+    { tag: "Qualifying", title: "Leclerc back on pole in Shanghai", img: "img/f1-pole-leclerc-china.webp", extra: ["img/quali-china-2027.webp"], body: "Charles Leclerc takes his fourth pole of 2027 by 0.419s from Max Verstappen, with Lando Norris third.", season: 2027, round: 5 },
     { tag: "Tyres",     title: "Chinese Grand Prix tyre compounds confirmed", img: "img/tyre-compounds-chinese-grand-prix.webp", body: "Medium, Soft and Supersoft are the dry compounds for Round 5 in Shanghai, the same allocation as in Hanoi.", season: 2027, round: 5 },
     { tag: "Quotes",    title: "Verstappen: “We have to improve. And fast”", img: "img/quotes-verstappen-hadjar-vietnam.webp", body: "Max Verstappen and Isack Hadjar admit Red Bull are not where they want to be after a difficult weekend in Hanoi.", season: 2027, round: 4 },
     { tag: "Standings", title: "Leclerc takes the championship lead after Vietnam", img: "img/championship-leader-leclerc-vietnam.webp", extra: ["img/f1-driver-standings-vietnam-2027.webp", "img/f1-team-standings-vietnam-2027.webp"], body: "Charles Leclerc leads the championship for the first time in 2027 on 66 points, nine clear of George Russell.", season: 2027, round: 4 },
@@ -207,6 +208,8 @@ window.LEAGUE = {
   ],
 
   gallery: [
+    { title: "Pole position — Leclerc, China", img: "img/f1-pole-leclerc-china.webp", round: 5 },
+    { title: "Qualifying — China", img: "img/quali-china-2027.webp", round: 5 },
     { title: "Tyre compounds — China", img: "img/tyre-compounds-chinese-grand-prix.webp", round: 5 },
     { title: "Quotes — Verstappen & Hadjar, Vietnam", img: "img/quotes-verstappen-hadjar-vietnam.webp", round: 4 },
     { title: "Championship leader — Leclerc, Vietnam", img: "img/championship-leader-leclerc-vietnam.webp", round: 4 },
