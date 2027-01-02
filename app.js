@@ -314,7 +314,7 @@
       const body = s => esc(s).replace(/(#\w+|@\w+)/g, '<span class="so-tag">$1</span>').replace(/\n/g, "<br>");
       const card = p => {
         let av, name, sub;
-        if (S.accounts[p.author]) { const a = S.accounts[p.author]; av = `<span class="so-av so-av-txt" style="background:${a.color}">${esc(a.avatar)}</span>`; name = a.name; sub = "@" + a.handle; }
+        if (S.accounts[p.author]) { const a = S.accounts[p.author]; av = a.img ? `<span class="so-av so-av-logo" style="background:${a.color}"><img src="${esc(a.img)}" alt=""></span>` : `<span class="so-av so-av-txt" style="background:${a.color}">${esc(a.avatar)}</span>`; name = a.name; sub = "@" + a.handle; }
         else { const d = L27.drivers[p.author], t = L27.teams[d.team] || {}; av = `<span class="so-av" style="--tc:${t.color || "#666"}"><img src="${esc(d.head || "img/drivers/heads/" + p.author + ".webp")}" alt="" onerror="this.remove()"></span>`; name = d.first + " " + d.last; sub = t.name || ""; }
         return `<article class="so-card${p.author === "insider" ? " so-insider" : ""}">${av}<div class="so-main">
           <div class="so-head"><b>${esc(name)}</b><span class="so-tick">✓</span><span class="so-sub">${esc(sub)}</span></div>

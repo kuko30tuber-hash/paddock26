@@ -431,3 +431,4 @@ table.st{width:100%;border-collapse:collapse;font-family:"Titillium Web",sans-se
 .so-tag{color:#1d9bf0}
 .so-foot{display:flex;gap:18px;color:var(--muted);font-size:12px}
 .so-foot span:first-child{margin-right:auto}
+.so-av-logo{box-shadow:0 0 0 2px #2c2c36}.so-av-logo img{object-fit:contain;object-position:center}

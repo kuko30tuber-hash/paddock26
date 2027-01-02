@@ -5,7 +5,7 @@
 //   author: "insider" or a driver key (norris, leclerc, …)
 window.SOCIAL = {
   accounts: {
-    insider: { name: "Paddock Insider", handle: "paddockinsider", avatar: "PI", color: "#e8102a" }
+    insider: { name: "Paddock Insider", handle: "paddockinsider", avatar: "PI", img: "img/social/insider.webp", color: "#000" }
   },
   posts: [
     { showAfter: 4, date: "2027-04-11T22:24", author: "insider", text: "P6 on the grid. P20 at the flag. Championship lead gone. 😳\n\nLando Norris left Hanoi without speaking to the media. Told the debrief went on long into the evening and it wasn't a happy one.\n\n#F1 #VietnamGP", likes: 18400, reposts: 2100 },
