@@ -20,6 +20,11 @@ window.STORIES = {
     "Sepang's high track temperatures and long, fast corners put heavy load through the tyres, so managing degradation will be key over a race distance.",
     "Intermediate and Full Wet tyres are also available, and they may well be needed: sudden tropical downpours are common in Malaysia."
   ],
+  "Chinese Grand Prix tyre compounds confirmed": [
+    "Pirelli has confirmed the dry compounds for the Chinese Grand Prix: Medium, Soft and Supersoft. It is the same allocation as two weeks ago in Vietnam.",
+    "Shanghai puts far more load on the tyres than Hanoi. The long Turn 1–2 spiral and the sweeping Turn 13 work the front-left hard, so graining on the Supersoft could be a problem over long runs.",
+    "The Supersoft is expected to be the qualifying tyre, with the Medium doing most of the work in the race."
+  ],
   "Leclerc takes the championship lead after Vietnam": [
     "Charles Leclerc leads the 2027 championship for the first time. His third place in Hanoi puts him on 66 points, nine clear of George Russell, who climbs to second after finishing fourth from 11th on the grid.",
     "Lando Norris drops from first to third on 55 points after finishing 20th, and Carlos Sainz falls to fifth after finishing 18th from pole. Oscar Piastri moves up to fourth on 50 points.",
