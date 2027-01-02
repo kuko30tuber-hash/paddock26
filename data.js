@@ -128,6 +128,7 @@ window.LEAGUE = {
 
   news: [
     { tag: "Tyres",     title: "Chinese Grand Prix tyre compounds confirmed", img: "img/tyre-compounds-chinese-grand-prix.webp", body: "Medium, Soft and Supersoft are the dry compounds for Round 5 in Shanghai, the same allocation as in Hanoi.", season: 2027, round: 5 },
+    { tag: "Quotes",    title: "Verstappen: “We have to improve. And fast”", img: "img/quotes-verstappen-hadjar-vietnam.webp", body: "Max Verstappen and Isack Hadjar admit Red Bull are not where they want to be after a difficult weekend in Hanoi.", season: 2027, round: 4 },
     { tag: "Standings", title: "Leclerc takes the championship lead after Vietnam", img: "img/championship-leader-leclerc-vietnam.webp", extra: ["img/f1-driver-standings-vietnam-2027.webp", "img/f1-team-standings-vietnam-2027.webp"], body: "Charles Leclerc leads the championship for the first time in 2027 on 66 points, nine clear of George Russell.", season: 2027, round: 4 },
     { tag: "Race", title: "Piastri wins the first Vietnamese Grand Prix", img: "img/f1-winner-piastri-vietnam.webp", extra: ["img/f1-results-vietnam.webp"], body: "Oscar Piastri wins in Hanoi from third on the grid, 3.204s ahead of Isack Hadjar, with Charles Leclerc third from ninth.", season: 2027, round: 4 },
     { tag: "Qualifying", title: "Sainz takes pole for the first Vietnamese Grand Prix", img: "img/f1-pole-sainz-vietnam.webp", extra: ["img/quali-vietnam-2027.webp"], body: "Carlos Sainz ends Charles Leclerc’s run of three straight poles, with Max Verstappen second and Oscar Piastri third.", season: 2027, round: 4 },
@@ -207,6 +208,7 @@ window.LEAGUE = {
 
   gallery: [
     { title: "Tyre compounds — China", img: "img/tyre-compounds-chinese-grand-prix.webp", round: 5 },
+    { title: "Quotes — Verstappen & Hadjar, Vietnam", img: "img/quotes-verstappen-hadjar-vietnam.webp", round: 4 },
     { title: "Championship leader — Leclerc, Vietnam", img: "img/championship-leader-leclerc-vietnam.webp", round: 4 },
     { title: "Team standings — Vietnam 2027", img: "img/f1-team-standings-vietnam-2027.webp", round: 4 },
     { title: "Drivers’ standings — Vietnam 2027", img: "img/f1-driver-standings-vietnam-2027.webp", round: 4 },

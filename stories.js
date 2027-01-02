@@ -25,6 +25,11 @@ window.STORIES = {
     "Shanghai puts far more load on the tyres than Hanoi. The long Turn 1–2 spiral and the sweeping Turn 13 work the front-left hard, so graining on the Supersoft could be a problem over long runs.",
     "The Supersoft is expected to be the qualifying tyre, with the Medium doing most of the work in the race."
   ],
+  "Verstappen: “We have to improve. And fast”": [
+    "Max Verstappen did not hide his frustration after retiring from second on the grid in Hanoi. \"We have to improve. And fast,\" he said after the race.",
+    "Team-mate Isack Hadjar finished second, but he was just as clear about where Red Bull stand: \"The car isn't where we want it.\"",
+    "Red Bull are fourth in the constructors' championship on 50 points. Verstappen has only 16 points after four rounds and sits eighth in the drivers' standings."
+  ],
   "Leclerc takes the championship lead after Vietnam": [
     "Charles Leclerc leads the 2027 championship for the first time. His third place in Hanoi puts him on 66 points, nine clear of George Russell, who climbs to second after finishing fourth from 11th on the grid.",
     "Lando Norris drops from first to third on 55 points after finishing 20th, and Carlos Sainz falls to fifth after finishing 18th from pole. Oscar Piastri moves up to fourth on 50 points.",
