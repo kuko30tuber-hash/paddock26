@@ -35,6 +35,11 @@ window.STORIES = {
     "Lando Norris starts third, a strong response after his difficult weekend in Hanoi, with team-mate Oscar Piastri fourth. Carlos Sainz, who took pole last time out, lines up fifth.",
     "Williams had a strong session, with Alexander Albon seventh and rookie Leonardo Fornaroli eighth. Isack Hadjar, second in Vietnam, starts only 11th, and Aston Martin's Pierre Gasly and Jak Crawford are 16th and 17th."
   ],
+  "Race week: Shanghai hosts Round 5 of the 2027 season": [
+    "Formula 1 heads to the Shanghai International Circuit for Round 5 of the 2027 season, on 23–25 April, two weeks after the first Vietnamese Grand Prix.",
+    "Charles Leclerc arrives leading the championship for the first time this year, on 66 points. George Russell is nine behind in second, with Lando Norris third on 55. Four different drivers have won the first four races.",
+    "Shanghai is known for its long Turn 1–2 spiral and a 1.2 km back straight, and it is hard on the front-left tyre. Ferrari lead the constructors on 113 points, eight ahead of McLaren."
+  ],
   "Chinese Grand Prix tyre compounds confirmed": [
     "Pirelli has confirmed the dry compounds for the Chinese Grand Prix: Medium, Soft and Supersoft. It is the same allocation as two weeks ago in Vietnam.",
     "Shanghai puts far more load on the tyres than Hanoi. The long Turn 1–2 spiral and the sweeping Turn 13 work the front-left hard, so graining on the Supersoft could be a problem over long runs.",
