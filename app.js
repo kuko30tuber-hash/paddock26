@@ -427,7 +427,12 @@
     },
 
     grid2027() {
-      return `<div class="page-head"><h1>2027 Grid</h1><p>The ${CUR} driver line-up · Alpine is now Renault, Racing Bulls is now Lamborghini</p></div>
+      const G = L27.grid2028 || [], filled = G.reduce((n, [, s]) => n + s.filter(Boolean).length, 0);
+      const seat = k => { if (!k) return `<div class="g8-seat g8-tbd"><span class="g8-av g8-av-empty">?</span><div><b>To be decided</b><small>Seat open</small></div></div>`;
+        const d = L27.drivers[k]; return `<div class="g8-seat" data-go="#driver/${k}"><span class="g8-av"><img src="${esc(d.head || "img/drivers/heads/" + k + ".webp")}" alt="" onerror="this.remove()"></span><div><b>${esc(d.first)} <span>${esc(d.last)}</span></b><small>Confirmed</small></div></div>`; };
+      return `<div class="page-head"><h1>2028 Grid</h1><p>Confirmed seats for next season · ${filled} of 22 filled · updated as contracts are signed</p></div>
+      <div class="g8">${G.map(([t, s]) => { const tm = L27.teams[t]; return `<div class="g8-team" style="--tc:${tm.color};--ti:${tm.ink}"><div class="g8-name">${esc(tm.name)}</div>${s.map(seat).join("")}</div>`; }).join("")}</div>
+      <div class="section-title" style="margin-top:40px"><h2>2027 line-up</h2></div>
       <img class="lu-img" src="img/lineup-2027-v11.webp" alt="2027 driver line-up">`;
     }
   };
